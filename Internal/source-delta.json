@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-11-29T03:03:55.708Z",
+  "generatedAt": "2026-11-29T13:02:34.975Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8138199862"
+    "receiptId": "8139368365"
   },
   "policy": {
     "sampleLimit": 20,
@@ -110,7 +110,7 @@
       "status": "compared",
       "currentConditionCount": 756,
       "baselineConditionCount": 756,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -191,7 +191,7 @@
       "status": "compared",
       "currentConditionCount": 235,
       "baselineConditionCount": 235,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -272,7 +272,7 @@
       "status": "compared",
       "currentConditionCount": 25,
       "baselineConditionCount": 25,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -1997,88 +1997,76 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 260,
-      "baselineConditionCount": 261,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 260,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 260,
-          "baselineConditionCount": 261,
+          "baselineConditionCount": 260,
           "added": 0,
-          "removed": 1,
+          "removed": 0,
           "samples": {
             "added": [],
-            "removed": [
-              "DOMAIN-SUFFIX,poloco.org"
-            ]
+            "removed": []
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 260,
-          "baselineConditionCount": 261,
+          "baselineConditionCount": 260,
           "added": 0,
-          "removed": 1,
+          "removed": 0,
           "samples": {
             "added": [],
-            "removed": [
-              "DOMAIN-SUFFIX,poloco.org"
-            ]
+            "removed": []
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 260,
-          "baselineConditionCount": 261,
+          "baselineConditionCount": 260,
           "added": 0,
-          "removed": 1,
+          "removed": 0,
           "samples": {
             "added": [],
-            "removed": [
-              "domain_suffix:poloco.org"
-            ]
+            "removed": []
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 260,
-          "baselineConditionCount": 261,
+          "baselineConditionCount": 260,
           "added": 0,
-          "removed": 1,
+          "removed": 0,
           "samples": {
             "added": [],
-            "removed": [
-              "DOMAIN-SUFFIX,poloco.org"
-            ]
+            "removed": []
           }
         }
       ],
       "added": 0,
-      "removed": 1,
-      "changeRatio": 0.003831,
+      "removed": 0,
+      "changeRatio": 0,
       "addedByType": {},
-      "removedByType": {
-        "DOMAIN-SUFFIX": 1
-      },
+      "removedByType": {},
       "samples": {
         "added": [],
-        "removed": [
-          "DOMAIN-SUFFIX,poloco.org"
-        ]
+        "removed": []
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2415,7 +2403,7 @@
       "status": "compared",
       "currentConditionCount": 1243,
       "baselineConditionCount": 1243,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
