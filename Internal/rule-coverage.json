@@ -16,8 +16,8 @@
     "auditedSubscriptions": 40,
     "skippedSubscriptions": 0,
     "missingLocalSubscriptions": 0,
-    "domainRules": 160091,
-    "unsupportedRules": 6809,
+    "domainRules": 160246,
+    "unsupportedRules": 7070,
     "fullyCoveredDomainRules": 539,
     "partlyOverlappingDomainRules": 1091,
     "samePolicyRedundancies": 36,
@@ -39,8 +39,8 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 149198,
-      "domainRules": 148985,
+      "totalRules": 149353,
+      "domainRules": 149140,
       "unsupportedRules": 213,
       "unsupportedTypes": {
         "DOMAIN-KEYWORD": 144,
@@ -91,7 +91,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -131,7 +131,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 12289,
+              "line": 12398,
               "rule": "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net",
               "matchMode": "destination"
             }
@@ -146,7 +146,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 39385,
+              "line": 39503,
               "rule": "DOMAIN,badjs.weixinbridge.com",
               "matchMode": "destination"
             }
@@ -161,7 +161,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 79496,
+              "line": 79629,
               "rule": "DOMAIN,dns.wechat.com",
               "matchMode": "destination"
             }
@@ -176,7 +176,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 90017,
+              "line": 90151,
               "rule": "DOMAIN,aedns.weixin.qq.com",
               "matchMode": "destination"
             }
@@ -191,7 +191,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 90064,
+              "line": 90198,
               "rule": "DOMAIN-SUFFIX,imtt.qq.com",
               "matchMode": "destination"
             }
@@ -253,7 +253,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -292,7 +292,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 16767,
+              "line": 16876,
               "rule": "DOMAIN-SUFFIX,browser-intake-datadoghq.com",
               "matchMode": "destination"
             }
@@ -307,7 +307,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 81101,
+              "line": 81234,
               "rule": "DOMAIN-SUFFIX,bzrcdn.openai.com",
               "matchMode": "destination"
             }
@@ -323,11 +323,11 @@
       "format": "rule-set",
       "variant": "ip",
       "reviewStatus": "reviewed",
-      "totalRules": 442,
+      "totalRules": 573,
       "domainRules": 0,
-      "unsupportedRules": 442,
+      "unsupportedRules": 573,
       "unsupportedTypes": {
-        "IP-CIDR": 442
+        "IP-CIDR": 573
       },
       "conditionalRules": 0,
       "fullyCoveredDomainRules": 0,
@@ -367,7 +367,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 66181,
+              "line": 66313,
               "rule": "DOMAIN-SUFFIX,statsig.anthropic.com",
               "matchMode": "destination"
             }
@@ -508,11 +508,11 @@
       "format": "rule-set",
       "variant": "ip",
       "reviewStatus": "reviewed",
-      "totalRules": 447,
+      "totalRules": 577,
       "domainRules": 0,
-      "unsupportedRules": 447,
+      "unsupportedRules": 577,
       "unsupportedTypes": {
-        "IP-CIDR": 444,
+        "IP-CIDR": 574,
         "IP-CIDR6": 2,
         "IP-ASN": 1
       },
@@ -604,7 +604,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 11860,
+              "line": 11969,
               "rule": "DOMAIN-SUFFIX,microsite.pbs.org",
               "matchMode": "destination"
             }
@@ -619,7 +619,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14219,
+              "line": 14328,
               "rule": "DOMAIN-SUFFIX,beaconimages.netflix.net",
               "matchMode": "destination"
             }
@@ -634,7 +634,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14364,
+              "line": 14473,
               "rule": "DOMAIN-SUFFIX,s3-iad-ww.cf.videorolls.row.aiv-cdn.net",
               "matchMode": "destination"
             }
@@ -649,7 +649,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14567,
+              "line": 14676,
               "rule": "DOMAIN-SUFFIX,adsmg.fanfox.net",
               "matchMode": "destination"
             }
@@ -664,7 +664,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -725,7 +725,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -787,7 +787,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -839,7 +839,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -908,7 +908,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -948,7 +948,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 11473,
+              "line": 11582,
               "rule": "DOMAIN-SUFFIX,analytics.archive.org",
               "matchMode": "destination"
             }
@@ -963,7 +963,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 12588,
+              "line": 12697,
               "rule": "DOMAIN-SUFFIX,mercury.dl.playstation.net",
               "matchMode": "destination"
             }
@@ -978,7 +978,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 13864,
+              "line": 13973,
               "rule": "DOMAIN-SUFFIX,sprofile-lp1.cdn.nintendo.net",
               "matchMode": "destination"
             }
@@ -993,7 +993,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14100,
+              "line": 14209,
               "rule": "DOMAIN,37bvsblobprodcus311.blob.core.windows.net",
               "matchMode": "destination"
             },
@@ -1022,7 +1022,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14403,
+              "line": 14512,
               "rule": "DOMAIN-SUFFIX,abt.s3.yandex.net",
               "matchMode": "destination"
             }
@@ -1085,7 +1085,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15101,
+              "line": 15210,
               "rule": "DOMAIN,iadmusicmatvideo.music.126.net",
               "matchMode": "destination"
             }
@@ -1100,7 +1100,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -1185,7 +1185,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 11604,
+              "line": 11713,
               "rule": "DOMAIN-SUFFIX,ynuf.aliapp.org",
               "matchMode": "destination"
             }
@@ -1200,7 +1200,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 11838,
+              "line": 11947,
               "rule": "DOMAIN-SUFFIX,gxqzz.7766.org",
               "matchMode": "destination"
             }
@@ -1215,7 +1215,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 12288,
+              "line": 12397,
               "rule": "DOMAIN-SUFFIX,trace.zhiyan.tencent-cloud.net",
               "matchMode": "destination"
             }
@@ -1245,7 +1245,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14025,
+              "line": 14134,
               "rule": "DOMAIN-SUFFIX,line1-log.biligame.net",
               "matchMode": "destination"
             }
@@ -1460,7 +1460,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -1557,7 +1557,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -1647,7 +1647,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -1744,7 +1744,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 7837,
+              "line": 7926,
               "rule": "DOMAIN-SUFFIX,merchant-center-analytics.goog",
               "matchMode": "destination"
             },
@@ -1849,7 +1849,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 2650,
+              "line": 2681,
               "rule": "DOMAIN-SUFFIX,paa-reporting-advertising.amazon",
               "matchMode": "destination"
             }
@@ -1901,7 +1901,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 12910,
+              "line": 13019,
               "rule": "DOMAIN-SUFFIX,d3vw4uehoh23hx.cloudfront.net",
               "matchMode": "destination"
             },
@@ -1930,7 +1930,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14364,
+              "line": 14473,
               "rule": "DOMAIN-SUFFIX,s3-iad-ww.cf.videorolls.row.aiv-cdn.net",
               "matchMode": "destination"
             }
@@ -1985,7 +1985,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 802,
+              "line": 816,
               "rule": "DOMAIN-SUFFIX,grow.urbandictionary.network",
               "matchMode": "destination"
             },
@@ -2022,7 +2022,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 1020,
+              "line": 1034,
               "rule": "DOMAIN-SUFFIX,stats.digitalprojections.studio",
               "matchMode": "destination"
             },
@@ -2051,7 +2051,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 1061,
+              "line": 1075,
               "rule": "DOMAIN-SUFFIX,sgtm.getbizzy.social",
               "matchMode": "destination"
             },
@@ -2095,7 +2095,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
@@ -2156,7 +2156,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15134,
+              "line": 15243,
               "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
               "matchMode": "destination"
             }
