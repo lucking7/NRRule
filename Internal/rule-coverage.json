@@ -16,12 +16,12 @@
     "auditedSubscriptions": 40,
     "skippedSubscriptions": 0,
     "missingLocalSubscriptions": 0,
-    "domainRules": 160444,
+    "domainRules": 160448,
     "unsupportedRules": 7093,
-    "fullyCoveredDomainRules": 542,
+    "fullyCoveredDomainRules": 544,
     "partlyOverlappingDomainRules": 1094,
     "samePolicyRedundancies": 37,
-    "differentPolicyConflicts": 1587,
+    "differentPolicyConflicts": 1589,
     "fullyShadowedSubscriptions": 3,
     "fullyShadowedDomainSubscriptions": 4,
     "conditionalWarnings": 77,
@@ -269,8 +269,8 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 88,
-      "domainRules": 26,
+      "totalRules": 90,
+      "domainRules": 28,
       "unsupportedRules": 62,
       "unsupportedTypes": {
         "DOMAIN-WILDCARD": 62
@@ -300,7 +300,7 @@
         },
         {
           "rule": "DOMAIN-SUFFIX,openai.com",
-          "line": 28,
+          "line": 29,
           "coverage": "partial",
           "relation": "different-policy",
           "earlier": [
@@ -408,18 +408,18 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 301,
-      "domainRules": 298,
+      "totalRules": 303,
+      "domainRules": 300,
       "unsupportedRules": 3,
       "unsupportedTypes": {
         "DOMAIN-KEYWORD": 2,
         "URL-REGEX": 1
       },
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 43,
+      "fullyCoveredDomainRules": 45,
       "partlyOverlappingDomainRules": 6,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 49,
+      "differentPolicyConflicts": 51,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [

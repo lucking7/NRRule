@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-05T03:36:16.775Z",
+  "generatedAt": "2026-12-05T05:58:43.609Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8302315535"
+    "receiptId": "8303357480"
   },
   "policy": {
     "sampleLimit": 20,
@@ -108,23 +108,26 @@
       "rulesetId": "ai",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 894,
+      "currentConditionCount": 896,
       "baselineConditionCount": 894,
       "rawInputChanged": true,
-      "semanticChanged": false,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 880,
+          "semanticChanged": true,
+          "currentConditionCount": 882,
           "baselineConditionCount": 880,
-          "added": 0,
+          "added": 2,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN,o207216.ingest.us.sentry.io",
+              "DOMAIN-SUFFIX,searchgpt.com"
+            ],
             "removed": []
           }
         },
@@ -132,13 +135,16 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 881,
+          "semanticChanged": true,
+          "currentConditionCount": 883,
           "baselineConditionCount": 881,
-          "added": 0,
+          "added": 2,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN,o207216.ingest.us.sentry.io",
+              "DOMAIN-SUFFIX,searchgpt.com"
+            ],
             "removed": []
           }
         },
@@ -146,13 +152,16 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 879,
+          "semanticChanged": true,
+          "currentConditionCount": 881,
           "baselineConditionCount": 879,
-          "added": 0,
+          "added": 2,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "domain:o207216.ingest.us.sentry.io",
+              "domain_suffix:searchgpt.com"
+            ],
             "removed": []
           }
         },
@@ -160,25 +169,39 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 881,
+          "semanticChanged": true,
+          "currentConditionCount": 883,
           "baselineConditionCount": 881,
-          "added": 0,
+          "added": 2,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN,o207216.ingest.us.sentry.io",
+              "DOMAIN-SUFFIX,searchgpt.com"
+            ],
             "removed": []
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 3,
+      "removed": 1,
+      "changeRatio": 0.004474,
+      "addedByType": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN,o207216.ingest.us.sentry.io",
+          "DOMAIN-SUFFIX,openaimerge.com",
+          "DOMAIN-SUFFIX,searchgpt.com"
+        ],
+        "removed": [
+          "DOMAIN,cdn.openaimerge.com"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -191,7 +214,7 @@
       "status": "compared",
       "currentConditionCount": 235,
       "baselineConditionCount": 235,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -272,7 +295,7 @@
       "status": "compared",
       "currentConditionCount": 25,
       "baselineConditionCount": 25,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -1512,7 +1535,7 @@
       "status": "compared",
       "currentConditionCount": 222,
       "baselineConditionCount": 222,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -2403,7 +2426,7 @@
       "status": "compared",
       "currentConditionCount": 1243,
       "baselineConditionCount": 1243,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -3454,77 +3477,112 @@
       "rulesetId": "openai",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 618,
+      "currentConditionCount": 620,
       "baselineConditionCount": 618,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 618,
+          "semanticChanged": true,
+          "currentConditionCount": 620,
           "baselineConditionCount": 618,
-          "added": 0,
-          "removed": 0,
+          "added": 3,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN,o207216.ingest.us.sentry.io",
+              "DOMAIN-SUFFIX,openaimerge.com",
+              "DOMAIN-SUFFIX,searchgpt.com"
+            ],
+            "removed": [
+              "DOMAIN,cdn.openaimerge.com"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 617,
+          "semanticChanged": true,
+          "currentConditionCount": 619,
           "baselineConditionCount": 617,
-          "added": 0,
-          "removed": 0,
+          "added": 3,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN,o207216.ingest.us.sentry.io",
+              "DOMAIN-SUFFIX,openaimerge.com",
+              "DOMAIN-SUFFIX,searchgpt.com"
+            ],
+            "removed": [
+              "DOMAIN,cdn.openaimerge.com"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 618,
+          "semanticChanged": true,
+          "currentConditionCount": 620,
           "baselineConditionCount": 618,
-          "added": 0,
-          "removed": 0,
+          "added": 3,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "domain:o207216.ingest.us.sentry.io",
+              "domain_suffix:openaimerge.com",
+              "domain_suffix:searchgpt.com"
+            ],
+            "removed": [
+              "domain:cdn.openaimerge.com"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 679,
+          "semanticChanged": true,
+          "currentConditionCount": 681,
           "baselineConditionCount": 679,
-          "added": 0,
-          "removed": 0,
+          "added": 3,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN,o207216.ingest.us.sentry.io",
+              "DOMAIN-SUFFIX,openaimerge.com",
+              "DOMAIN-SUFFIX,searchgpt.com"
+            ],
+            "removed": [
+              "DOMAIN,cdn.openaimerge.com"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 3,
+      "removed": 1,
+      "changeRatio": 0.006472,
+      "addedByType": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN,o207216.ingest.us.sentry.io",
+          "DOMAIN-SUFFIX,openaimerge.com",
+          "DOMAIN-SUFFIX,searchgpt.com"
+        ],
+        "removed": [
+          "DOMAIN,cdn.openaimerge.com"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
