@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-07T21:05:43.043Z",
+  "generatedAt": "2026-12-07T21:26:59.741Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8358153608"
+    "receiptId": "8360554480"
   },
   "policy": {
     "sampleLimit": 20,
@@ -3455,29 +3455,22 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 687,
-      "baselineConditionCount": 681,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 687,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 687,
-          "baselineConditionCount": 681,
-          "added": 6,
+          "baselineConditionCount": 687,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "IP-CIDR,172.174.28.169/32,no-resolve",
-              "IP-CIDR,52.188.70.97/32,no-resolve",
-              "IP-CIDR,74.248.37.11/32,no-resolve",
-              "IP-CIDR,74.248.37.119/32,no-resolve",
-              "IP-CIDR,9.205.31.157/32,no-resolve",
-              "IP-CIDR,9.205.31.3/32,no-resolve"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -3485,20 +3478,13 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 686,
-          "baselineConditionCount": 680,
-          "added": 6,
+          "baselineConditionCount": 686,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "IP-CIDR,172.174.28.169/32,no-resolve",
-              "IP-CIDR,52.188.70.97/32,no-resolve",
-              "IP-CIDR,74.248.37.11/32,no-resolve",
-              "IP-CIDR,74.248.37.119/32,no-resolve",
-              "IP-CIDR,9.205.31.157/32,no-resolve",
-              "IP-CIDR,9.205.31.3/32,no-resolve"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -3506,20 +3492,13 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 687,
-          "baselineConditionCount": 681,
-          "added": 6,
+          "baselineConditionCount": 687,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "ip_cidr:172.174.28.169/32",
-              "ip_cidr:52.188.70.97/32",
-              "ip_cidr:74.248.37.11/32",
-              "ip_cidr:74.248.37.119/32",
-              "ip_cidr:9.205.31.157/32",
-              "ip_cidr:9.205.31.3/32"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -3527,40 +3506,24 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 748,
-          "baselineConditionCount": 742,
-          "added": 6,
+          "baselineConditionCount": 748,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "IP-CIDR,172.174.28.169/32,no-resolve",
-              "IP-CIDR,52.188.70.97/32,no-resolve",
-              "IP-CIDR,74.248.37.11/32,no-resolve",
-              "IP-CIDR,74.248.37.119/32,no-resolve",
-              "IP-CIDR,9.205.31.157/32,no-resolve",
-              "IP-CIDR,9.205.31.3/32,no-resolve"
-            ],
+            "added": [],
             "removed": []
           }
         }
       ],
-      "added": 6,
+      "added": 0,
       "removed": 0,
-      "changeRatio": 0.008811,
-      "addedByType": {
-        "IP-CIDR": 6
-      },
+      "changeRatio": 0,
+      "addedByType": {},
       "removedByType": {},
       "samples": {
-        "added": [
-          "IP-CIDR,172.174.28.169/32,no-resolve",
-          "IP-CIDR,52.188.70.97/32,no-resolve",
-          "IP-CIDR,74.248.37.11/32,no-resolve",
-          "IP-CIDR,74.248.37.119/32,no-resolve",
-          "IP-CIDR,9.205.31.157/32,no-resolve",
-          "IP-CIDR,9.205.31.3/32,no-resolve"
-        ],
+        "added": [],
         "removed": []
       },
       "sourcesAdded": [],
