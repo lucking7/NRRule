@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T23:03:57.159Z",
+  "generatedAt": "2026-12-09T00:41:31.707Z",
   "threshold": 3,
-  "refreshedDirs": [],
+  "refreshedDirs": [
+    "Mirror"
+  ],
   "scripts": [
     {
       "url": "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
-      "consecutiveMissing": 2,
+      "consecutiveMissing": 3,
       "lastStatus": "missing",
       "httpStatus": 404,
       "modules": [
@@ -15,6 +17,19 @@
       ]
     }
   ],
-  "strippedLines": [],
-  "removedModules": []
+  "strippedLines": [
+    {
+      "module": "Mirror/fmz200/sgmodule/categories/W/网易云音乐.sgmodule",
+      "url": "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
+      "lines": 6
+    },
+    {
+      "module": "Mirror/fmz200/sgmodule/广告拦截&净化合集.sgmodule",
+      "url": "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
+      "lines": 6
+    }
+  ],
+  "removedModules": [
+    "Mirror/fmz200/sgmodule/categories/W/网易云音乐.sgmodule"
+  ]
 }
