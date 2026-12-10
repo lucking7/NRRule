@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-10T19:17:52.426Z",
+  "generatedAt": "2026-12-10T20:36:19.664Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8437864462"
+    "receiptId": "8451556268"
   },
   "policy": {
     "sampleLimit": 20,
@@ -109,25 +109,22 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 1188,
-      "baselineConditionCount": 1186,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 1188,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1174,
-          "baselineConditionCount": 1172,
-          "added": 2,
+          "baselineConditionCount": 1174,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,qwen.ai",
-              "DOMAIN-SUFFIX,qwenlm.ai"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -135,16 +132,13 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1175,
-          "baselineConditionCount": 1173,
-          "added": 2,
+          "baselineConditionCount": 1175,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,qwen.ai",
-              "DOMAIN-SUFFIX,qwenlm.ai"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -152,16 +146,13 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1173,
-          "baselineConditionCount": 1171,
-          "added": 2,
+          "baselineConditionCount": 1173,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "domain_suffix:qwen.ai",
-              "domain_suffix:qwenlm.ai"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -169,32 +160,24 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1175,
-          "baselineConditionCount": 1173,
-          "added": 2,
+          "baselineConditionCount": 1175,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,qwen.ai",
-              "DOMAIN-SUFFIX,qwenlm.ai"
-            ],
+            "added": [],
             "removed": []
           }
         }
       ],
-      "added": 2,
+      "added": 0,
       "removed": 0,
-      "changeRatio": 0.001686,
-      "addedByType": {
-        "DOMAIN-SUFFIX": 2
-      },
+      "changeRatio": 0,
+      "addedByType": {},
       "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN-SUFFIX,qwen.ai",
-          "DOMAIN-SUFFIX,qwenlm.ai"
-        ],
+        "added": [],
         "removed": []
       },
       "sourcesAdded": [],
@@ -289,7 +272,7 @@
       "status": "compared",
       "currentConditionCount": 25,
       "baselineConditionCount": 25,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -1529,7 +1512,7 @@
       "status": "compared",
       "currentConditionCount": 222,
       "baselineConditionCount": 222,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -2420,7 +2403,7 @@
       "status": "compared",
       "currentConditionCount": 1246,
       "baselineConditionCount": 1246,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
