@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "build",
   "sourceCommit": "b430cab1be40fe6cf61a91f05a7366f9c3fca288",
-  "candidateId": "sha256:43b94217dcca3202061bb93b6a03d20156bdfbc1daa2c8b29aaf468cfceda54a",
-  "originalCandidateId": "sha256:bd25e3aefc1485f55331f9088dfdcede9b9d83ed289211cfe28652874c8b62d6",
-  "baselineReceiptId": 8468177051,
-  "baselineDeployCommit": "511ec9ab445a90a04c415be8b08b19465a7c41f1",
+  "candidateId": "sha256:83528d0084fdac46fd3d5c78b2b0082e808cb1ceed4358e0644edec46955749d",
+  "originalCandidateId": "sha256:d0d20b471551c052568925eb67b19392dae45c7cdeb62e4f2c3ed94983a50e3a",
+  "baselineReceiptId": 8475819382,
+  "baselineDeployCommit": "60ae6889fb39ec2ea3a39a36a5b8463160894ad3",
   "lifecycleVersion": 5,
-  "generatedAt": "2026-12-11T15:45:34.242Z",
+  "generatedAt": "2026-12-11T21:46:54.265Z",
   "freshDirs": [
     "Clash",
     "GeoIP",
@@ -21,12 +21,7 @@
   ],
   "preservedDirs": [],
   "retiredRemoved": [],
-  "removedPaths": [
-    "Mirror/iRingo/plugin/iRingo.TV.plugin",
-    "Mirror/iRingo/sgmodule/iRingo.TV.sgmodule",
-    "Mirror/iRingo/snippet/iRingo.TV.snippet",
-    "Mirror/iRingo/stoverride/iRingo.TV.stoverride"
-  ],
+  "removedPaths": [],
   "rollbackOf": null,
   "files": [
     {
@@ -37,685 +32,685 @@
     },
     {
       "path": "Clash/ads.txt",
-      "sha256": "5dd1885cc7db656723c9a900eb5def46cf67ebdff9fed0b2b3eaa02bb31e76b5",
+      "sha256": "cf131d58fb6a2403c08fcb76afd557f03d8cb8c1fb7f8818ba716a0110bd971f",
       "bytes": 31951,
       "origin": "generated"
     },
     {
       "path": "Clash/ai.txt",
-      "sha256": "e73e6bbbb4663ffbab00c5b21fe0cea1cdd5ceff30a70356df00946bc4c2af8d",
+      "sha256": "b84d59237155c704066b692d1c787f061f494a131e84330deb72a3571c8e71cd",
       "bytes": 40950,
       "origin": "generated"
     },
     {
       "path": "Clash/amazon.txt",
-      "sha256": "7476626e99973ca8a8de436cccc5b1041a926f10ef9c11f98e0eb997453307f3",
+      "sha256": "af2d18d8f0987e45760743a345c97eb44504a2aee395498e0eb67568b695c595",
       "bytes": 7138,
       "origin": "generated"
     },
     {
       "path": "Clash/anthropic.txt",
-      "sha256": "5054427f57db1710207384ff48f33e8106ed0fde32cc0202cc8cb7312c2a618a",
+      "sha256": "cac9407af7b05e9d1e833ddb8c3549fb0a6014976cd9ab2aedda667096725e34",
       "bytes": 1001,
       "origin": "generated"
     },
     {
       "path": "Clash/apple.txt",
-      "sha256": "0eb4764370279bd5190ed717745762d3d8ca35f1864bc2dc091d2cbbb7c529d8",
+      "sha256": "52cf99bbf22d37a46de0fd8cc43feb852cc6f89ebe8a28c5e1ecf47e0e97168b",
       "bytes": 3529,
       "origin": "generated"
     },
     {
       "path": "Clash/apple_cdn.txt",
-      "sha256": "480a15c1a3d784f3d51d85f6b3606ec5e5ed0ce8c3d2fb044661bd19e7ab7813",
+      "sha256": "d3d07acc46e3268463569600251cf428efbb3a77c8b6e001ca78f61dafe7c028",
       "bytes": 6417,
       "origin": "generated"
     },
     {
       "path": "Clash/apple_cn.txt",
-      "sha256": "3aab32621b85b22a37a760eee9e762845a3444392b09cd50cb7c46a5387e0b5e",
+      "sha256": "77c1965f8a074dd72ad13b0e36ac6f0ab99a1b199e8392f6d0c75791b37bcf63",
       "bytes": 575,
       "origin": "generated"
     },
     {
       "path": "Clash/apple_intelligence.txt",
-      "sha256": "d09791f29449511f0e4c4fea668cc5a9977aaae8868f5e3aead3689429c339f6",
+      "sha256": "1c85e36c6fddfca852d1613e220398e888c3b03ed1176f28c6a8534bbfe05081",
       "bytes": 454,
       "origin": "generated"
     },
     {
       "path": "Clash/apple_services.txt",
-      "sha256": "07a8117b560911102ba1144307c881457b5ff1512292a73e6e616ffbf79172c1",
+      "sha256": "7e2a6713f8b4c7ba06aef34b35e355528b2c74a98c032c67926705c0d11a7dd5",
       "bytes": 981,
       "origin": "generated"
     },
     {
       "path": "Clash/apple_services_ip.txt",
-      "sha256": "6dfbd37cb0ffd2c7da2d035aeaa216f7977d5413505cd79c6d22315b787141f5",
+      "sha256": "04efa7b076c255e2997b70f9979b2eb81995914cd6605710da008e4a1220ac96",
       "bytes": 642,
       "origin": "generated"
     },
     {
       "path": "Clash/bilibili.txt",
-      "sha256": "683359cfd03aeed926bf19e3acf655ca37811d8710613a0713eccf1a3e7c33f5",
+      "sha256": "89fc14de05ff98ade589abf5bbabfe0d98d59b9e3f29a0e62d1f2c16bc0a206e",
       "bytes": 1854,
       "origin": "generated"
     },
     {
       "path": "Clash/biliintl.txt",
-      "sha256": "8a6d73f47ecaad4d57febb0843c1a964b97b911ff1fa31e1fe5383ef489e7fb7",
+      "sha256": "1214073738a8c2516ac1e8f881fb002d451320ace1488621d1ec8f3ab07d2ec8",
       "bytes": 490,
       "origin": "generated"
     },
     {
       "path": "Clash/cdn.txt",
-      "sha256": "ad729b506e2e83fef770be72e7f74e6af6a4bb021bb63707f65ca3b40db0c4e6",
+      "sha256": "b28ef2d29ecb1f1f01828060e7ffda7a7bf77a525fd682d6faf57a321d110bac",
       "bytes": 132725,
       "origin": "generated"
     },
     {
       "path": "Clash/china_asn.txt",
-      "sha256": "2a9899d65cac2cfa0577c73eda1a4b177fc5ce2e5a1b8309b90e0e5bef8c366a",
+      "sha256": "18c200d6c7c6cd15957e038ec7fecf9c10e25b405b0668a508dc617a3d560d0d",
       "bytes": 250575,
       "origin": "generated"
     },
     {
       "path": "Clash/china_ip.txt",
-      "sha256": "634107ef309eb3dc291263779c57f41117fdab1f6d5c106ff561dca6bb943e9d",
+      "sha256": "3eaa5c5cb84122764919e48e7aafd987bc861bd3bb1843dac45019a2c2c3863d",
       "bytes": 91302,
       "origin": "generated"
     },
     {
       "path": "Clash/china_ip_ipv6.txt",
-      "sha256": "d3bb9b6db8a3ee26edc50a842179e6ea0cb0d7e90ac8729cbd2c9536e6b103cd",
+      "sha256": "f43f12b072135f00046354c186a6fe625309a7bd448cfd2645239d577abe8106",
       "bytes": 34809,
       "origin": "generated"
     },
     {
       "path": "Clash/direct-fmz.txt",
-      "sha256": "830c763bac557bd679e811e35671606a9e0e4f93c0f537847ecba03e72b34011",
+      "sha256": "88f18169788ee0389fe8ff5502564076b43da1e29dfc29a7cd4c43cd28ab434f",
       "bytes": 2024,
       "origin": "generated"
     },
     {
       "path": "Clash/direct.txt",
-      "sha256": "167baae57d0919ff00c52edf755d416e3d10965798c65385dfca8b5e984a8713",
+      "sha256": "c554d65d77d0aaa639eb0a8b7307553dd124a2bacb4e9acbd73c40d301d1f031",
       "bytes": 6143,
       "origin": "generated"
     },
     {
       "path": "Clash/disney.txt",
-      "sha256": "2bc2e08b97d0c77ddfb6cae3898623022794f512a289b59bc5414cc9ded9283a",
+      "sha256": "0d8db28bad3f9e76a25ce81e12b989c97c937c98be3a47e48d61c8ce3892dfe1",
       "bytes": 6980,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/ads.txt",
-      "sha256": "03cf12e4fdb33f24a47287202031871ef183650a169b8b5cedc3ed6a39e5eb64",
+      "sha256": "c994126aa09f87fc66c13f73ce3d8825344a530e1543f4079dfdbdf9720ca6e9",
       "bytes": 21007,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/ai.txt",
-      "sha256": "7e9fdda320399ebd507e94710d9e1c05bad4553ba28f42ec79e65d69f6619e7d",
+      "sha256": "1fd21006c339d0e4d61cd6f1805bf2c3cc03c5a35c87d6ddb4623597b521b2e7",
       "bytes": 6457,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/amazon.txt",
-      "sha256": "b2655c76329dd194f67d9b7bb2a3e690839f08a55f63d327d07abe03510ce865",
+      "sha256": "eb41035cb37088bcce4981ce60695e5b613fbe32581e8350491b2f34780683fc",
       "bytes": 4378,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/anthropic.txt",
-      "sha256": "829eae0ac28431f4aeac61c4bfb7ec5d7488be5c0c146a5689c8ef4a75af32da",
+      "sha256": "d089778a773cc36705cb8ab23ada4c2d36e25f2393f305fc206d32aa6abe197c",
       "bytes": 718,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/apple.txt",
-      "sha256": "3651e883cc2283d15ed8918ab52688bc66cda63bec1d04ec7df92d8db02dde75",
+      "sha256": "d7d861a9cfd98dcd21a973e34d07e16ed243e49727d40d0bdc5ad303cef19fa1",
       "bytes": 2218,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/apple_cdn.txt",
-      "sha256": "48485e005ee0ec2d1e259ba46aa7eb43049e76b7f05cb16605a7f1ab7169a97d",
+      "sha256": "aeb7ebd245d17bf60e8a78cb47cb8d23dc7281dc58001addfbc9ce47753ba83b",
       "bytes": 4562,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/apple_cn.txt",
-      "sha256": "0e1120aa56ac6841c7da70988b938c518f6ff282c7a619c4791754514c0f300f",
+      "sha256": "82df18b2a68db2f5346750be73f5f854d408788ab667c2975661f62ecca30aff",
       "bytes": 535,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/apple_intelligence.txt",
-      "sha256": "525fd11d2279f6357d44808150365060ae8b1067e057674f4b5dd10822046919",
+      "sha256": "2e5cdc1463004eebb853ca02e6402aeb6e5f62f4863a8594448b3a63bdedb6f5",
       "bytes": 472,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/apple_services.txt",
-      "sha256": "5883f78287c1196d36bd217a8bd6eae833c8aa70571524b0c328fb0f532636e8",
+      "sha256": "c078096ae34dfaa698b4e1f057d816b75cbfabe01ff88b219283ff66ff891bee",
       "bytes": 602,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/apple_services_ip.txt",
-      "sha256": "679e29981c9e464172466c9b3ed6dcc385cb482ac29c9dacbd7ff54526c8cb5d",
+      "sha256": "5ae2b255df0ae91240a29311b0bfe5cb76b0a92cabbea7cdf94ad64c2afadb50",
       "bytes": 351,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/bilibili.txt",
-      "sha256": "54341aa2902178dd03e76f3bcbf48c28cd02c923bcf7436c95713c51de5b0bfa",
+      "sha256": "14ad576f1ff1c635a60c88e237fa4701f3b488cfe4088d65cd2bb20c19e1f7d2",
       "bytes": 1235,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/biliintl.txt",
-      "sha256": "b3075c1c12078d6b6be028b0d8b19e19d3ceb5b07be20e83447bd2c4c0160e4a",
+      "sha256": "dd0de3b963e9df19eb49c45dd841ddab49b8766b569e72cf57defa201549a849",
       "bytes": 477,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/cdn.txt",
-      "sha256": "bf3678ad31ec8955c78a11e9e9de14576daa2954d5753ccb7ae86f4a14cf5292",
+      "sha256": "65b0a88a741ae9151e271e3efb4526f208a01e2efd68564494c03db4e64770db",
       "bytes": 90825,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/china_ip.txt",
-      "sha256": "3cafc52fba838924cc7ef9f511d436df72a6417e76985c19590207ac6eb9e979",
+      "sha256": "93f474b2ca022f1e0e72b6e65ef494f0f36ae0b0f131908bceb4bbe6350cd1c9",
       "bytes": 367,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/china_ip_ipv6.txt",
-      "sha256": "e386b3227ecb8ae5386e68b69f679a7d5341d174fb9c09e9914f09baaf392e71",
+      "sha256": "b86791cd95f7a693d531d79033605e6aaaa1fbaebbf3452811f9fc2285ec3be0",
       "bytes": 372,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/direct-fmz.txt",
-      "sha256": "58923d1c32cae1d6162172aed3ee84bd1aef35a1a1d6067168725cf03d05ac52",
+      "sha256": "fb5c3280da77e904dbb4039c913f2a8ca60b3e2a595f606605c143d69ee70c1d",
       "bytes": 1038,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/direct.txt",
-      "sha256": "8c061fdf00f94facf94f743048c341b8f74be8def6133fc4eec163390edb1c61",
+      "sha256": "67179678e89717d45ea6fc45c397f390c9546e4d43b0221fb7f0617eac6325cb",
       "bytes": 3075,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/disney.txt",
-      "sha256": "9e5937f3535596aac8b5e785353e08a0c050348ca9f7d19ade7535b50d1f910d",
+      "sha256": "39e35c6aa211750801f18a2852bf4d79d2e3dac810506551c2b502071638887d",
       "bytes": 4396,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/domestic.txt",
-      "sha256": "2fc9237045cbca557ac1019ec8d7066bcf98e159881eed049cdc2fd25f2a81ba",
+      "sha256": "d9eff504a9e6eb2c35e037bea7b56bda2a4a88ff03bc654d0f3a35c1c6696b8c",
       "bytes": 12280,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/domestic_cdn.txt",
-      "sha256": "d148f12d3ad31b3928186f2a45bc525f5c9e6f622b967591a06c8bcb145cf817",
+      "sha256": "7116bcdab1f06f37699619881c5c55b3359870067e594b8997819e0ee7b80629",
       "bytes": 1097,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/download.txt",
-      "sha256": "0fc3f43e1d222c9f83fc31aaa3084dcf169f49c2bcb79ea7eda786fbc764e8b0",
+      "sha256": "7a1840cb369ac19bc49fe5d5c794c9e09fad5225d0925222566dfbf2b4b20b17",
       "bytes": 46099,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/download_cn.txt",
-      "sha256": "eef72321b6bd514fe141e712365cbffddc74a4d1646752283272b8d6a4cafd5c",
+      "sha256": "50c4fa5a242dc96406bbd11d78ef918eb6fdb37549ea7e8fb0aac30eb29f5122",
       "bytes": 819,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/download_global.txt",
-      "sha256": "fc4947b753402277a1cda28f898b7e9dc80273f6c93e8075dbc45af49170f715",
+      "sha256": "e2e3d5e6f6dd98e18deff03dd535ad8f1e588035e3c8538d19bee86c73c46e1c",
       "bytes": 5322,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/emby.txt",
-      "sha256": "e3af4d4a23b65a554ffd2079ac549fac1642793b1f50afc8a85ac33b17913098",
+      "sha256": "e216d9d92a573e088dd6245c93bbcf0054499f94a46b8793003d8b16184ce84d",
       "bytes": 4021,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/game_download.txt",
-      "sha256": "41aba94f774f665d79ba8bd6cc47c09dc91802fed626c8a07ef40d436598bf3a",
+      "sha256": "54d5747b4dd31b1f79ad30139292b527ed6d8d1c1bb339eba0e9b06e0d80991a",
       "bytes": 1604,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/github.txt",
-      "sha256": "8fd15f9aee9068b85955af073524f9a421dafbe784399528c124bc32310cf2ee",
+      "sha256": "de83f9a42b37b221325803612c96f24371f2699b71acb5027c3c821d9ec9c2ea",
       "bytes": 2125,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/gitlab.txt",
-      "sha256": "262066acc79c3d91976c50e0eb99dd72edb2107f9b8d69e08f03d008493afc46",
+      "sha256": "48bd936612eeb06d1d1679c47669aadad25d8bdd8f9a600d647d7707da57885b",
       "bytes": 342,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/global.txt",
-      "sha256": "ce40ab248fa50133d7556200c32afc1111e616cd8b6192355c4eb333fa56b6e7",
+      "sha256": "1580a902dba73fe43ca29a9462e5bc064edf959556d65546fb0a1e6adaa201ba",
       "bytes": 17898,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/google.txt",
-      "sha256": "e7e25569a1bd8529fe0a52d99b789628a71379130f1629403b834a3eb81249b5",
+      "sha256": "138b0e23a0d7f980584f91b40ffeb4ea64a55f7473e8a2d22b3b59210848a879",
       "bytes": 13470,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/icloud_private_relay.txt",
-      "sha256": "af94b3c545b504f55530ad5fd91be4504202d2e2ccc26aad487ec24d55e7a213",
+      "sha256": "eb26b937b38c718950bc1bf579aa04b1043e63c2f92c05adceed8329822e02c4",
       "bytes": 480,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/lan.txt",
-      "sha256": "7afded83a9f07f358dab303c319a58a841bb3ab67f7884403925c1e8aacc2cad",
+      "sha256": "9a2642cb4cb87e67e5b22de31e5fdd4771d9a138d9201a427ee8a6e21ad8cd8b",
       "bytes": 1183,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/microsoft.txt",
-      "sha256": "5cb9f60755dcc7a6d57c0ae9ac36405fb55efa4191be45c7b1b62711a3f87cb8",
+      "sha256": "0aff773ce9d5ff42643c9abe1ca899deda6cc7e99908249550ce5796458dfbe4",
       "bytes": 1550,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/microsoft_cdn.txt",
-      "sha256": "2f345a37dbbbacc59eda96476827a71aeba7a4b6e85f853580999230e25b5d23",
+      "sha256": "a2c113a4ced2ed238548fe289ba5b3594c98756a0512a79f3a73474ca676d146",
       "bytes": 2042,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/my_git.txt",
-      "sha256": "f5fa4e0aa1de3eb646be26130701156343fa43462b1af4275064797100c9340b",
+      "sha256": "ba8728630aa5939de7b715da616816a8995f93dc66a1847beb09d02b51f0a8ba",
       "bytes": 507,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/my_plus.txt",
-      "sha256": "0c15bd47d450511d277224387173e7f99bcad854995fe390eeeb1a94ed921b03",
+      "sha256": "34b8bd24a1adbb4a6ed14773e5152bf9c1c05a8ee027f96662bbe4e73d5476d3",
       "bytes": 669,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/my_proxy.txt",
-      "sha256": "aa71ff5567deb00ee8ea48f7a8f072b6bb7c72f95366e9ac6a928c895f054ae3",
+      "sha256": "0f911e327c1e0a4f83183c6ba424390cb6ce2a70cc84ff6a2e6a4399ed58dd9c",
       "bytes": 641,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/my_reject.txt",
-      "sha256": "75ea5acd6e992e9cd0a141095e98c3d9ccc6986660034a063be341a76e49921e",
+      "sha256": "3d31b2aff48ac41305da2d1712bd44099babb24d0a8f6b086277f5332068944f",
       "bytes": 1294,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/my_tw.txt",
-      "sha256": "9bef49627bd255db884424e4d6e514a9dc5cfc66aa94a0a70c1c0c11cc57da24",
+      "sha256": "baf4f0019fc0387c841cfee4384c7ca53dac82fd8655338ea81263ed2076c263",
       "bytes": 500,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/my_us.txt",
-      "sha256": "4c4f3b273688a4220c3ebc45b4becaed7cb9641e326de3a716375712adcd8c63",
+      "sha256": "30d138ab9b53d86feffcbc6850216567b0a45bbf0982c1d59cd0dd6563c6f65c",
       "bytes": 474,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/neteasemusic.txt",
-      "sha256": "4b4581614a11776f8ccd4b28f7c436d80b3a709de1e956a2973acbd32a47e12a",
+      "sha256": "6e65ece7e754b4d16430f2869ffa127f4b6ff208ca93fa507b78d3c709791b63",
       "bytes": 373,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/netflix.txt",
-      "sha256": "2a43dc6b7433cbabd192ed0b8614f9b41c7974dac515dbf0f719c10dba1c27f0",
+      "sha256": "8b437de069fad2f5f37e7cc5167df0bff28a8a2be5f6afbcd1f4494e5a1619bd",
       "bytes": 785,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/openai.txt",
-      "sha256": "a9f3f5484d1a6f26e82f1f23750bc7f4228a42cd3f9aec97db85877f1a2ab0e8",
+      "sha256": "153a9a5d21267a27ac366826f52c9205623d05f5ba753390f07ade8c8d462d92",
       "bytes": 1010,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/primevideo.txt",
-      "sha256": "19a49b6e2b65562cffad1df674d6afec0f96ac507854ee243bc6b808a423b1f0",
+      "sha256": "0d797bbc98da0e41d8f1b5f53a4afbb762307248c49e635b9bd2c6228962f911",
       "bytes": 895,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/reject-drop.txt",
-      "sha256": "6dd3aa9a6f5888c7a6217442888aadcf6ca92a59e2d9a51e5d8345d3b239f6ae",
+      "sha256": "1bcb7d701da9c554cf2466e064b5f633c0279c84501f7f079cef91395c4a1b3a",
       "bytes": 939,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/reject-fmz.txt",
-      "sha256": "ad2928bd7c65033a08863dec10df960961b7a46db30b5e1e9606919e2e69084c",
+      "sha256": "4e668d2b357f1e7df744f3067662a38104fe7e19d280aec3d01a74bd25072a69",
       "bytes": 38901,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/reject-no-drop.txt",
-      "sha256": "a9d16cfd72d38bc3c2e16ef8d234051164f68104d374118635f37d32d4153a99",
+      "sha256": "b7e926ecc190f8c5a53c46949efd5ec8052dc4c54f0669bc58d8c89a8ef4523f",
       "bytes": 1138,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/reject.txt",
-      "sha256": "7bf8c38d22f363669718fdf97508c7773c84f29241da7c1d64c9f3405e368f6e",
+      "sha256": "1fa08e833323b02ec7d813530077c4726156a031ebed26ad561c64062d92bd90",
       "bytes": 3491252,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/reject_extra.txt",
-      "sha256": "c085876a145029b6a900f1b5c8d5588552a21e0b25379076983308e55ea98621",
+      "sha256": "665dd8599898dd65ffa944b5327cb3d7fdd6cedbd291f89783d54104f42c25d2",
       "bytes": 7594652,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/reject_phishing.txt",
-      "sha256": "2cefcfe1df02a4b11ab0f9108787df5702762aa46b2451f91438bad66db2a61a",
+      "sha256": "75ba2b80906e365df995de635cc339a85be3fa5117ee04da12204973fb029158",
       "bytes": 2906929,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/sogouinput.txt",
-      "sha256": "2190b99d38ff8b4c9b2ac73f6e89fc8d8589648edf7d5b6dc6ae40e230b69f7e",
+      "sha256": "e646bebfce19f2230ff7fd823ebc55c8cccd5713b13e386893f25179393807b6",
       "bytes": 501,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/speedtest.txt",
-      "sha256": "2697dbae261b46ae33d515a701f004b87547ebf0479177ad07f400032419b389",
+      "sha256": "95b4dd97022a1c63f24ec4ad3c3ffd3f0cc23e60dee53036bdac017133300db5",
       "bytes": 91567,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/spotify.txt",
-      "sha256": "8f13560351f130220c7af1a5fe2ff99eca699150b568ecfe827d71494845b249",
+      "sha256": "de4e15a517535b22e26dff4064dee74ddc03071146233816f188b39e21ac86b1",
       "bytes": 881,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/stream.txt",
-      "sha256": "5e2e56611791b07382f30eefb3484d97e6547ed6160c145d29fb3bc05494282b",
+      "sha256": "25bdbc2e5d7dc2d8e9a0cc78f68489a033a4826db9ba877ba1eabc0371ab464c",
       "bytes": 5100,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/stream_eu.txt",
-      "sha256": "fb8d782616af203f5b36c3c5807aebdef156290e27f58ea6de767bafb9726729",
+      "sha256": "2657491389eed1de822c4d74404cb68d581b29e75d710d6860f9b4e1e7114e97",
       "bytes": 445,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/stream_hk.txt",
-      "sha256": "a6438efdf26279cc947e9e325089cb92975a3ecb4ff0f58ecbd9c24d01840a81",
+      "sha256": "40e6922080d9d3ecf2e2b931233d44a5d75a039f2b0a0c776497e52a37a51226",
       "bytes": 904,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/stream_jp.txt",
-      "sha256": "c229827caa1f63c5702150430212fdeff61d6b642aa737f5dc750f990b2fc926",
+      "sha256": "e89b3ecaa1d51f8dc9f07ea8915d607f5808e74a96d9a62f5aaf270ee1b95204",
       "bytes": 719,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/stream_kr.txt",
-      "sha256": "b2800258c4bc80a41500edc51acc04fa338d109efdb40f91a3a70c94598bd247",
+      "sha256": "e87dafdf176a078f196eb7d0c5aa27b6c443c86a7d629957be24f2085963f698",
       "bytes": 380,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/stream_tw.txt",
-      "sha256": "24a80a3082a3d5f4129cf50ee66c0760c76419fbc5b763ff187a126b56ce1d0e",
+      "sha256": "e86f425b5e82768decd2c4b8d1efa620eb340150598b710f001a842a891ebed1",
       "bytes": 993,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/stream_us.txt",
-      "sha256": "3e5210aad47d6e073699a6da995535aaddf019b85386a1a845f61b6da87cefe5",
+      "sha256": "df30fe9bd3752d5f432b5f8f24c1377fcccd0258444dc221e772e336cc7e55f9",
       "bytes": 1053,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/telegram.txt",
-      "sha256": "1c41ddd9211de3913f6c1d5e040b9c1576fc1620a39bb2513190eeb939047418",
+      "sha256": "a8eb2feee523e4f1e1af36e5775292876e43b198a6dfe1b6709a332260e4e9b1",
       "bytes": 515,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/tiktok.txt",
-      "sha256": "e46efc4bb13daf15d98b24c85a51ea167e81756935a68e904968dbca0e03659a",
+      "sha256": "4c649906782dd30241344f18133f683b266c29216f331aa4db5c0785032ae814",
       "bytes": 1134,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/wechat.txt",
-      "sha256": "cd77d7a7ccbb43293e39d9625eeb4586dddf7db99e87925169b70491b3041026",
+      "sha256": "9f489cf198cc55dcab02c1a4f1022ab4d32e89e334dbe18ce69031691371131b",
       "bytes": 790,
       "origin": "generated"
     },
     {
       "path": "Clash/domainset/youtube.txt",
-      "sha256": "71ce3083cf2e3bb66ec0782c4dca4a7b2b4c5441a8fc208d9457966b1d1d562c",
+      "sha256": "e3a6aa01dd22ad46ec70777a0938ad757d58cfb1d8c3db6b5b495b593d783932",
       "bytes": 3057,
       "origin": "generated"
     },
     {
       "path": "Clash/domestic.txt",
-      "sha256": "75fae26efde079f183bb78dfb100b89d08bacf7dca978bfdac26c67a95f100f0",
+      "sha256": "f54783c2a44050f76fe3869a2c23240c50fe5757bced357fe01fb96d682f0fd7",
       "bytes": 22665,
       "origin": "generated"
     },
     {
       "path": "Clash/domestic_cdn.txt",
-      "sha256": "9a3aa41dac42c2e5e86b50cf2d2655c8859667b71a707165b16f0e501f0ea5bf",
+      "sha256": "1812adf144af57e10f069ad433e614bcf284e2e91c6fa05a1c1f4661181ef19e",
       "bytes": 1517,
       "origin": "generated"
     },
     {
       "path": "Clash/download.txt",
-      "sha256": "5702d4a954067f77e4ed789c32fe4e645e0d880cf9f74b403f692d9d9c07d732",
+      "sha256": "76881a66126371cf1ac6f2bfc3f5003bb979dc0e2935d1dd32c0fa9f45766b40",
       "bytes": 63237,
       "origin": "generated"
     },
     {
       "path": "Clash/download_cn.txt",
-      "sha256": "72482e67565d5629a9f34202315b0b09dd742f498b7a8b9849562fb89505b0db",
+      "sha256": "08dcb082bfa69b9c933e35707deb9b046bdabf17c621f75a9e5cc2215c1a376c",
       "bytes": 878,
       "origin": "generated"
     },
     {
       "path": "Clash/download_global.txt",
-      "sha256": "cc3cb256dbadf9e07b71b3d6ae6768bc9121311b485f5bdafd4e180a33ab6343",
+      "sha256": "b60783c4d1681255be49d1956d3b1e89bfae3a08ac60ef7e914c799da0798890",
       "bytes": 6647,
       "origin": "generated"
     },
     {
       "path": "Clash/emby.txt",
-      "sha256": "1acf7ecf9300fee15337519d43a9601249a94ef0fd5596ade5fb6d45cd205485",
+      "sha256": "6cee84ef596251ea65ce12a47086b449581df32db38c331831341e37a0be3e6e",
       "bytes": 7240,
       "origin": "generated"
     },
     {
       "path": "Clash/game_download.txt",
-      "sha256": "7461a43f6669de7fd9e6a0930a69858346479f7c6fd3165b821f832443fb5eef",
+      "sha256": "2f4439a233cb732668d311cd3a495fbe619082ca97ac74052a6bbcca029dc2d3",
       "bytes": 1995,
       "origin": "generated"
     },
     {
       "path": "Clash/github.txt",
-      "sha256": "7aee01d012138188f825f91618975a4f3ae81a83b73db8d8e2f838f1653fae7e",
+      "sha256": "9e6f915f769187a2320275640aee214de0903fb04cc67629327fbdfe50f3b762",
       "bytes": 2640,
       "origin": "generated"
     },
     {
       "path": "Clash/gitlab.txt",
-      "sha256": "83f5672ceabf044e597b37ba136bc93e23bdfda25006ca041769aa811f415668",
+      "sha256": "1d502083d10bd9b137b2ebdf9f859257635478697ceedfd8340144bc7e41139c",
       "bytes": 301,
       "origin": "generated"
     },
     {
       "path": "Clash/global.txt",
-      "sha256": "14bb4869ad323857b120bfba133a8364aa9a0674a7d15c208c000e8aa7444fe0",
+      "sha256": "004e5302579c70d597cb8abcece2f7b0f4d6e32be11a2bce177fc3c7940f6163",
       "bytes": 33235,
       "origin": "generated"
     },
     {
       "path": "Clash/google.txt",
-      "sha256": "5f76f56bd19557ac237d3213b433757aa1124983f7590f2de0999599d53325b9",
+      "sha256": "3302d0f57c5a9e370eca2530d7ee6ea014fa04287634f4713fa260e2ac0d7901",
       "bytes": 37519,
       "origin": "generated"
     },
     {
       "path": "Clash/icloud_private_relay.txt",
-      "sha256": "bafdf37e9fcfb314aecfec75714e8b093532dd23e7de7b82840d1d96f96b2356",
+      "sha256": "0190dbb6949346f9d7c5c7825fa811640427512eb3a19caf38cf0f3230e3f3c1",
       "bytes": 469,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/ai.txt",
-      "sha256": "a45b1c9cd26007086bd73f9f6a8a12822bda05666cbec583e15476ded37b4d91",
+      "sha256": "16f17a87b6c9292753422ba6d78590f7c06fbf4ca7fa0a92e170f3422671d669",
       "bytes": 31545,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/anthropic.txt",
-      "sha256": "f0a8f5b3d254b4d6100fed3a8b25c7b551606fc80f4f7439427258690591bb1a",
+      "sha256": "8c56718fdaf3e8965c05caa5f19983a7b5e9c79e3bf14bdc0c85a520a30a8cdf",
       "bytes": 494,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/apple.txt",
-      "sha256": "c771dacbcb853a5b2aec4324774a4ac9ab92c70fc0a01d6e2191f79a19fd0cc8",
+      "sha256": "086eb6489dc7841df4a1a4db716898cddb4860a0b4d5c5175536e8203ce94dc0",
       "bytes": 651,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/apple_services.txt",
-      "sha256": "a34be43e419113c3657ff35b4acfd65e8ef215f441884c179232d6e551d751ca",
+      "sha256": "0f7681273dc18dc94d45f882f4cc9631a658c03e6678de75aba953b0bd55c0d3",
       "bytes": 355,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/apple_services_ip.txt",
-      "sha256": "f7f7f8415c7c567082e3c9abb9171a612cd53bf54862e68adc5a664c9d815810",
+      "sha256": "3afd705c501b54a9225755111d70412abc9c0bc807b7da8bc54adeee28def1b7",
       "bytes": 675,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/cdn.txt",
-      "sha256": "d779054ddcba0402b228dc9bf576a03ca7e995dd19b5e0126a1bf8d5ef66eb92",
+      "sha256": "34636306d361d770374f3a81be18914aca5a5cede1c06bf064a43ac3550f8158",
       "bytes": 380,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/china_asn.txt",
-      "sha256": "c26e8b6ee2b15a1c5915c51276b5e79bb2ffdb27d840724c9789a123d18966e0",
+      "sha256": "fe4e5fb6ebd009bc87b9c160aa96035f7ca962cc6f7468cc666eadc80ec67ca4",
       "bytes": 250654,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/china_ip.txt",
-      "sha256": "888d4cf3b06ce18c6b8de4c6b4fd5df84048b7d9123d8cf5535e5acd49ad4993",
+      "sha256": "4950010b7353823fb079a734556bf6a233ac391b0929780fd939966346f6eff5",
       "bytes": 91335,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/china_ip_ipv6.txt",
-      "sha256": "c38bf4aadc513e4ff8a2ff320d4224040742b5bb3fab4591d5c571a9e203f596",
+      "sha256": "306f85a8ed8eea353733f0852ad9433c0666b3a723700e94cdb2d465cce8ddbc",
       "bytes": 34842,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/direct-fmz.txt",
-      "sha256": "f497492c4df7501d4d67b42cb118defeae361f93ae331352b27476458dec5fc6",
+      "sha256": "0298441f304670178cfdacd749e0de92f879dfe034718df4eee135bd30e5815b",
       "bytes": 473,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/domestic.txt",
-      "sha256": "2eb50081371c70a9f3792b12b3dd9e77766a5ca9b51d2ff5ac6aaf4a28b4c379",
+      "sha256": "15b983ee2143361b80ceb0f39297143ae94b95663ecd70107d2cef01d81606a6",
       "bytes": 400,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/download.txt",
-      "sha256": "d6c1a0259b276e4c1e2ae967ef0132e86ec3a8de7293064725439f86efcf2d15",
+      "sha256": "08d77d35f5353334b6d38ab9508d349c7f33775e21447882ba7950f01aa47404",
       "bytes": 704,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/emby.txt",
-      "sha256": "a8eaf092573dbb2607303e361cf195bc8d87310f9a74cd5e5e7c1be8ee9965bc",
+      "sha256": "631ffc0930d6796cb2792efb85793198a8c0c2140ae08f52f0107f03d609047f",
       "bytes": 788,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/google.txt",
-      "sha256": "be219ef7a9d4cc0f976fb600c60fdf1ebaae27667b48ece7dc9789ece9aa3d62",
+      "sha256": "030426efe33fba6a187cc8dee81be215ab0278cd88c45239a1d7f97c5d251e38",
       "bytes": 14407,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/lan.txt",
-      "sha256": "8de82756a96f327df0375b5c79b11bedf0d906ad628b7c9f6c8d21ef26062c8e",
+      "sha256": "ce3e2c894ff030f4f8bb48a7061cbf921df5bd6837050942191540ee5116c608",
       "bytes": 525,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/neteasemusic.txt",
-      "sha256": "b8ec33574453b56610841d29ea0b479934eafd59fa13de9c6bcd43b756558794",
+      "sha256": "a7e89c45a29dde229543b0e1f0000da23302846a533cd8960ee9cd66f02a1609",
       "bytes": 939,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/netflix.txt",
-      "sha256": "0c35eed9194c8ee1e4968094d96282c68f6bc8a8b30e67837cd3ff9d40446690",
+      "sha256": "c2dc3dd972dfaba55a4b4b65031792ad20b600273b382c1622f7e0b52cf29aab",
       "bytes": 4999,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/openai.txt",
-      "sha256": "fdacae0f0135240c86505654410368d2c5302117fc472ac3bb10addc13813933",
-      "bytes": 31509,
+      "sha256": "5b4b7c209ddb36f6842770a88481113bbdeaedd2c37135761019dd19dff09cfb",
+      "bytes": 31075,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/reject-fmz.txt",
-      "sha256": "951fb0a4403183c55dd46450fccc064c9c7ce57192ea484d7a78ecabc67dcacc",
+      "sha256": "9a360700a6b5195d0b2b407612cfb4ca5166728bde4d23b6d5a32896db70d58c",
       "bytes": 1180,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/reject.txt",
-      "sha256": "b45ab546239b24175e7e20b316b2c675177adf0b279405f1dfe05570240163ee",
+      "sha256": "0d84f7415c9c787e412fb6c9d63176be91f9d65bd5f41815c750e738525a57c8",
       "bytes": 20417,
       "origin": "generated"
     },
@@ -727,391 +722,391 @@
     },
     {
       "path": "Clash/ip/stream.txt",
-      "sha256": "bdd30baedf5166c9fe6262a1bf91407a9d26308e89e97b6cbc747ca0afeb22ea",
+      "sha256": "050f6aa25264d5587cf8b133c1725b73827c8de1876ea644af3e12a0e68eab77",
       "bytes": 976,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/telegram.txt",
-      "sha256": "5fe5045073f01279e9c479715b808619377f68b2d55d3ef93c0b92b66fd04832",
+      "sha256": "e968f63fb38623a63534fe4ae45113e62d965c9b4ed53581faed97b1d6ebb60d",
       "bytes": 881,
       "origin": "generated"
     },
     {
       "path": "Clash/ip/wechat.txt",
-      "sha256": "0c34fdae2a2dc6d83c7464251009fd27441163560bba990c5b7628fddb5044f4",
+      "sha256": "4f06298472635b3f92ad4e045495bd827e9b1aa86c43135c28605d24b67a924a",
       "bytes": 3171,
       "origin": "generated"
     },
     {
       "path": "Clash/lan.txt",
-      "sha256": "019843c5a0e4cf0347196f840a441b374ae5eaf8d1f84833ffb74b03bda2adde",
+      "sha256": "19c76e55d89da4abade22c8c4c7bee2ff68551a772a0ce9a9263af17ffd6ec1e",
       "bytes": 1884,
       "origin": "generated"
     },
     {
       "path": "Clash/microsoft.txt",
-      "sha256": "f12679334bd909635c1743369445c9e01cb9cc8c52c5b76a506adf149992b94a",
+      "sha256": "60ed811ba69bc454cb28ff1586d5f49916a389358011bfc039d1461313633273",
       "bytes": 2525,
       "origin": "generated"
     },
     {
       "path": "Clash/microsoft_cdn.txt",
-      "sha256": "092866bd29bdaeda975a022cb5d50a46cca9bb2ec9a4f51b158b6310a2ca5b0f",
+      "sha256": "10bb5b311ddc3c76aba990eccc091f78320712775eaeaeba2b484c1c1165e325",
       "bytes": 2528,
       "origin": "generated"
     },
     {
       "path": "Clash/my_git.txt",
-      "sha256": "f36fd3adad1bf5809555287ca1c290d8fffe0c7b400542b8dd04c8a485eb0b23",
+      "sha256": "245fff635b2c6d7f231b639e100112ed90afcf5579da0e7a09e95b3a1f5b84cd",
       "bytes": 513,
       "origin": "generated"
     },
     {
       "path": "Clash/my_plus.txt",
-      "sha256": "1e00724650f1c0e22151f484b90ed745e253562fd2467adfd1cb42c9835ed3cc",
+      "sha256": "ab9c956b50260274c858587dcc5c8d39aec084ed3c170bad545dca7bb94a92b0",
       "bytes": 771,
       "origin": "generated"
     },
     {
       "path": "Clash/my_proxy.txt",
-      "sha256": "18e79d84a9b228e2150d14ee704414f1fae184d522fc2fb8df9655688870771a",
+      "sha256": "3ddf96db55fc2f9bba1bb3bdbacdfe25bdac97bea3f119d92427a1edeaf41bac",
       "bytes": 750,
       "origin": "generated"
     },
     {
       "path": "Clash/my_reject.txt",
-      "sha256": "862b679c8de2c32fee15f5ab5d3d8d6db47a6e1530afe2ef0682cad9555db210",
+      "sha256": "a7a55b2737636ffacc5fa9d1d9f43081d8da5a9bbab8ebed5891d5e4ed5f6801",
       "bytes": 2022,
       "origin": "generated"
     },
     {
       "path": "Clash/my_tw.txt",
-      "sha256": "fc6b3ccab6a5faafce0c04fc92819a22ea9e6d491ff3b6ff71f9546b8cddd8b7",
+      "sha256": "330df3e433ec2907f045150fc20747dd9912a03c6a39df89464975782eda2f13",
       "bytes": 638,
       "origin": "generated"
     },
     {
       "path": "Clash/my_us.txt",
-      "sha256": "1493a4e55e8777b78a89080c2479c6d7b930d0299aa3072d120dfb1414a12c54",
+      "sha256": "45862db4464ef1e9288aded74a710720d0722d297ec3fcae0311e02148e91aae",
       "bytes": 473,
       "origin": "generated"
     },
     {
       "path": "Clash/neteasemusic.txt",
-      "sha256": "804d2e11c7e5047c139c6185a0e39c24425f9a8eaa785aaddd21fa2c15c5ad2f",
+      "sha256": "d15ab4345d4eae7bfcf31651d569fc384b34d528233db6a7cacf94b1de1b2744",
       "bytes": 962,
       "origin": "generated"
     },
     {
       "path": "Clash/netflix.txt",
-      "sha256": "828b1f39c87720d0a81252a56b01c17a441bfd27d67ccb9894baffe874496245",
+      "sha256": "98a008049158b51b074aabea3c1cdb95212a52df05ec2e45ccd3902a3b2c732c",
       "bytes": 5663,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/ads.txt",
-      "sha256": "a825fb8b4d610b89dad0089f011008737fed699a5f1826b72ba2d97fdecdb0bb",
+      "sha256": "449a52111d1630b5a6d539b82e707fed4c5f035ab8fc23b0d56464a25d5aeea1",
       "bytes": 32034,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/ai.txt",
-      "sha256": "44ac05d3200d732938c9e2ea6f2a11a49d820a5de6080be4f64d6c6824ff69ad",
+      "sha256": "dcadbd91b5cccfca9de0e71204f677174cc25c132e91d12e1c6b15060128a65d",
       "bytes": 9790,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/amazon.txt",
-      "sha256": "c5d188b193f83bd5f4e4bb4d6907ed6426d3db48ecc2b6dc8a9ee3e4dbbb7e97",
+      "sha256": "557b15da900114b38856538a001760acd260110ec73bdb4f12f0628dd1a37791",
       "bytes": 7221,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/anthropic.txt",
-      "sha256": "b746537602e69cfd87aaeaf3016a38af85bd3e8bdfe770a6bb5e3da96d6ecff0",
+      "sha256": "0e99640be6c4fdee4de43b55ffbfcd8b84e2fc76f782b4827c10ed7e6b66d656",
       "bytes": 971,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/apple.txt",
-      "sha256": "1735c12fb7a2a7915b865c8f133e17402f00004d468795726e29fdc361496a22",
+      "sha256": "db77c0a5f70750074e6cd2fea78381410996465e808ad48f81256182fdc68e73",
       "bytes": 3269,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/apple_cdn.txt",
-      "sha256": "e81e3abf46b11876c36e47550363fb69f921d5cfced985e8c69006d821aacc96",
+      "sha256": "930d8844b4907d4cdafcd1ab4edd62a2a7a8514b4518c62a1efcc9da4501bef9",
       "bytes": 6500,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/apple_cn.txt",
-      "sha256": "83586634bcc5c5105ff96bb6a930124403c3424cf7a02f66d2226c67a0bf19f2",
+      "sha256": "abaa70c2697ba47f831990eabd381d2cc65d8010a983d3f83486b63becc3103e",
       "bytes": 658,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/apple_intelligence.txt",
-      "sha256": "076415029d3a5be6e5571f91f377617ccb0afc5b534dfdfb1ea43e11e5dfde44",
+      "sha256": "22b7853f19695c1871a67b342fa88a453c0369b34668c5ed39c59e6127bb3d32",
       "bytes": 537,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/apple_services.txt",
-      "sha256": "c9de6d2e529287ab58a0c05a028482d0c8f30e02c282543f4a6ba6deb508814f",
+      "sha256": "435a7447538dcef3dce5711a01ba426ad87ff413eb8addfa459436c99e727b45",
       "bytes": 1034,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/apple_services_ip.txt",
-      "sha256": "48b2e6d1f65c4fc7f328f71814012cdfe6c939e86562df29653263087e02d50c",
+      "sha256": "a81d92596db0b843b30aee467b6eb743bd85e6f55ba8edf6b5871f2411f6ab5d",
       "bytes": 381,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/bilibili.txt",
-      "sha256": "0a9a115b13086f48da03a4c79917f57f4b226ada9570c40a2523c1be7caba1c9",
+      "sha256": "9c8ed83ba78af293b1936ce01eba4f7df1eb5581fd512910a128f532fa9996f1",
       "bytes": 1937,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/biliintl.txt",
-      "sha256": "3850046935a079b31c19cf5041343efe2c88a84c755d994174347a4e108eb9b9",
+      "sha256": "d95288af127b7d2be84e53bf8f9803ea367ee0e0e1b0bac753007dcba5c5411a",
       "bytes": 573,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/cdn.txt",
-      "sha256": "0d12f3bb8367e46d309a451f194dbbbdc7aa4fa008eccb2371f9d2f633bb06c5",
+      "sha256": "5cef940c0fa4e36b4fe3b6e8fcb15dd45cef665bfc1f14e8b02cec30fb8d5ead",
       "bytes": 132731,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/china_ip.txt",
-      "sha256": "a53f9269a6fc4f6e9cc872a0d7d15e43b0f5b8e200c6aaf6a31e78862c11401d",
+      "sha256": "aa93cde2e143296e09fac42de81723ea6cd49f7bd903065f938e57c1988f254f",
       "bytes": 397,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/china_ip_ipv6.txt",
-      "sha256": "b9562c2e951f1304b62c145d0a098123cac791c8fd2469f945b0964e84d5aad8",
+      "sha256": "258d02c7efdd65b4e78c14579beebfb23ce89b6dbe16eb38da0c0726f4f4992f",
       "bytes": 402,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/direct-fmz.txt",
-      "sha256": "62baf47d980a47ca32005f88631444265a6225ea07a2f1dd922c297f73e4f5ae",
+      "sha256": "974b69460c39980721fa4cf37d29045fea260876a2c81de43d7aa5e45f7970c1",
       "bytes": 2084,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/direct.txt",
-      "sha256": "57399e6488c2e766114cd21f13d71bdf25819d84ac1252f20cb7bcd6dd52ff42",
+      "sha256": "a42cb1909c1325c710ed4fc9ae1c83d677b5393c8f290f616a5199cafded1f5d",
       "bytes": 6226,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/disney.txt",
-      "sha256": "ba7f2f5b3b0b4b1e8f4ae83c89a750d747cfe61356e8c5c494b1df2f84e2d68a",
+      "sha256": "41822dcde97c02b93c1316e625c3f1ae1cc643dd462d7b4ce458cd96ae8a85a2",
       "bytes": 7063,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/domestic.txt",
-      "sha256": "bdcf2b08d6e75a54cefb42ec8a2fe2457cfbd4c859e4b774e9fc9de2b9360aeb",
+      "sha256": "ec209c4f8211baf181c4fc0aec68914a66f88952cd0116eb5d8ac25d9eea065a",
       "bytes": 22681,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/domestic_cdn.txt",
-      "sha256": "83776f2fd6af4185b1a3b1dc6221dd08814fd6260e3904f488c22e14559ff8f3",
+      "sha256": "f88be3ae12926df4218d78b43a8ff4b79e07d72b1a9f57f3fcfbcd0b6227da15",
       "bytes": 1600,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/download.txt",
-      "sha256": "4e8085a7d354e1b02f121d9f47a7ce92b253975fbd7a4309da74ae64d7e75a8a",
+      "sha256": "cf84a5325ed63dfe3ed0078469ac1b9e89e5d5f63f2cf217c7e6da6c31a93fc4",
       "bytes": 62930,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/download_cn.txt",
-      "sha256": "a3dfe8e2293ea140a98bbf8525a91d400a038256255cef6f8009a0aca98ed11c",
+      "sha256": "e7e89e890a7ddb758e91200421f75751e42c6620cfa6e2125b4862f763a0fc43",
       "bytes": 961,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/download_global.txt",
-      "sha256": "4c23159ae29a003be251bf1826290c2fb1c8ef6b58220ecb4bfe1c32bd7cdba5",
+      "sha256": "842c157f850169799c6e9b47de44b6f08cbd534db503fb83c236c623aac9e9a1",
       "bytes": 6730,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/emby.txt",
-      "sha256": "ba24ae2ae062f8f636ad9cfdcba8157029b652a3acacb3cc140fe094e93974cb",
+      "sha256": "c8f281db2fd62b5d50d707a5ee8ac68069e07b44f50b5e93f984c9a669001ff2",
       "bytes": 6841,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/game_download.txt",
-      "sha256": "ed43d5a141bcdfe6d454c596c6f62af1c89e92ed1a93520b5290f00fd4ffa524",
+      "sha256": "97186fb36ba3970ac4e8f9aa13a26b16f5f0b7f47392f7154c15dbaf75f79138",
       "bytes": 2078,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/github.txt",
-      "sha256": "3049815caa88d74b9b785353127bd3254bfdf25945355019a7ce8e2f97445d9e",
+      "sha256": "1fa70a91750dd823d2e58f9e220869690615f6e62e8264075f047cd5d3732eaa",
       "bytes": 2723,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/gitlab.txt",
-      "sha256": "21a5cb76ae3991a1301e07f663127745a2a14be11945923d22585ea19562edaa",
+      "sha256": "7eea20a0edb05cffa568b99000e51e411e7116836885ae0609489bb8e48abed3",
       "bytes": 384,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/global.txt",
-      "sha256": "316cd6c1a8580ff355cfd8b0117d731ceff9a8efee672b1fa8abb1d5cfe4e13b",
+      "sha256": "f3f6db041abd9c89dea3a647512e3be412631f32ff2e588d612049e2d62fdd94",
       "bytes": 33318,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/google.txt",
-      "sha256": "bbb220ee86e70a5fb343a1880a72c58fe62c7352777ba728e7a1b622c8944abf",
+      "sha256": "b8a790e5ef6e8ae07fa1a043e0160e549337dab066dfe41ae218efcb4fe05e8b",
       "bytes": 23574,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/icloud_private_relay.txt",
-      "sha256": "d9fc50dbf84df2a3d2436173da0149b87eedb57f294df0601b6d32cbc68139c8",
+      "sha256": "0a17b94526ac916567a9352f1fb7066a2799e2e0e90ab5adedbede297e7cb7d3",
       "bytes": 552,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/lan.txt",
-      "sha256": "70920d35b1dd1cee11c48f47acaac9967dcbf04bc626e69a66e5e0db53328900",
+      "sha256": "044b2b1a8129b64929e45ef69867df051d895294b943f8e41a320bcc4a414abd",
       "bytes": 1746,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/microsoft.txt",
-      "sha256": "e57097de17e18c752ebac269058727b351431da1632c0d770b82f1e16029e33d",
+      "sha256": "4b929ae86818f5db48975470329cfba7ff1557762573181cd7eebe0bfe3a7533",
       "bytes": 2608,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/microsoft_cdn.txt",
-      "sha256": "e8526a96e9c55e3b9a859b3250ee3921a4d8ade763a6e24e3ffa6269ecb003e8",
+      "sha256": "c199f30db176d89b1495a6d571872331c4e251d6433f99026b2ec00f8644b6f2",
       "bytes": 2611,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/my_git.txt",
-      "sha256": "9e25353c67d6832b9dd4cd6788c17e64276d458d503f1dc683488ddc283b2ddf",
+      "sha256": "654a0949442536467aadbba135f28e028f73a6c66eaf7a41ffb85a48247b7b53",
       "bytes": 596,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/my_plus.txt",
-      "sha256": "f68d572dc367e56e2e6e7a0715d0bd520f77d8a56591a81585bd5682f686550c",
+      "sha256": "1f1fa774e9a0bce2b6db61c10d40c7fe6aec254f7c6e63ce980bd91f6025caf6",
       "bytes": 854,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/my_proxy.txt",
-      "sha256": "7da89186ce748e00d84bef38d6bb251e76ebe62edd3accc93688d26d314e5e77",
+      "sha256": "d14fcdba0e884ab088f9b58eea5ebfc5cbec6a90de58461166ee010bdac0690e",
       "bytes": 833,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/my_reject.txt",
-      "sha256": "746a1bd8a11fe199ea2279a802c26dd7f263165b6b5d15e8622a6a9c2a12bfe4",
+      "sha256": "a0f661cba511fd967207989e7d91d7dee9b61878216805c2f88771b765675c05",
       "bytes": 2105,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/my_tw.txt",
-      "sha256": "095a93d5d94c151a903e78e9e85436ffd6493f111fe6a70c7f5381d05c66b6db",
+      "sha256": "b2bde4d301d50860a682c2f047773cfd456f21251fdd189dd02b40e47d720b14",
       "bytes": 721,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/my_us.txt",
-      "sha256": "c15ebcdbb0ba74da0d5524847ecaff74b6055d49377aa47c5e035b73c9b4d25f",
+      "sha256": "fc848c993619e06822e5e7d7b6ca766dd483ea055f46f8feceb610252b4f2c8f",
       "bytes": 556,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/neteasemusic.txt",
-      "sha256": "77cdde79189e8a42c2e1573f2890d436d21cccc6f6bb30fcc8d125c0075a547c",
+      "sha256": "7a03559d137d17ac16cdc7d1842aacf0d5d0f54461ff9561bf9fdbd724652811",
       "bytes": 427,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/netflix.txt",
-      "sha256": "c90088b2fed6184d83b5269d57a2d4a37600a399dd5b39349124ab629069d57a",
+      "sha256": "4f003e58a21dc61340b2f7a39c9ef0588bd2a7e6f5a3accafe95130011fc9522",
       "bytes": 1096,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/openai.txt",
-      "sha256": "f3e450e0450fb2b37bf208e737cef6ef7ab48bd50c90da464bff925fc3cdd6a4",
+      "sha256": "03befebc196aec30593020d54463cca99e7c3d96f7b818dd048bc45d82448bc9",
       "bytes": 1380,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/primevideo.txt",
-      "sha256": "ca8a196b069e9c916cc77208f768faeef5bb3e86953d646d248da77ca59904b7",
+      "sha256": "409829de4f7256dbc3b8681934e7065b652b7ac5d0de7541a95de306c34f362e",
       "bytes": 1156,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/reject-drop.txt",
-      "sha256": "572a12d7813623c773d10acf5590baf9ff14293c6ff85a69b895ca334541aa74",
+      "sha256": "88522d46e3f92c82fd129774d34cc089dfe1fd8f7b780d2a1c85c12dc878bf45",
       "bytes": 1323,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/reject-fmz.txt",
-      "sha256": "c3a726cff42e6492bdd444c9838c3af480164ba56eb74e6d3da62537856da627",
+      "sha256": "ea5f5bffe258b847d557afee4abd5ab22028b31210df80fa8401ee8f2be9fd3e",
       "bytes": 64928,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/reject-no-drop.txt",
-      "sha256": "b4df1f2284708f2684fd5949d35e17ad4acaa2e1db7eb2cd3275a15e1f919a28",
+      "sha256": "356aa72a0a886b5ae26566be3d5c6e7c65369e010417eadd4bb870065df78265",
       "bytes": 2009,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/reject.txt",
-      "sha256": "92612215ad22804f392444cda56f4bfd84512c02fb883f0f4afa70394c21c3fa",
+      "sha256": "f9bf2f0e64d18e48f18168b9d05cab5b55622b32681d086f8bd9199bd6209711",
       "bytes": 5274690,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/reject_extra.txt",
-      "sha256": "ccde49b345d17f7c3645aebc987226ce5d1fae894f40f36b03e4ad802aa926d1",
+      "sha256": "b22967ad06cfc4f4b07bda924bb4d07e20115b4d5f5459e44b371c9260877f64",
       "bytes": 11963128,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/reject_phishing.txt",
-      "sha256": "8cfc671df8db98315510d0448fad858866f7a9b86cc4bb8b01915c7c6b0c87b7",
+      "sha256": "0380973b04924eb448ef54a4a14918b2bd3d9b98d51f4687d99b1f72ec6099de",
       "bytes": 4461583,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/sogouinput.txt",
-      "sha256": "c0919a8cb672294c006f742fd901c909aa38eca67f1a2be7d0a5cedeb162566a",
+      "sha256": "77799a42e86ebc826f3cdfd442bf6089b20276eb26d1f0239219ac5be9b567e6",
       "bytes": 715,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/speedtest.txt",
-      "sha256": "5b8a99487778b7606473a91b3ef16efe2b6f6e04426d85e03980432aada5d40b",
+      "sha256": "4656baa9b08c07a90006f55d8a753ae1590b70fe0b40e24a11661d5a629dbb84",
       "bytes": 117075,
       "origin": "generated"
     },
@@ -1129,133 +1124,133 @@
     },
     {
       "path": "Clash/non_ip/spotify.txt",
-      "sha256": "25c9923f10dbddb61effc02f30494e5d455a0ba64bfc2a7a633f0264ca82fb42",
+      "sha256": "9a2472e9e25235233764c96400e1d6aadbe7e56b0e5b99a66aaa07c487dc51df",
       "bytes": 1169,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/stream.txt",
-      "sha256": "e17f04d8ffe55de25b0681dbc8d72abba2f91e90bae3b48af9d86381883dde6c",
+      "sha256": "adf4e0a7dacb10ad0d6d787d578142509a01dfa1e90bd7149c85d17662a8de2d",
       "bytes": 8808,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/stream_eu.txt",
-      "sha256": "3feb2dfca596d7945cb741cbe046bf2763851f66f52e2fb5200575af1503c172",
+      "sha256": "a2ace6f964039ba11f5b6130db6d56295332d1503b67855f22e511db1b1f619b",
       "bytes": 582,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/stream_hk.txt",
-      "sha256": "454e47b3fa33b602231c474c7ee22f00482649d288de07ac3378c0f2b30d3f8e",
+      "sha256": "c825586f1fb590b84b0d9bda60e8db54495cad98a5acf485c3a178290b5624c5",
       "bytes": 1388,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/stream_jp.txt",
-      "sha256": "3c7559f66da894403a4d1cb5c15bccfc47350378797b853fcce9578f317ca1c9",
+      "sha256": "e855f0fe4f5fbbc4c8b6614addef6f2bf0981a2241db6cb6c75183a41984d013",
       "bytes": 1044,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/stream_kr.txt",
-      "sha256": "52f056fbe428e071b923747a0a92b511d8bd44af76e98c4266657de67c15b6c0",
+      "sha256": "5dfed78c6155cacc3dad2387f9a71036082559450898531860f40b2a76a7c5d9",
       "bytes": 434,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/stream_tw.txt",
-      "sha256": "bf078987760e6c7049b90c160c4930363af6c3eaada5a026f22089d562024475",
+      "sha256": "d1ddaf761a82d048bd7f1409e23e582ab0d3a2f356a02e92aa13324b3434ce72",
       "bytes": 1377,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/stream_us.txt",
-      "sha256": "05d58227dc8c09c1b6463bd839d1e7aa8506ae3a2da8684c36084d1f351d472f",
+      "sha256": "fdbf95e8bf616fe3fd87fd22f85a4b269d82338e3b960a3066d719390bd1a6bc",
       "bytes": 1544,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/telegram.txt",
-      "sha256": "8b021597f24f2ea3298b154abbb4bed4eba080d8ef7b89c02344379b02e72cbf",
+      "sha256": "7629d74e936b422fd5ff68fac6fc46602c3335f0a57519ddae5e490b193a3cf4",
       "bytes": 713,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/tiktok.txt",
-      "sha256": "ee5b7b4b4320280709910866de16d3866e1f6642c954eb607640ce3f4d2b80ea",
+      "sha256": "6c87f406cb2b936d8d8cc5c1482244f3399419b3603fe54c76eebb2b0673c95d",
       "bytes": 1595,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/wechat.txt",
-      "sha256": "a2cbcf72e8c01881fa4910f45ff0b4ee3c90ea9041636386682cba28f4aedfe0",
+      "sha256": "95f37f20eb6995346538430892e799b312d02ecbf91b4c733ded0e3c86fea49d",
       "bytes": 7377,
       "origin": "generated"
     },
     {
       "path": "Clash/non_ip/youtube.txt",
-      "sha256": "3234e0e1de403c5961c8007d03055574db0c7ee3b3dfd8306243e054e0350757",
+      "sha256": "a36e010b287c9d4edaf498ff0cc91123de3ba5db8794fdbb9442a48f6490b94a",
       "bytes": 5199,
       "origin": "generated"
     },
     {
       "path": "Clash/openai.txt",
-      "sha256": "ff9622565c1e6ffe0bb573347a40e80bf6bb5872e5abcd998596b66d8a222c5e",
-      "bytes": 32427,
+      "sha256": "b881c0a0da32947d3a5fdf28c2854fe4912ddb33ea3a1da7b44cd547415c765a",
+      "bytes": 31993,
       "origin": "generated"
     },
     {
       "path": "Clash/primevideo.txt",
-      "sha256": "bab95e8a8008a3613fb0fa6bfe1cd59e8ee17ad207e271ca1bd860bd3a9854fd",
+      "sha256": "800daa4ff0a0dd461ade20b62f8f1f5652694e90ad1fd57710214a8182e49ba0",
       "bytes": 1073,
       "origin": "generated"
     },
     {
       "path": "Clash/reject-drop.txt",
-      "sha256": "478a29d73ff3c708abfeda450827bf636cb47fd4e03f2e7f4688e59482aafb6d",
+      "sha256": "b00fb307d52bb2e059d632660fee81c5ceb56d8a1dad900be4141dd1f7ca8bb0",
       "bytes": 1240,
       "origin": "generated"
     },
     {
       "path": "Clash/reject-fmz.txt",
-      "sha256": "f312552688f8ec4aadee236a9ba97fa91222c53039da61970c1465434fb9e686",
+      "sha256": "a285fe3f8020453477bc595553c19d0366ce26e1bde63ea1c4e6cadd8bc400d5",
       "bytes": 65615,
       "origin": "generated"
     },
     {
       "path": "Clash/reject-no-drop.txt",
-      "sha256": "e8fa97306f9c9958495e3a7b209cbd5464979fc43cacbb7b6c5656f3ea5001a3",
+      "sha256": "7615c8ac4dbad980ef8619b21557a5222533554ef62f6f4213aa1c5c4368f35c",
       "bytes": 1926,
       "origin": "generated"
     },
     {
       "path": "Clash/reject.txt",
-      "sha256": "0b696bf84711258c88380905f1603b891f67196e91d3c976839e4897f0decce2",
+      "sha256": "363d628fda1f6387b66bd62476228fc8115ace303b2632f57048dd7a45c7b2ed",
       "bytes": 5294647,
       "origin": "generated"
     },
     {
       "path": "Clash/reject_extra.txt",
-      "sha256": "0d7e85a0bf8417b41989d870a445d2530e63bf5115b93cc733452a29118fa24d",
+      "sha256": "1e9288f2019b403f21ecfa5872d0efa78e22cbf68220097538bf62a318032844",
       "bytes": 11963045,
       "origin": "generated"
     },
     {
       "path": "Clash/reject_phishing.txt",
-      "sha256": "ba6d8d32f15d398d51e1214dea43262fed9c99e64c7b4a8386ed7c6ddc7315a0",
+      "sha256": "f64f0cbbff44fa50b14949a23a2b26c9daa472e116b144611221c83b48d2d408",
       "bytes": 4461500,
       "origin": "generated"
     },
     {
       "path": "Clash/sogouinput.txt",
-      "sha256": "03e15b4e3f17314f57969be2472b5e6b2f88b8b5a2d6d566e5bb92762c943a45",
+      "sha256": "9619376ac2c4d3d2983084a74c0838aed48e5c70b10273b7d8aa6be982e217ed",
       "bytes": 632,
       "origin": "generated"
     },
     {
       "path": "Clash/speedtest.txt",
-      "sha256": "77ba3616946b81a88c08558192fde186d4a3e431bb3648212b51e9e2f4715430",
+      "sha256": "ecdb1f90986e0b4d554312d81c5d7c6ae77437e19856a99e155ff0e9ca785f9f",
       "bytes": 116992,
       "origin": "generated"
     },
@@ -1273,85 +1268,85 @@
     },
     {
       "path": "Clash/spotify.txt",
-      "sha256": "97ec36ba7e15601358e110c0e37913d514753d180db2c5ec8038911044649928",
+      "sha256": "75b3a68b6f04b112354ec2612dbd8033bb5d917a46c9b633d77b02c1c83a1f13",
       "bytes": 1086,
       "origin": "generated"
     },
     {
       "path": "Clash/stream.txt",
-      "sha256": "78d3afb65f5550d60fc72f88f58996f4321cc16cf775b02bb350b0934cb492d2",
+      "sha256": "cfd1f5aa0de261916926b5431492076194eb777a94fa81fffc4083f80e66b00c",
       "bytes": 9385,
       "origin": "generated"
     },
     {
       "path": "Clash/stream_eu.txt",
-      "sha256": "a35f818782315bcfbbd4272344cecdd52dfb01d310c3c953e8f01b5e1a114898",
+      "sha256": "3ce87445585df2048ae490628158e9128347abf1541af93c866f7b03b6fcfb64",
       "bytes": 499,
       "origin": "generated"
     },
     {
       "path": "Clash/stream_hk.txt",
-      "sha256": "d5de411eb64e23bd2bd30e71c91a3df4ff2e65107d1378721dd768c7c118ff2e",
+      "sha256": "65d90a687631678561866fbf7cd5f18f1a6cbfad498ca950839db5c4e7663fa9",
       "bytes": 1305,
       "origin": "generated"
     },
     {
       "path": "Clash/stream_jp.txt",
-      "sha256": "5c9a8449bc5935c9196c3fd69d45a9b1061dd806a0e081ecd5a3727f230f1c84",
+      "sha256": "e80c6d6d437734d8bfea0d32eab1e25a593bacb199bb850f2b20c8b9122ed1fd",
       "bytes": 961,
       "origin": "generated"
     },
     {
       "path": "Clash/stream_kr.txt",
-      "sha256": "0d5a491165a0b5197b8d9607197cee3e96042e537f76325aecec2c7ae4347670",
+      "sha256": "f681a5a8ed0bcae30a707688219c908be8cfe88be485228de0e35a33e08d0450",
       "bytes": 351,
       "origin": "generated"
     },
     {
       "path": "Clash/stream_tw.txt",
-      "sha256": "75f54eb4999af099677c9d2f7a91673d90f92b22812d86f1b117a6017ad36d0c",
+      "sha256": "41e2bce8589f19506b71d7bdb1171adcb0a1ed49086d271cbdff8c472b1c6866",
       "bytes": 1294,
       "origin": "generated"
     },
     {
       "path": "Clash/stream_us.txt",
-      "sha256": "17dc51814cb3e62543679f9ff0bb6b15dd61d05d09af814e9f815d8c942cd525",
+      "sha256": "a8defef9c201f62e590008c6e68ec3fa6a4c4a2781136571c7bdba6a09149650",
       "bytes": 1461,
       "origin": "generated"
     },
     {
       "path": "Clash/telegram.txt",
-      "sha256": "2a687a921219a71983fc29b47ab524675210cbebba0f41087cc0f9680506e22b",
+      "sha256": "136e3ce000ac61fd468ab7e432fccc0995d2825f56fab84e2e300a68dec6e47c",
       "bytes": 1197,
       "origin": "generated"
     },
     {
       "path": "Clash/tiktok.txt",
-      "sha256": "7466cfa65cdc95972cee9740607ffdf3890ed5b3446c3bb471a5c6f63b0ac891",
+      "sha256": "24992858836f6e85096edabb5d4540d75612ce7875772f89caaad15589de2009",
       "bytes": 1512,
       "origin": "generated"
     },
     {
       "path": "Clash/wechat.txt",
-      "sha256": "d2647d87c64a3b982b1067479400ded360e2926bd2322525bd2fcbf965f74483",
+      "sha256": "371b73844bd2faf4c3afaee5e80dfe6f7d2dec61eace1557b5e9588d13ddba22",
       "bytes": 10139,
       "origin": "generated"
     },
     {
       "path": "Clash/youtube.txt",
-      "sha256": "25b1636f1e717701f03979cdc82d8ba2690767a55862db6bda61ee21a6d2bc9a",
+      "sha256": "a0c993b43a5c5d12f89bfc4f83454c47de2d00ab991551fe0562c03322b20768",
       "bytes": 5116,
       "origin": "generated"
     },
     {
       "path": "GeoIP/chnroutes2.mmdb",
-      "sha256": "5a408f6e4f88900db5a409e65969ad4ba1e96dc054521b2118a58faddce0deb0",
-      "bytes": 83786,
+      "sha256": "a664c813d95d03d4c05381ae33936150dfe2eabc8a703766794059258c233059",
+      "bytes": 83732,
       "origin": "generated"
     },
     {
       "path": "GeoIP/country.mmdb",
-      "sha256": "e7849e8fd463c66297b91f20b9ffb5cc75c4bb260c54209deb0c0bd4305d57b2",
+      "sha256": "f5b0a55b428773f671441b76403536ebb773b70bfd338077433accececda351c",
       "bytes": 11848215,
       "origin": "generated"
     },
@@ -1375,32 +1370,32 @@
     },
     {
       "path": "Internal/module-dependency-audit.json",
-      "sha256": "d856b1acf25020687f3f9f72bc86b340b29d65e21aa7a242db682e2013125a8a",
+      "sha256": "fd2eeb4fec719cdaf8e5d65272b445446e9839764edffdcad99aa61e34c30238",
       "bytes": 1280,
       "origin": "generated"
     },
     {
       "path": "Internal/preserved-artifacts.json",
-      "sha256": "e53798f085da0bc8528093e8ea23e33f4124cdaed065a964bb35c41e26071490",
+      "sha256": "c232ba9cf16735ed493d0e118413b9f66fd4f0de48e6937ec1139ca3e17a74ad",
       "bytes": 468,
       "origin": "generated"
     },
     {
       "path": "Internal/rule-coverage.json",
-      "sha256": "9e25165e33eac65eedbee1cce9d30da38ebca2f88bad3b2d57f7d3e57b58d5d2",
+      "sha256": "756b8fc80e7e6764dab0b7861d2eed4dbfcacff7345f7858e368d3c3a7669774",
       "bytes": 68783,
       "origin": "generated"
     },
     {
       "path": "Internal/rule-output-audit.json",
-      "sha256": "6bf873c3b20346f626e13c6842bf03a1dfc9c199df3629cd2525649a1330cb89",
+      "sha256": "51d9db488af4e8314044aa198d5473e28f9519caa94fc3cc654d9e46874abe26",
       "bytes": 840326,
       "origin": "generated"
     },
     {
       "path": "Internal/source-delta.json",
-      "sha256": "6de57acb153cc255e6cdb879f2f4fa6f51240101c35042f65ca44baa3a835e0e",
-      "bytes": 142455,
+      "sha256": "e59780042944fb4b9d518a524649fc4fde72dc0de31baaaa05e37a07d3ea4377",
+      "bytes": 145026,
       "origin": "generated"
     },
     {
@@ -1411,8 +1406,8 @@
     },
     {
       "path": "Internal/source-snapshots/ai.json.gz",
-      "sha256": "0f64e1803e0a9ad30693b9949f35b5fb16a6ba195cdfda15517d5433126b4617",
-      "bytes": 36523,
+      "sha256": "4b5b28d8738ab5322dd9c4078c4d7cb78dc1912249a2f4a0e29d2b6152452153",
+      "bytes": 36522,
       "origin": "generated"
     },
     {
@@ -1423,8 +1418,8 @@
     },
     {
       "path": "Internal/source-snapshots/anthropic.json.gz",
-      "sha256": "037ff12a636f6dd5b107aaa5be8d472b300e1036a8967d824b477d25b2e3ac5f",
-      "bytes": 1059,
+      "sha256": "e2876750b034293ae0eec77b273d9e247e2b4aca871fd87db7d259e55b1b54fe",
+      "bytes": 1060,
       "origin": "generated"
     },
     {
@@ -1663,8 +1658,8 @@
     },
     {
       "path": "Internal/source-snapshots/openai.json.gz",
-      "sha256": "31029c155106e11bce4855f672ae5fd683017c3c3947a42b34e58a12d3c843d9",
-      "bytes": 24235,
+      "sha256": "d27d8f0babea48cce64d01ad861fa6d38724600410f67a932ec35d409c405274",
+      "bytes": 23829,
       "origin": "generated"
     },
     {
@@ -1819,631 +1814,631 @@
     },
     {
       "path": "List/domainset/ads.conf",
-      "sha256": "5ac7dc9a2e6e473d3dfdb0cad877631e03afb35fe1069fe98bdfbbdfd21d4370",
+      "sha256": "dd0c8d507380c2730147b9074d3390516e08b514e0f2e29857901d441f1ec83b",
       "bytes": 20090,
       "origin": "generated"
     },
     {
       "path": "List/domainset/ai.conf",
-      "sha256": "f71852c096e5d3a553f2d30f91498d14879a8cbbec10f79185992619c738e614",
+      "sha256": "d4b7b8ce42857ceb43172bc7c308986f7d8286f66dc0a6387a68f03f5e28450d",
       "bytes": 6236,
       "origin": "generated"
     },
     {
       "path": "List/domainset/amazon.conf",
-      "sha256": "fb4b3902a9a2c6027e6645abb704fedeca3a64700ca6c77ef4e2f688c78449d6",
+      "sha256": "e9ef9efd0cece8d0ed60a6f42a1d0078677cc94cd4b7e4c1afb98df469781e1c",
       "bytes": 4143,
       "origin": "generated"
     },
     {
       "path": "List/domainset/anthropic.conf",
-      "sha256": "19336e18098543eb62779844c9505787fde6fea491303f7b405f2f6e3462ce51",
+      "sha256": "58b457150b3666054ff6243d1247d4b666cea9aa5a04b607937402caecc8136e",
       "bytes": 700,
       "origin": "generated"
     },
     {
       "path": "List/domainset/apple.conf",
-      "sha256": "c8740cf2a522efcb55c9b2464049130bc4ff9229a3fd808d4a229ef1e7eeebad",
+      "sha256": "d53350f6460e7063f929f4ae6adf5d7fba1802ced30fa258002a1ed72793eb48",
       "bytes": 2151,
       "origin": "generated"
     },
     {
       "path": "List/domainset/apple_cdn.conf",
-      "sha256": "c571596e4bfcb970d9b75021617ff803f08ebd283928bff4194faf74a6dfe77b",
+      "sha256": "e547ff8ac7c3c6e5757bb05f8fdca7a39fb1c05dcfe0a6d9f0d19fda64c8fe9c",
       "bytes": 4403,
       "origin": "generated"
     },
     {
       "path": "List/domainset/apple_cn.conf",
-      "sha256": "00b1e1a1472e4799bbd21731339a4b743132b58204921ecd42689d5eabfad2de",
+      "sha256": "13a956ad218bc379a1ea15ba25cc2b9e54dfb55d1266fe3378f1ae2c7052b516",
       "bytes": 529,
       "origin": "generated"
     },
     {
       "path": "List/domainset/apple_intelligence.conf",
-      "sha256": "525fd11d2279f6357d44808150365060ae8b1067e057674f4b5dd10822046919",
+      "sha256": "2e5cdc1463004eebb853ca02e6402aeb6e5f62f4863a8594448b3a63bdedb6f5",
       "bytes": 472,
       "origin": "generated"
     },
     {
       "path": "List/domainset/apple_services.conf",
-      "sha256": "684ab2cb9df358339e0aa4351de63a1a255c605a255c0a79b38f66b600e03318",
+      "sha256": "34fa84bd2eb35fdc6230505065ae387ce4fd2c572764093d25f459bfe0433544",
       "bytes": 586,
       "origin": "generated"
     },
     {
       "path": "List/domainset/apple_services_ip.conf",
-      "sha256": "679e29981c9e464172466c9b3ed6dcc385cb482ac29c9dacbd7ff54526c8cb5d",
+      "sha256": "5ae2b255df0ae91240a29311b0bfe5cb76b0a92cabbea7cdf94ad64c2afadb50",
       "bytes": 351,
       "origin": "generated"
     },
     {
       "path": "List/domainset/bilibili.conf",
-      "sha256": "b6abb4bf79fa0d829481e8eb678a65aecb336232c95bc7a76c29dfc5d166514b",
+      "sha256": "6cd85111e0fa07585b28beec143ecad2991e50d04b007ef0563688b2071bb02f",
       "bytes": 1179,
       "origin": "generated"
     },
     {
       "path": "List/domainset/biliintl.conf",
-      "sha256": "18c3a2463b32f8916a4a54705f5bc7fdb3d6b5c7365ce46ed2135701bb7897b4",
+      "sha256": "9368635c2696ddcffc0b9725005f4e6e1d0c7e7ea930572151f84550c1cf904c",
       "bytes": 475,
       "origin": "generated"
     },
     {
       "path": "List/domainset/cdn.conf",
-      "sha256": "e45ac8e6e30872a5138f44471dfdc8130fb7c6162c5bcf951aecb46e7cc793e7",
+      "sha256": "c60c63f955635d315135145a366974f101c28a19fb3aad6d248b78927e7d288c",
       "bytes": 89594,
       "origin": "generated"
     },
     {
       "path": "List/domainset/china_ip.conf",
-      "sha256": "3cafc52fba838924cc7ef9f511d436df72a6417e76985c19590207ac6eb9e979",
+      "sha256": "93f474b2ca022f1e0e72b6e65ef494f0f36ae0b0f131908bceb4bbe6350cd1c9",
       "bytes": 367,
       "origin": "generated"
     },
     {
       "path": "List/domainset/china_ip_ipv6.conf",
-      "sha256": "e386b3227ecb8ae5386e68b69f679a7d5341d174fb9c09e9914f09baaf392e71",
+      "sha256": "b86791cd95f7a693d531d79033605e6aaaa1fbaebbf3452811f9fc2285ec3be0",
       "bytes": 372,
       "origin": "generated"
     },
     {
       "path": "List/domainset/cloudmounter.conf",
-      "sha256": "631a282c1fc6e73978f108e63adba78a56489ab140db55f12f2ff42ef4f0931f",
+      "sha256": "bde5b9e63aef2c3532bd817529f191f0838a9b5ee05a1ee1b9c033afbf935d1a",
       "bytes": 363,
       "origin": "generated"
     },
     {
       "path": "List/domainset/direct-fmz.conf",
-      "sha256": "ce298acc37a946a0c73b7f15a58f15442b5249e799386c89943f620021c8d94b",
+      "sha256": "30d790b86fc1c42016ac067221c62dbe7a742235ff243ee44f4f03c82d357e88",
       "bytes": 1035,
       "origin": "generated"
     },
     {
       "path": "List/domainset/direct.conf",
-      "sha256": "fa411e10541ba28afb6795e757384e4d0fefa63ebecb443a4684a4dea6faaf47",
+      "sha256": "f0f74429063ba3287b2d37d0368e251e614de2f0335183aab8ee391630906455",
       "bytes": 2919,
       "origin": "generated"
     },
     {
       "path": "List/domainset/disney.conf",
-      "sha256": "9c1cbd161799d153b37fadaaf135882a8fb70939e46bfd86aa31f46e4b9df098",
+      "sha256": "cf2c2f5a4ac8a0fd3bf2816b95ae9258d455559378ab9d1e4573f67fd613c538",
       "bytes": 4178,
       "origin": "generated"
     },
     {
       "path": "List/domainset/domestic.conf",
-      "sha256": "a1b6ad763cc419f6dc3e443908d0383a8bfe73873c6b3cea9bbac27705dee11a",
+      "sha256": "12d24c9766981efe4ce0d8a774dfa50d24f70eb48bfa6d15143c3e8fb32f0c08",
       "bytes": 11435,
       "origin": "generated"
     },
     {
       "path": "List/domainset/domestic_cdn.conf",
-      "sha256": "8dcb446e990c994c90d39c64ebcb637060e67ebe6969d795954bcf309b336ba4",
+      "sha256": "f105cacb4f6a93bb9b4b9b92256b8b7964a18a65864813bc563928f8c6646482",
       "bytes": 1071,
       "origin": "generated"
     },
     {
       "path": "List/domainset/download.conf",
-      "sha256": "e6592cf6261227e519a10290c2e0ef99787ed3668e4d27dbea07952765a63de7",
+      "sha256": "32297b9618e0369783ebd8b9ae1fd1b636f1ea0c7a10a3da279f05fa9ed1bbb2",
       "bytes": 45563,
       "origin": "generated"
     },
     {
       "path": "List/domainset/download_cn.conf",
-      "sha256": "eef72321b6bd514fe141e712365cbffddc74a4d1646752283272b8d6a4cafd5c",
+      "sha256": "50c4fa5a242dc96406bbd11d78ef918eb6fdb37549ea7e8fb0aac30eb29f5122",
       "bytes": 819,
       "origin": "generated"
     },
     {
       "path": "List/domainset/download_global.conf",
-      "sha256": "cdb511842a8bbaf243f0054f5498e7e0078ad0a2366577660b8ecf0936646618",
+      "sha256": "4eebf4102985d5f950bf7d18643100e3037d9ffc0e8bb34aa82dd79c7d542c2e",
       "bytes": 5319,
       "origin": "generated"
     },
     {
       "path": "List/domainset/emby.conf",
-      "sha256": "a24e8c33f6d364a4c2011fe45bb966141c6d1665e0c292df0fca8bff38aafbb5",
+      "sha256": "e704e89c6d1995fb96bc3e2557e63a07ab877b9b68e09e1f7317ace7e12e10d0",
       "bytes": 3814,
       "origin": "generated"
     },
     {
       "path": "List/domainset/game_download.conf",
-      "sha256": "a9fb060b2a5435a1ccfbd05fced2581c6c4633d83bfd5e5d8503d137fb2e4760",
+      "sha256": "9e2fc35c80230a1dfa01b164ce21bc5bff176d041f5d23b9e8c9c63d90b25da4",
       "bytes": 1588,
       "origin": "generated"
     },
     {
       "path": "List/domainset/github.conf",
-      "sha256": "62e555edb315a6ad61ad198a41298ce9d2df70c8f0f9ec344806c9ee1f07c6cc",
+      "sha256": "5374b3a3c6c9c959ee3a750a7220a30a1f4fa3ea0a4321be24555fe710a8f3d7",
       "bytes": 2094,
       "origin": "generated"
     },
     {
       "path": "List/domainset/gitlab.conf",
-      "sha256": "a783181e17f63f320cc0e7095b5b16cdd53b0bc0b1e47507389b1a625e09d2de",
+      "sha256": "2d69374121b85eca39d316193e13345d329e8996d8bc215e744909b4bfc17e75",
       "bytes": 341,
       "origin": "generated"
     },
     {
       "path": "List/domainset/global.conf",
-      "sha256": "3dc5543d427227ed6617ea63bb2f86e1cf5e1e962db8f55b654ea475283ae257",
+      "sha256": "a91a00d9d156566ff34764feaf806f32fc982078e68235fabd84f62985fe1743",
       "bytes": 16637,
       "origin": "generated"
     },
     {
       "path": "List/domainset/google.conf",
-      "sha256": "68e91c11453b745cca7a556750c192d7b3216e3f40d22ae6e5322d1ea4774635",
+      "sha256": "eaa51b640c60e1db691d1784fccbe0104b306ce3996646810cb39503a47959a6",
       "bytes": 12641,
       "origin": "generated"
     },
     {
       "path": "List/domainset/icloud_private_relay.conf",
-      "sha256": "af94b3c545b504f55530ad5fd91be4504202d2e2ccc26aad487ec24d55e7a213",
+      "sha256": "eb26b937b38c718950bc1bf579aa04b1043e63c2f92c05adceed8329822e02c4",
       "bytes": 480,
       "origin": "generated"
     },
     {
       "path": "List/domainset/lan.conf",
-      "sha256": "75e2f75bbc243bc2542cf2129397e49f500718404f45833166463194e556676b",
+      "sha256": "ed3e23af644a4d2166f45c5338882316c8b17c7696cd17bc663633f26298026b",
       "bytes": 1145,
       "origin": "generated"
     },
     {
       "path": "List/domainset/microsoft.conf",
-      "sha256": "8033ad219c50295156b733bb1d4c1bcbbaf9588cbb8d4ace8a7a11b907514b61",
+      "sha256": "2d4135af5c0611e1cc9868d0f3d53a8447e5638bb0be30c07e1341ce44b3a2e3",
       "bytes": 1470,
       "origin": "generated"
     },
     {
       "path": "List/domainset/microsoft_cdn.conf",
-      "sha256": "1d688d6d2d4e2b72c3d5ae03fcbe5b1a89d47a8e7ac3fba3755e967f0f67ae6a",
+      "sha256": "8b7b466670640f29ebd451aa042b5d099073b86bed61b96fa57ea63df851ed9f",
       "bytes": 2000,
       "origin": "generated"
     },
     {
       "path": "List/domainset/my_git.conf",
-      "sha256": "65324aa4ee248701f514129b468d330ecc78c58231d219f197b0661d6e0c17da",
+      "sha256": "12fd2d9a25d267d99ba8dbbe9c09d1b49ae07fef5d47777d182d28d693645b5e",
       "bytes": 505,
       "origin": "generated"
     },
     {
       "path": "List/domainset/my_plus.conf",
-      "sha256": "ef883bf328a2ecf50cb2989852f7e51d05de38c442ab0c03b459b5e236d6cb0d",
+      "sha256": "881e566069c6f93b5c1877f217b66b1ea3273178880497d4f004268169a43675",
       "bytes": 659,
       "origin": "generated"
     },
     {
       "path": "List/domainset/my_proxy.conf",
-      "sha256": "3735a3fe6ed21bf364d5cd219fefb65de6ab9eabb70717288b7a49e553564b2c",
+      "sha256": "94c2044f9978ec184d8bb1686ab08fcbd2894705d83c8778bb7f7e23fdcbc733",
       "bytes": 631,
       "origin": "generated"
     },
     {
       "path": "List/domainset/my_reject.conf",
-      "sha256": "fbd4f1cb01c5aeda0bebf2cd2019914bea1129878bcbfbdcd5f86f84d8e6f530",
+      "sha256": "e35783469ab846016082b4d58d788dd20ae4de4687627d8dda29f63623b73796",
       "bytes": 1263,
       "origin": "generated"
     },
     {
       "path": "List/domainset/my_tw.conf",
-      "sha256": "ff57ea19ab550de7f8c2daf7f272f862d9db93ddd51bffc003b93d711b932005",
+      "sha256": "51311dc1aa215bba2245e9d9a955e8a76d3649bb6613282e3df0126b9a46b942",
       "bytes": 499,
       "origin": "generated"
     },
     {
       "path": "List/domainset/my_us.conf",
-      "sha256": "ccbedc9df98a7d4aec0d98e5c1c10bcb8aec9d9fa62018116d351f5b5ef514aa",
+      "sha256": "90fad752d1e05c8456cc0057b692519728bd87c7aa0ad961edb265f6e892af1e",
       "bytes": 472,
       "origin": "generated"
     },
     {
       "path": "List/domainset/neteasemusic.conf",
-      "sha256": "799331990fdde7dc4462b1acea83afcc5092bbf9d7106a15e13bccc1f3f09efa",
+      "sha256": "6c11788c13a4e974c2d96ae0eac5e52aceb921066045d9ca0ea182743aa38452",
       "bytes": 371,
       "origin": "generated"
     },
     {
       "path": "List/domainset/netflix.conf",
-      "sha256": "f294fdd1bd4151aa88d459b41813caea8454e40f55371897187a0d7f56ad10d8",
+      "sha256": "bb3989432707d4cfae03d20597c1d163274d20fa36eded12aad351c34224ba8a",
       "bytes": 761,
       "origin": "generated"
     },
     {
       "path": "List/domainset/openai.conf",
-      "sha256": "6b591fa89c6b72db36ff6eab93f1f8fed5b814aea4b03416fff28f1b61a2a8e3",
+      "sha256": "00d4b01ca2302d2bf981c132fc8dee355e608bee730cf234cc39a7ea17696c59",
       "bytes": 994,
       "origin": "generated"
     },
     {
       "path": "List/domainset/primevideo.conf",
-      "sha256": "1827d9d7da8d4b2ca0627f288c5f12ba647c28a991e2c03648e2d39fb8284505",
+      "sha256": "635a85c784b45fb9285da0d244275fe22d1db410c55bba729531f22f08b9be91",
       "bytes": 881,
       "origin": "generated"
     },
     {
       "path": "List/domainset/reject-drop.conf",
-      "sha256": "2cb10403e9bb5a136b62a4f10f538477b8a1c0c5391b6cbd9a95f7c580ad6c98",
+      "sha256": "a4df32694ed58533a2639760779ee4f92310eb4d51ec18caf5f8c5d064acb0b2",
       "bytes": 916,
       "origin": "generated"
     },
     {
       "path": "List/domainset/reject-fmz.conf",
-      "sha256": "e25436d3adf9b5f4b722a6e88e6a9f3ddb4fd94638e685b8375c3200b1f6b99d",
+      "sha256": "534de4abef2657abd6b291fc1c5ced52a79bfa829bf650c60659449c59b6162b",
       "bytes": 37140,
       "origin": "generated"
     },
     {
       "path": "List/domainset/reject-no-drop.conf",
-      "sha256": "ffcd67755d4162dabae7e419a12113ea7453f651b97b83c417d9a55932b051e6",
+      "sha256": "2a6a7fcd3308a2d538d3738f71d230e6478133871f82c487fd385057a5487e3a",
       "bytes": 1103,
       "origin": "generated"
     },
     {
       "path": "List/domainset/reject.conf",
-      "sha256": "b0f360de710cb7c913cf74eea3dee1c9ab41cc7f1c3ed8b7e55081ba857011ce",
+      "sha256": "80ee500073385648dec443979c59c041f4e430c41213798aef30e3c5c6a74064",
       "bytes": 3343886,
       "origin": "generated"
     },
     {
       "path": "List/domainset/reject_extra.conf",
-      "sha256": "c4bacfca16b31a94ac9defb528ba12ab785898b09cbdf0105fa63dc8629033b8",
+      "sha256": "be2542bf4215bdb738d5646487903f0e1d7de69667fcf7b5b74fad338ff35a3b",
       "bytes": 7230623,
       "origin": "generated"
     },
     {
       "path": "List/domainset/reject_phishing.conf",
-      "sha256": "2259070cf60463b9e411520502d768cc1bf24f244c0a84a66f76651be008b770",
+      "sha256": "b03be111af1e6caf75866fd770e7de37281630cc5222f69368b8990c844abcda",
       "bytes": 2777377,
       "origin": "generated"
     },
     {
       "path": "List/domainset/reject_url_regex.conf",
-      "sha256": "c0adbfe7396cf73cf22ea61e8185812e3ae757df71ef1e9b1f10f0bd7886277c",
+      "sha256": "6daafacce08dd61ac3ff0e1079498bc7e318d4c3cc2e467489f3276f684e3326",
       "bytes": 349,
       "origin": "generated"
     },
     {
       "path": "List/domainset/sogouinput.conf",
-      "sha256": "d5280685a482d52078e2dc4f94fa854546f2b2e2f3a0fcd043d387fb0c6cd3c0",
+      "sha256": "f55387dc3f26de65c21c0140e3ec9244448e78aae5502da2f01e09d2cf998315",
       "bytes": 493,
       "origin": "generated"
     },
     {
       "path": "List/domainset/speedtest.conf",
-      "sha256": "ef16e5ff20ec4ad65f7893f61a022926f26a8bcd2d6b36753fa181b40ac7034d",
+      "sha256": "f6e81cf61eb619c52c282f7f5ba3e6a6e843008806486e6390b5b004c8778989",
       "bytes": 91454,
       "origin": "generated"
     },
     {
       "path": "List/domainset/spotify.conf",
-      "sha256": "a6afc9141cb6140205b44c305b5a122b9c53a6d97bb7747612266507ed469b38",
+      "sha256": "6241aee4ca4f8a8d4e2ef4c51613e63de59819894ae029986358122b1cc0cc5d",
       "bytes": 863,
       "origin": "generated"
     },
     {
       "path": "List/domainset/stream.conf",
-      "sha256": "a9f1bf91970b7e5764422ee9415a0c8635f04d07040c8b465d2d4769da76c049",
+      "sha256": "f624b9c87e15eef0468ca144b59afa981a4829985fd7989895d3020617d03b52",
       "bytes": 4898,
       "origin": "generated"
     },
     {
       "path": "List/domainset/stream_eu.conf",
-      "sha256": "2472f174518d2c3537d5fbf8af242fdf27e5ecff4a641c7faf13a14517db5eff",
+      "sha256": "0ef91fb210073dc724855b453e076c6bdffee5606eb5f8bf91098cb77b7035f0",
       "bytes": 441,
       "origin": "generated"
     },
     {
       "path": "List/domainset/stream_hk.conf",
-      "sha256": "7defe8d7618d5f4a3611c545bf083e1733cb69832dc18598e91789dd39ecb6d3",
+      "sha256": "448a380fee12ec0d51ca3680695867a020259c0b3797d79769854fed082df204",
       "bytes": 888,
       "origin": "generated"
     },
     {
       "path": "List/domainset/stream_jp.conf",
-      "sha256": "d8137402aff7fccb3ee977320de7089c7a77ad00cf6747e0ea343dee401f4112",
+      "sha256": "b4ba8a1c955635e609f9d3351f77fe394dbe8a08642e357a281ea9511dcff252",
       "bytes": 695,
       "origin": "generated"
     },
     {
       "path": "List/domainset/stream_kr.conf",
-      "sha256": "606300a63a39d1bfb157cfbb7739ad1c6d7130093afafbe220a0f58ab80d6760",
+      "sha256": "10a4ddb7d5e43471d309c2ecb7dfc73249c4706dc1f02fbea75022aec3199fc3",
       "bytes": 378,
       "origin": "generated"
     },
     {
       "path": "List/domainset/stream_tw.conf",
-      "sha256": "0bf97ef4ddb5861b9859bd1de552f0ef9c941d548bdf010f7ad9b3e440369742",
+      "sha256": "90457df8d77091af3ec401b583c60cac0115b7e4098ec34a48661f4b001b5344",
       "bytes": 975,
       "origin": "generated"
     },
     {
       "path": "List/domainset/stream_us.conf",
-      "sha256": "e7895f80f1e0970cc9984c1fdecb8419fa4b4094710cc3918f09ec6fec57fca7",
+      "sha256": "0fe9e08db86396c497d7413f333733569d3c8f72f86b467a861bf42ea99180ac",
       "bytes": 1025,
       "origin": "generated"
     },
     {
       "path": "List/domainset/telegram.conf",
-      "sha256": "153b286c44e7ee3d8ccc5dfad1a36f1b376278118235181003d6f42f856d08fd",
+      "sha256": "a27367b0bd38c5d6765cdc2e250dc1a64a289c3a18c7a86e02bf241c5d064e50",
       "bytes": 501,
       "origin": "generated"
     },
     {
       "path": "List/domainset/tiktok.conf",
-      "sha256": "98980d4ae8d53b1373967042ce465215b62201ac19a808f557ca851f28c371eb",
+      "sha256": "3b52ddb89a847a7ff1fa071bb168c9274b9cf4adfbc34c4975d5329536b30ad8",
       "bytes": 1101,
       "origin": "generated"
     },
     {
       "path": "List/domainset/wechat.conf",
-      "sha256": "b178a732bda9d8cd0a1ebb6d5aceb2a1980d7c10deb719897cb0896ec21f1a5a",
+      "sha256": "ca598acfe208e7770a58e2ad1aa92ab871ad26fed95fc3398bd3aeefc63ed983",
       "bytes": 768,
       "origin": "generated"
     },
     {
       "path": "List/domainset/youtube.conf",
-      "sha256": "2d681d47557661a05f4ad0ccfdbec95dd99b4d3d00d69eef50e33736bd3c73d6",
+      "sha256": "c3eae89557af7c13cb1ed87b6a6545c2cc4889a36953a3f52d3aca1f3efd614e",
       "bytes": 2881,
       "origin": "generated"
     },
     {
       "path": "List/ip/ai.conf",
-      "sha256": "b487b3d16887e4c5f4e62c4a1f5799eac27d0def226f76c2c1dd521efb5dd5a9",
+      "sha256": "e6c09a978d348c72f82e919274a7526f9372df325cfa3d9b25b6033c979f3026",
       "bytes": 31547,
       "origin": "generated"
     },
     {
       "path": "List/ip/ai.list",
-      "sha256": "b487b3d16887e4c5f4e62c4a1f5799eac27d0def226f76c2c1dd521efb5dd5a9",
+      "sha256": "e6c09a978d348c72f82e919274a7526f9372df325cfa3d9b25b6033c979f3026",
       "bytes": 31547,
       "origin": "generated"
     },
     {
       "path": "List/ip/anthropic.conf",
-      "sha256": "dddb58c79202eb87c5de9b631083d5a1cf0897cf4cdd9489af172f2006631c2b",
+      "sha256": "207a59d8a20d6779cb60ae3d9395949f4294d6be13c71e6d360db3f33ea4ec36",
       "bytes": 496,
       "origin": "generated"
     },
     {
       "path": "List/ip/anthropic.list",
-      "sha256": "dddb58c79202eb87c5de9b631083d5a1cf0897cf4cdd9489af172f2006631c2b",
+      "sha256": "207a59d8a20d6779cb60ae3d9395949f4294d6be13c71e6d360db3f33ea4ec36",
       "bytes": 496,
       "origin": "generated"
     },
     {
       "path": "List/ip/apple.conf",
-      "sha256": "5646f3d5952cf01c7f9ca9e312dbdcfa1a7dca8a142495ad0397ae927affafad",
+      "sha256": "d2dcb4fb869c08609103b5d4adda8342e9a8190fa3bcaae844792c057d5e0e87",
       "bytes": 653,
       "origin": "generated"
     },
     {
       "path": "List/ip/apple.list",
-      "sha256": "5646f3d5952cf01c7f9ca9e312dbdcfa1a7dca8a142495ad0397ae927affafad",
+      "sha256": "d2dcb4fb869c08609103b5d4adda8342e9a8190fa3bcaae844792c057d5e0e87",
       "bytes": 653,
       "origin": "generated"
     },
     {
       "path": "List/ip/apple_services.conf",
-      "sha256": "e81d42bc7671f927c463f46b5c05b5f18cd02966b8b539cc5eafab8b490693c9",
+      "sha256": "f3ec0922035833adb99bddef6e4b58b166a56e6cbb267c6d2a1ec6fca2a469d7",
       "bytes": 357,
       "origin": "generated"
     },
     {
       "path": "List/ip/apple_services.list",
-      "sha256": "e81d42bc7671f927c463f46b5c05b5f18cd02966b8b539cc5eafab8b490693c9",
+      "sha256": "f3ec0922035833adb99bddef6e4b58b166a56e6cbb267c6d2a1ec6fca2a469d7",
       "bytes": 357,
       "origin": "generated"
     },
     {
       "path": "List/ip/apple_services_ip.conf",
-      "sha256": "f8028de612d428c57b2977c995369ba13704c75da73a07cb2cb0b3e2c9a2f7b0",
+      "sha256": "f0331bf79127672359b72dd0b7df6cdb608b8e81cbbe0ac16da1ef60bec79ea2",
       "bytes": 677,
       "origin": "generated"
     },
     {
       "path": "List/ip/apple_services_ip.list",
-      "sha256": "f8028de612d428c57b2977c995369ba13704c75da73a07cb2cb0b3e2c9a2f7b0",
+      "sha256": "f0331bf79127672359b72dd0b7df6cdb608b8e81cbbe0ac16da1ef60bec79ea2",
       "bytes": 677,
       "origin": "generated"
     },
     {
       "path": "List/ip/cdn.conf",
-      "sha256": "1e0773b7fb173503d03c505358f9156dd6f9c13c4ba1f03569a5c105bfced73f",
+      "sha256": "505917a43af0e16121686fdd5f240ed8714bb05b4f7d51298ff9d377e9ec1bb5",
       "bytes": 382,
       "origin": "generated"
     },
     {
       "path": "List/ip/cdn.list",
-      "sha256": "1e0773b7fb173503d03c505358f9156dd6f9c13c4ba1f03569a5c105bfced73f",
+      "sha256": "505917a43af0e16121686fdd5f240ed8714bb05b4f7d51298ff9d377e9ec1bb5",
       "bytes": 382,
       "origin": "generated"
     },
     {
       "path": "List/ip/china_asn.conf",
-      "sha256": "3e64155c660d816f5c97965dc501a5357293ceb202f5a9050d052a9257896468",
+      "sha256": "b7102044e6b0533adedd855e24c2df9b6c6d063818102b623f9c6deac945a281",
       "bytes": 250656,
       "origin": "generated"
     },
     {
       "path": "List/ip/china_asn.list",
-      "sha256": "3e64155c660d816f5c97965dc501a5357293ceb202f5a9050d052a9257896468",
+      "sha256": "b7102044e6b0533adedd855e24c2df9b6c6d063818102b623f9c6deac945a281",
       "bytes": 250656,
       "origin": "generated"
     },
     {
       "path": "List/ip/china_ip.conf",
-      "sha256": "ec054904b10ce478ab1e0fa8fb17968cc0e2cf04e71777f17ce97cd837ccc8fd",
+      "sha256": "95e8bc7e150c7d84aea0a53f548067d77373fe4805ae036860318ea6fe6f18c3",
       "bytes": 91337,
       "origin": "generated"
     },
     {
       "path": "List/ip/china_ip.list",
-      "sha256": "ec054904b10ce478ab1e0fa8fb17968cc0e2cf04e71777f17ce97cd837ccc8fd",
+      "sha256": "95e8bc7e150c7d84aea0a53f548067d77373fe4805ae036860318ea6fe6f18c3",
       "bytes": 91337,
       "origin": "generated"
     },
     {
       "path": "List/ip/china_ip_ipv6.conf",
-      "sha256": "54f1c169434dabdfcdf5c12cd6b7182843f705d883a763d3c9900bf6fac8a00f",
+      "sha256": "70942d1e9f8912e1817fde24a7aafdb84c8441ca9d38835277d578a226f6651a",
       "bytes": 34844,
       "origin": "generated"
     },
     {
       "path": "List/ip/china_ip_ipv6.list",
-      "sha256": "54f1c169434dabdfcdf5c12cd6b7182843f705d883a763d3c9900bf6fac8a00f",
+      "sha256": "70942d1e9f8912e1817fde24a7aafdb84c8441ca9d38835277d578a226f6651a",
       "bytes": 34844,
       "origin": "generated"
     },
     {
       "path": "List/ip/direct-fmz.conf",
-      "sha256": "9c43abe4dc9aea8e87c4412daebdb7965ad418b9dae82a1658eb1f4a68da5b98",
+      "sha256": "5ad0ec769f45a65befcc8b37215fdc1e5b24805bd8c47a002b0996aa4812ce21",
       "bytes": 475,
       "origin": "generated"
     },
     {
       "path": "List/ip/direct-fmz.list",
-      "sha256": "9c43abe4dc9aea8e87c4412daebdb7965ad418b9dae82a1658eb1f4a68da5b98",
+      "sha256": "5ad0ec769f45a65befcc8b37215fdc1e5b24805bd8c47a002b0996aa4812ce21",
       "bytes": 475,
       "origin": "generated"
     },
     {
       "path": "List/ip/domestic.conf",
-      "sha256": "1f0555e4070866e248f7381b0ab7209d5c35679da0e079ab323fd5ba6d91dd37",
+      "sha256": "de40c667072f6e1adc628b754cc1cad563a92b9abebba7c051a859061f6a07e4",
       "bytes": 402,
       "origin": "generated"
     },
     {
       "path": "List/ip/domestic.list",
-      "sha256": "1f0555e4070866e248f7381b0ab7209d5c35679da0e079ab323fd5ba6d91dd37",
+      "sha256": "de40c667072f6e1adc628b754cc1cad563a92b9abebba7c051a859061f6a07e4",
       "bytes": 402,
       "origin": "generated"
     },
     {
       "path": "List/ip/download.conf",
-      "sha256": "f42b39622bd058d0439a85d23d8cbcc9eb545f7f583071c96bfc145b556143e5",
+      "sha256": "f939fdd43bec9425f7dc0b9530a01e63df6b95f2d7addc3281d4fd6b07bab334",
       "bytes": 706,
       "origin": "generated"
     },
     {
       "path": "List/ip/download.list",
-      "sha256": "f42b39622bd058d0439a85d23d8cbcc9eb545f7f583071c96bfc145b556143e5",
+      "sha256": "f939fdd43bec9425f7dc0b9530a01e63df6b95f2d7addc3281d4fd6b07bab334",
       "bytes": 706,
       "origin": "generated"
     },
     {
       "path": "List/ip/emby.conf",
-      "sha256": "d17fc05088822c9ac4cfd060ff0649fd70dc013b405fd926dbfb5b78b6eaf897",
+      "sha256": "ee8468bbcb93fa5fb922cf2cadf156392779e3dd7591f6c05a948c05536862fd",
       "bytes": 790,
       "origin": "generated"
     },
     {
       "path": "List/ip/emby.list",
-      "sha256": "d17fc05088822c9ac4cfd060ff0649fd70dc013b405fd926dbfb5b78b6eaf897",
+      "sha256": "ee8468bbcb93fa5fb922cf2cadf156392779e3dd7591f6c05a948c05536862fd",
       "bytes": 790,
       "origin": "generated"
     },
     {
       "path": "List/ip/google.conf",
-      "sha256": "533eadcdf8c8b4f448ab63849f3a827b11676d2db114295cd3581b9c4c5d5a07",
+      "sha256": "56833e07c188ba2f27e79aa5ebd5569cde128ea9d6662c5c0b802ece1c20e0cc",
       "bytes": 14409,
       "origin": "generated"
     },
     {
       "path": "List/ip/google.list",
-      "sha256": "533eadcdf8c8b4f448ab63849f3a827b11676d2db114295cd3581b9c4c5d5a07",
+      "sha256": "56833e07c188ba2f27e79aa5ebd5569cde128ea9d6662c5c0b802ece1c20e0cc",
       "bytes": 14409,
       "origin": "generated"
     },
     {
       "path": "List/ip/lan.conf",
-      "sha256": "14a253b04acd0d7addbeb7d168852958e94844ebc74a2681649919e739f280ac",
+      "sha256": "8439792a5ba94daced4421b5b1579da8c402ed4a5cb0aa51b4142c87b96c437b",
       "bytes": 527,
       "origin": "generated"
     },
     {
       "path": "List/ip/lan.list",
-      "sha256": "14a253b04acd0d7addbeb7d168852958e94844ebc74a2681649919e739f280ac",
+      "sha256": "8439792a5ba94daced4421b5b1579da8c402ed4a5cb0aa51b4142c87b96c437b",
       "bytes": 527,
       "origin": "generated"
     },
     {
       "path": "List/ip/neteasemusic.conf",
-      "sha256": "30af5bcc83dbfc04ea480736b343ad311eee0c9f16a0d46ecc32ca8268d33e68",
+      "sha256": "80771a9383edc5474363b976a153ddf530fb1e9c29d845da5ab00cdc7539f075",
       "bytes": 941,
       "origin": "generated"
     },
     {
       "path": "List/ip/neteasemusic.list",
-      "sha256": "30af5bcc83dbfc04ea480736b343ad311eee0c9f16a0d46ecc32ca8268d33e68",
+      "sha256": "80771a9383edc5474363b976a153ddf530fb1e9c29d845da5ab00cdc7539f075",
       "bytes": 941,
       "origin": "generated"
     },
     {
       "path": "List/ip/netflix.conf",
-      "sha256": "7506dedc68752566443bfea8fd65cc29aa53dda675a059c9c3c3bf5e5c2f5886",
+      "sha256": "0cdc5bd4223028278068ffe8295adb6f42b835d323f67c8e3fad73a7932445f0",
       "bytes": 5001,
       "origin": "generated"
     },
     {
       "path": "List/ip/netflix.list",
-      "sha256": "7506dedc68752566443bfea8fd65cc29aa53dda675a059c9c3c3bf5e5c2f5886",
+      "sha256": "0cdc5bd4223028278068ffe8295adb6f42b835d323f67c8e3fad73a7932445f0",
       "bytes": 5001,
       "origin": "generated"
     },
     {
       "path": "List/ip/openai.conf",
-      "sha256": "e24faf4bbda2a48be7c0e22c1795c49716f1f6c8092e28700b3a8dc21abf6a78",
-      "bytes": 31511,
+      "sha256": "af85ea8777b2df82d3524360be29c9c3a706f86886d21a42cd70a1d0db35d948",
+      "bytes": 31077,
       "origin": "generated"
     },
     {
       "path": "List/ip/openai.list",
-      "sha256": "e24faf4bbda2a48be7c0e22c1795c49716f1f6c8092e28700b3a8dc21abf6a78",
-      "bytes": 31511,
+      "sha256": "af85ea8777b2df82d3524360be29c9c3a706f86886d21a42cd70a1d0db35d948",
+      "bytes": 31077,
       "origin": "generated"
     },
     {
       "path": "List/ip/reject-fmz.conf",
-      "sha256": "70c9b71cab2b2a8634ac1f5f7c85076093b6e16e145da6548dfe4e565769bfc1",
+      "sha256": "9e7befac0260229435b4a3632f22d889d885ecd78d45a1b99869f223a4a9648e",
       "bytes": 1182,
       "origin": "generated"
     },
     {
       "path": "List/ip/reject-fmz.list",
-      "sha256": "70c9b71cab2b2a8634ac1f5f7c85076093b6e16e145da6548dfe4e565769bfc1",
+      "sha256": "9e7befac0260229435b4a3632f22d889d885ecd78d45a1b99869f223a4a9648e",
       "bytes": 1182,
       "origin": "generated"
     },
     {
       "path": "List/ip/reject.conf",
-      "sha256": "8bb9b5942c40d0668a16d7db438f2af4d64c16b902a5b85c2babd1a07d000359",
+      "sha256": "2357ca87b0bd93a0f861eb306df45ae072d4ea18b913410c1df9989b91de648a",
       "bytes": 20419,
       "origin": "generated"
     },
     {
       "path": "List/ip/reject.list",
-      "sha256": "8bb9b5942c40d0668a16d7db438f2af4d64c16b902a5b85c2babd1a07d000359",
+      "sha256": "2357ca87b0bd93a0f861eb306df45ae072d4ea18b913410c1df9989b91de648a",
       "bytes": 20419,
       "origin": "generated"
     },
@@ -2455,673 +2450,673 @@
     },
     {
       "path": "List/ip/stream.conf",
-      "sha256": "fb0ed4cbe3084d53a581cc67720ce43886087084e4717818bf3f912c5a30099c",
+      "sha256": "e15e646b1d6fef7ac9c0d8b4007418da9f56b833fe05e7640a0ec040f63d1d2e",
       "bytes": 978,
       "origin": "generated"
     },
     {
       "path": "List/ip/stream.list",
-      "sha256": "fb0ed4cbe3084d53a581cc67720ce43886087084e4717818bf3f912c5a30099c",
+      "sha256": "e15e646b1d6fef7ac9c0d8b4007418da9f56b833fe05e7640a0ec040f63d1d2e",
       "bytes": 978,
       "origin": "generated"
     },
     {
       "path": "List/ip/telegram.conf",
-      "sha256": "ef25b82b111b75fe7a2eebce505ea520f6893af8d04953dd3817371bee1dde77",
+      "sha256": "afa7a5624b1c99fde92535339c47ac1cc463bb921726d241e9e09bc83d63f099",
       "bytes": 883,
       "origin": "generated"
     },
     {
       "path": "List/ip/telegram.list",
-      "sha256": "ef25b82b111b75fe7a2eebce505ea520f6893af8d04953dd3817371bee1dde77",
+      "sha256": "afa7a5624b1c99fde92535339c47ac1cc463bb921726d241e9e09bc83d63f099",
       "bytes": 883,
       "origin": "generated"
     },
     {
       "path": "List/ip/wechat.conf",
-      "sha256": "0d6fd952abeb6fe6135d01178ed509e53cde7c161aa9babc8e3743b09a8edffd",
+      "sha256": "6feeed997f393c10f8e7a04ffa3328583de236b7ba4a8790bc7bdcec699f3c03",
       "bytes": 3173,
       "origin": "generated"
     },
     {
       "path": "List/ip/wechat.list",
-      "sha256": "0d6fd952abeb6fe6135d01178ed509e53cde7c161aa9babc8e3743b09a8edffd",
+      "sha256": "6feeed997f393c10f8e7a04ffa3328583de236b7ba4a8790bc7bdcec699f3c03",
       "bytes": 3173,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/ads.conf",
-      "sha256": "709050b92fe7b93647081f4653d12e479892a86f7d849a31dfb25302022c68cd",
+      "sha256": "c4fbe44ecf5216d2593b8b1a9ecf802883ee07655f36f7085a6837b652123df3",
       "bytes": 32036,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/ads.list",
-      "sha256": "709050b92fe7b93647081f4653d12e479892a86f7d849a31dfb25302022c68cd",
+      "sha256": "c4fbe44ecf5216d2593b8b1a9ecf802883ee07655f36f7085a6837b652123df3",
       "bytes": 32036,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/ai.conf",
-      "sha256": "ca056737fd43fc07cb9fa5dc069b2163069d9292764b10a587225b46a4f6fe85",
+      "sha256": "e45b52d98357ceff782de266f9c0b0ae6b01a8fee2789bdab10ef024623bbc7b",
       "bytes": 9868,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/ai.list",
-      "sha256": "ca056737fd43fc07cb9fa5dc069b2163069d9292764b10a587225b46a4f6fe85",
+      "sha256": "e45b52d98357ceff782de266f9c0b0ae6b01a8fee2789bdab10ef024623bbc7b",
       "bytes": 9868,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/amazon.conf",
-      "sha256": "730f0cc95d6d04ea0c1953f04e526ef50d3cc22578412ddc6b2089130225cf43",
+      "sha256": "ff3e3d8a1b72c6cd74a30c67d3666f02a890b2047f5bda472bb1353ae2e6b75d",
       "bytes": 7223,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/amazon.list",
-      "sha256": "730f0cc95d6d04ea0c1953f04e526ef50d3cc22578412ddc6b2089130225cf43",
+      "sha256": "ff3e3d8a1b72c6cd74a30c67d3666f02a890b2047f5bda472bb1353ae2e6b75d",
       "bytes": 7223,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/anthropic.conf",
-      "sha256": "f51238e200b3e52d6f73877d42d2af8cb377fda050ce70e1561c7c9d12166a2b",
+      "sha256": "9ccc24069a0df27f68a4214387ff9a1bc08d226c76075ae3f9bd3e26246d6d61",
       "bytes": 973,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/anthropic.list",
-      "sha256": "f51238e200b3e52d6f73877d42d2af8cb377fda050ce70e1561c7c9d12166a2b",
+      "sha256": "9ccc24069a0df27f68a4214387ff9a1bc08d226c76075ae3f9bd3e26246d6d61",
       "bytes": 973,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple.conf",
-      "sha256": "7f3d2bb6d0f73fde5a092e8c08d73d3546b6df9edc0ec71682880ea833e8ac8c",
+      "sha256": "7f728b8e7798187ecbd39f3b1a664251899107b451e5891be156d44a463333d5",
       "bytes": 3271,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple.list",
-      "sha256": "7f3d2bb6d0f73fde5a092e8c08d73d3546b6df9edc0ec71682880ea833e8ac8c",
+      "sha256": "7f728b8e7798187ecbd39f3b1a664251899107b451e5891be156d44a463333d5",
       "bytes": 3271,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple_cdn.conf",
-      "sha256": "d5dce361a946ef514a5352ee7d9e8615628948d3e123a9f9f6c2a7f44886f4cd",
+      "sha256": "9316c7ea1d3961ee24d83df5cbdc855df794d23323ca5036f18ad66ab4bb53ee",
       "bytes": 6502,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple_cdn.list",
-      "sha256": "d5dce361a946ef514a5352ee7d9e8615628948d3e123a9f9f6c2a7f44886f4cd",
+      "sha256": "9316c7ea1d3961ee24d83df5cbdc855df794d23323ca5036f18ad66ab4bb53ee",
       "bytes": 6502,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple_cn.conf",
-      "sha256": "50686963303accb0644c504fde99490e5c80c80b826fd03133bf719f8031141e",
+      "sha256": "6ff2a66cfd1e48ae0a34cd4021d4bee839ed9e93f35ab72a5388046fc259ecfe",
       "bytes": 660,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple_cn.list",
-      "sha256": "50686963303accb0644c504fde99490e5c80c80b826fd03133bf719f8031141e",
+      "sha256": "6ff2a66cfd1e48ae0a34cd4021d4bee839ed9e93f35ab72a5388046fc259ecfe",
       "bytes": 660,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple_intelligence.conf",
-      "sha256": "2a3637d18fdc505412ee897b8e8c242a25bef074648c66ef6136560de48da77a",
+      "sha256": "1eff5a685f1fe5d17e970f0b20fffe527b03a5d983ca8a8ae4ee0604d6cf29e7",
       "bytes": 539,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple_intelligence.list",
-      "sha256": "2a3637d18fdc505412ee897b8e8c242a25bef074648c66ef6136560de48da77a",
+      "sha256": "1eff5a685f1fe5d17e970f0b20fffe527b03a5d983ca8a8ae4ee0604d6cf29e7",
       "bytes": 539,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple_services.conf",
-      "sha256": "c4a7da0b1c0ddda8e1b8e95bbb4d7b61fd16c68ef93aee6c05a7c4059379e613",
+      "sha256": "5577ab64179ff12ee0d51bac2c90f50b46e55ed09f0bc7182919b6f0ee1e9877",
       "bytes": 1036,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple_services.list",
-      "sha256": "c4a7da0b1c0ddda8e1b8e95bbb4d7b61fd16c68ef93aee6c05a7c4059379e613",
+      "sha256": "5577ab64179ff12ee0d51bac2c90f50b46e55ed09f0bc7182919b6f0ee1e9877",
       "bytes": 1036,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple_services_ip.conf",
-      "sha256": "ff5c91f5552578c36daee01e86a1c53f28585d3770122bf3e2917f3ba1738d04",
+      "sha256": "e1c60bedc0933dab89618bffddfdbb99d5381569264cb67e2d66bd78b6edddc6",
       "bytes": 383,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/apple_services_ip.list",
-      "sha256": "ff5c91f5552578c36daee01e86a1c53f28585d3770122bf3e2917f3ba1738d04",
+      "sha256": "e1c60bedc0933dab89618bffddfdbb99d5381569264cb67e2d66bd78b6edddc6",
       "bytes": 383,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/bilibili.conf",
-      "sha256": "257a18c63eaab71bed6703bfb190e2f158672825ee70ba6b67ae58d98f5b78d1",
+      "sha256": "01a87b2d2ebc5d540f80821d5af287d932eda0b64d773d9f68341aa907aae47e",
       "bytes": 1939,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/bilibili.list",
-      "sha256": "257a18c63eaab71bed6703bfb190e2f158672825ee70ba6b67ae58d98f5b78d1",
+      "sha256": "01a87b2d2ebc5d540f80821d5af287d932eda0b64d773d9f68341aa907aae47e",
       "bytes": 1939,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/biliintl.conf",
-      "sha256": "c32472a7fa6d1b038205eb216b963b684f71e5fc69ddfd7112db5da04dfd25aa",
+      "sha256": "56706710996087ded53a94d154403ea1341a239e33f9e45316b33f33f8169f8c",
       "bytes": 575,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/biliintl.list",
-      "sha256": "c32472a7fa6d1b038205eb216b963b684f71e5fc69ddfd7112db5da04dfd25aa",
+      "sha256": "56706710996087ded53a94d154403ea1341a239e33f9e45316b33f33f8169f8c",
       "bytes": 575,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/cdn.conf",
-      "sha256": "87f626a9423a1c4b8bdbf0df149006bfb241727e083a8b7428a26e86b631bf11",
+      "sha256": "e85ab70b28d00341fde0a0d83f9e95651cd84441548cb584c077445b1d36d80b",
       "bytes": 132733,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/cdn.list",
-      "sha256": "87f626a9423a1c4b8bdbf0df149006bfb241727e083a8b7428a26e86b631bf11",
+      "sha256": "e85ab70b28d00341fde0a0d83f9e95651cd84441548cb584c077445b1d36d80b",
       "bytes": 132733,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/china_ip.conf",
-      "sha256": "d317a8b881214781584087c3d7f22fca14341a5ff076157f9a02d50c9a0dceb1",
+      "sha256": "48c1b17b725e3f64d5786aa5c1ccf3d5c49f0bca5122a90d75790709726ecc9b",
       "bytes": 399,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/china_ip.list",
-      "sha256": "d317a8b881214781584087c3d7f22fca14341a5ff076157f9a02d50c9a0dceb1",
+      "sha256": "48c1b17b725e3f64d5786aa5c1ccf3d5c49f0bca5122a90d75790709726ecc9b",
       "bytes": 399,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/china_ip_ipv6.conf",
-      "sha256": "072114720233c640adfc8d5312fc481cf88a38652ec90e8957e7335e32fa504b",
+      "sha256": "9dcbe553e3573a5bd280843d8895ed1f74dd626a1b64cf0010214e83d3e087ff",
       "bytes": 404,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/china_ip_ipv6.list",
-      "sha256": "072114720233c640adfc8d5312fc481cf88a38652ec90e8957e7335e32fa504b",
+      "sha256": "9dcbe553e3573a5bd280843d8895ed1f74dd626a1b64cf0010214e83d3e087ff",
       "bytes": 404,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/cloudmounter.conf",
-      "sha256": "e3ac40014fdc8fa92bdea1dcbf6a13b4afb7993b8890dbe55cbbab8a4383c1fd",
+      "sha256": "04e79419f78c1b22393ff098d188f8e48dff946c223bdeaebc089fa037bbdd92",
       "bytes": 3640,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/cloudmounter.list",
-      "sha256": "e3ac40014fdc8fa92bdea1dcbf6a13b4afb7993b8890dbe55cbbab8a4383c1fd",
+      "sha256": "04e79419f78c1b22393ff098d188f8e48dff946c223bdeaebc089fa037bbdd92",
       "bytes": 3640,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/direct-fmz.conf",
-      "sha256": "de767ce66afbc0d520d9ba66239f42a602a2f555a82298ab9520eac33cbdf13d",
+      "sha256": "5a70619e94a0aa299516ce430cc38899285293d0bb42af9f4ec9f0f1a1473d52",
       "bytes": 2086,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/direct-fmz.list",
-      "sha256": "de767ce66afbc0d520d9ba66239f42a602a2f555a82298ab9520eac33cbdf13d",
+      "sha256": "5a70619e94a0aa299516ce430cc38899285293d0bb42af9f4ec9f0f1a1473d52",
       "bytes": 2086,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/direct.conf",
-      "sha256": "55a296e956fc080511c67eff9a0808e2982c9f929c5eb6cdfef7b0e04af241c1",
+      "sha256": "648e0fa05ddc5cc82a53c6bda6666ce45a1276c6775def17bec581fe7969ff96",
       "bytes": 6258,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/direct.list",
-      "sha256": "55a296e956fc080511c67eff9a0808e2982c9f929c5eb6cdfef7b0e04af241c1",
+      "sha256": "648e0fa05ddc5cc82a53c6bda6666ce45a1276c6775def17bec581fe7969ff96",
       "bytes": 6258,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/disney.conf",
-      "sha256": "3d7ec3bfc95c26c2373cfcc68909b73b277dd6a68ac09a199cbffebce2f0c927",
+      "sha256": "a6f1c4d08d43f6e906aa06d64fc1255c14619b58273117b4f6023a61817c3b4b",
       "bytes": 7065,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/disney.list",
-      "sha256": "3d7ec3bfc95c26c2373cfcc68909b73b277dd6a68ac09a199cbffebce2f0c927",
+      "sha256": "a6f1c4d08d43f6e906aa06d64fc1255c14619b58273117b4f6023a61817c3b4b",
       "bytes": 7065,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/domestic.conf",
-      "sha256": "7579f37bd4c09da07cfadb3088aa0fabf79f6ecdc03497c8df2d9d884bf58bd6",
+      "sha256": "1fb221142369d8fb8530348c3d596d202dcbe2f9d21abfed28517e8d89843711",
       "bytes": 22783,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/domestic.list",
-      "sha256": "7579f37bd4c09da07cfadb3088aa0fabf79f6ecdc03497c8df2d9d884bf58bd6",
+      "sha256": "1fb221142369d8fb8530348c3d596d202dcbe2f9d21abfed28517e8d89843711",
       "bytes": 22783,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/domestic_cdn.conf",
-      "sha256": "551668a3ed000c33cf2796596b276a0736fe94d63b1db2c345565cfc4e103bdf",
+      "sha256": "d4cde06e930da0e32806399831798c57366e93977ce936ef569c15e6fec5ba21",
       "bytes": 1602,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/domestic_cdn.list",
-      "sha256": "551668a3ed000c33cf2796596b276a0736fe94d63b1db2c345565cfc4e103bdf",
+      "sha256": "d4cde06e930da0e32806399831798c57366e93977ce936ef569c15e6fec5ba21",
       "bytes": 1602,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/download.conf",
-      "sha256": "e1c29417c4abfb7667f3aa3b2161bf54f0e74d007d0502d19d0358df2c352722",
+      "sha256": "d3152f329277d26150efa7b9086e3065edae8ba4acf1dcb9712a7589b8652684",
       "bytes": 62974,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/download.list",
-      "sha256": "e1c29417c4abfb7667f3aa3b2161bf54f0e74d007d0502d19d0358df2c352722",
+      "sha256": "d3152f329277d26150efa7b9086e3065edae8ba4acf1dcb9712a7589b8652684",
       "bytes": 62974,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/download_cn.conf",
-      "sha256": "ff8c803438915849412b01a20c0f81dc5362e5622bf81301bf38ca48519debe5",
+      "sha256": "c359ae79e8f509e74f3a8afdd762f207651b9ab09e399bd96276a9d71a1a166a",
       "bytes": 963,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/download_cn.list",
-      "sha256": "ff8c803438915849412b01a20c0f81dc5362e5622bf81301bf38ca48519debe5",
+      "sha256": "c359ae79e8f509e74f3a8afdd762f207651b9ab09e399bd96276a9d71a1a166a",
       "bytes": 963,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/download_global.conf",
-      "sha256": "37e222572c61631617caa9c00e289ba112d55e85c2680d9e341d970e7323433a",
+      "sha256": "d2b89d540601243963db32d613c50527065ee8b8b855c368bb2bc2f3ccf3828c",
       "bytes": 6732,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/download_global.list",
-      "sha256": "37e222572c61631617caa9c00e289ba112d55e85c2680d9e341d970e7323433a",
+      "sha256": "d2b89d540601243963db32d613c50527065ee8b8b855c368bb2bc2f3ccf3828c",
       "bytes": 6732,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/emby.conf",
-      "sha256": "655667b105ce6de240e877d7802f6eb8d2b7cb33908b5f8aa970c086fed75337",
+      "sha256": "ab60b35d0fa7d93d36c11c75a7bae80228351b831499f14b3365955fbac70303",
       "bytes": 6843,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/emby.list",
-      "sha256": "655667b105ce6de240e877d7802f6eb8d2b7cb33908b5f8aa970c086fed75337",
+      "sha256": "ab60b35d0fa7d93d36c11c75a7bae80228351b831499f14b3365955fbac70303",
       "bytes": 6843,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/game_download.conf",
-      "sha256": "dbba65c7c660981aa1b973126fa170d57547425ff9a5ff811e95f7cc8dd2d415",
+      "sha256": "93cbe04da8816402f90e83cee612fc1889702eaeaaf92abe8a8c0340fd8aa953",
       "bytes": 2080,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/game_download.list",
-      "sha256": "dbba65c7c660981aa1b973126fa170d57547425ff9a5ff811e95f7cc8dd2d415",
+      "sha256": "93cbe04da8816402f90e83cee612fc1889702eaeaaf92abe8a8c0340fd8aa953",
       "bytes": 2080,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/github.conf",
-      "sha256": "98cdd38749b601446d9398c2d8d71f8c4fcb60343d8039995d38e37c99c3fb92",
+      "sha256": "ce3d76203f86607e1161807f4f38b27d8838dac7ff5d9629f255df031a4b24ed",
       "bytes": 2725,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/github.list",
-      "sha256": "98cdd38749b601446d9398c2d8d71f8c4fcb60343d8039995d38e37c99c3fb92",
+      "sha256": "ce3d76203f86607e1161807f4f38b27d8838dac7ff5d9629f255df031a4b24ed",
       "bytes": 2725,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/gitlab.conf",
-      "sha256": "1c2751b35d21d45db9483f3afe9f16451f48d98364a96b6186f376de739bdcf8",
+      "sha256": "a9e60ab6aff42a535223d80af561565acfe8e6c3c52524132c4d519ca358325f",
       "bytes": 386,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/gitlab.list",
-      "sha256": "1c2751b35d21d45db9483f3afe9f16451f48d98364a96b6186f376de739bdcf8",
+      "sha256": "a9e60ab6aff42a535223d80af561565acfe8e6c3c52524132c4d519ca358325f",
       "bytes": 386,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/global.conf",
-      "sha256": "7779aec6931fcdde755b7800565daa08f1dabd1190079ccad272e505f27573c6",
+      "sha256": "021748efda9e7c7c65e9b1c9d8c5ee5be48639b4c64d6ae43c2d43d2089d269b",
       "bytes": 33337,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/global.list",
-      "sha256": "7779aec6931fcdde755b7800565daa08f1dabd1190079ccad272e505f27573c6",
+      "sha256": "021748efda9e7c7c65e9b1c9d8c5ee5be48639b4c64d6ae43c2d43d2089d269b",
       "bytes": 33337,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/google.conf",
-      "sha256": "4e59255c474da9621e41252a4dc33fe98ce4ff2b24230850c3ee6e8a24249f18",
+      "sha256": "0f98eeae51ae3f5c87fe2ac025a5494cc7eac8f161d030b20747c632f58acad7",
       "bytes": 23576,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/google.list",
-      "sha256": "4e59255c474da9621e41252a4dc33fe98ce4ff2b24230850c3ee6e8a24249f18",
+      "sha256": "0f98eeae51ae3f5c87fe2ac025a5494cc7eac8f161d030b20747c632f58acad7",
       "bytes": 23576,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/icloud_private_relay.conf",
-      "sha256": "016d5462939bf03af73245b9a114a7b7fcc72b3fc5a3879639c254dea4b5045d",
+      "sha256": "8a55584f9855c1fa5a6c75569aa60f609eccf29a542f40b81f8194bb6bbf2109",
       "bytes": 554,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/icloud_private_relay.list",
-      "sha256": "016d5462939bf03af73245b9a114a7b7fcc72b3fc5a3879639c254dea4b5045d",
+      "sha256": "8a55584f9855c1fa5a6c75569aa60f609eccf29a542f40b81f8194bb6bbf2109",
       "bytes": 554,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/lan.conf",
-      "sha256": "628c8b9dce55623fa0ff7f8cff4c380ce2d64539f06763f375d426cbb9f870c3",
+      "sha256": "ca962effa61741e28f6841c644a4bd0a2a3d81944852e307afd5d34084028851",
       "bytes": 1748,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/lan.list",
-      "sha256": "628c8b9dce55623fa0ff7f8cff4c380ce2d64539f06763f375d426cbb9f870c3",
+      "sha256": "ca962effa61741e28f6841c644a4bd0a2a3d81944852e307afd5d34084028851",
       "bytes": 1748,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/microsoft.conf",
-      "sha256": "841164ef9d25391c791e567bb00be1a5abd1cc3e0df6305b98ae033411805a47",
+      "sha256": "cad69ddeb80d80f1d0a00158a5725ad8ea0d430315101771648c442aed593f92",
       "bytes": 2699,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/microsoft.list",
-      "sha256": "841164ef9d25391c791e567bb00be1a5abd1cc3e0df6305b98ae033411805a47",
+      "sha256": "cad69ddeb80d80f1d0a00158a5725ad8ea0d430315101771648c442aed593f92",
       "bytes": 2699,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/microsoft_cdn.conf",
-      "sha256": "66020f83f6d419da26ec4da54dadbee76f741eb5acc74400271e3be10c315625",
+      "sha256": "de5f401315388eb10c15bee2b7a8b2a92341ebbf5dd5bcb9f5f54506e64d845b",
       "bytes": 2702,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/microsoft_cdn.list",
-      "sha256": "66020f83f6d419da26ec4da54dadbee76f741eb5acc74400271e3be10c315625",
+      "sha256": "de5f401315388eb10c15bee2b7a8b2a92341ebbf5dd5bcb9f5f54506e64d845b",
       "bytes": 2702,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_git.conf",
-      "sha256": "e730cfbd727a56c3f6531e78a98fee64b401bf9215dfa6661c3b8b74b6953b58",
+      "sha256": "bbff8bfae6bf5cfed1ff09d1d51cc79889282d93ff722e768f0d581037736d4a",
       "bytes": 598,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_git.list",
-      "sha256": "e730cfbd727a56c3f6531e78a98fee64b401bf9215dfa6661c3b8b74b6953b58",
+      "sha256": "bbff8bfae6bf5cfed1ff09d1d51cc79889282d93ff722e768f0d581037736d4a",
       "bytes": 598,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_plus.conf",
-      "sha256": "2949cf6c2d69c7686ff3e6065ebe7c550110ebf232d6e3155d1ffb9d52629c82",
+      "sha256": "e6c27a3563b000300d51856b44916f43df6ff830f36bddcac68a351c4d0fe295",
       "bytes": 856,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_plus.list",
-      "sha256": "2949cf6c2d69c7686ff3e6065ebe7c550110ebf232d6e3155d1ffb9d52629c82",
+      "sha256": "e6c27a3563b000300d51856b44916f43df6ff830f36bddcac68a351c4d0fe295",
       "bytes": 856,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_proxy.conf",
-      "sha256": "66caccb5b4c47ae2ab4eccb686ed7b23d2c7801d84b2c4211fd552cb643e4bd5",
+      "sha256": "42369c14bde7cb4e11a1b7a7a86816503057f6bbe7c5f3b81434437a43b08eb4",
       "bytes": 835,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_proxy.list",
-      "sha256": "66caccb5b4c47ae2ab4eccb686ed7b23d2c7801d84b2c4211fd552cb643e4bd5",
+      "sha256": "42369c14bde7cb4e11a1b7a7a86816503057f6bbe7c5f3b81434437a43b08eb4",
       "bytes": 835,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_reject.conf",
-      "sha256": "85562183e9e05fca4138efb8265bcf21a22689048cf0d2b865b4f53ef6f2b68a",
+      "sha256": "1c70cad44c5018d604bbcfab7396cdfb943fecb369d1f6790a3041de238c3b43",
       "bytes": 2108,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_reject.list",
-      "sha256": "85562183e9e05fca4138efb8265bcf21a22689048cf0d2b865b4f53ef6f2b68a",
+      "sha256": "1c70cad44c5018d604bbcfab7396cdfb943fecb369d1f6790a3041de238c3b43",
       "bytes": 2108,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_tw.conf",
-      "sha256": "2856449093c587a8a57b53789d579dc9df6263dcd0f4d453e152c5aaa5121441",
+      "sha256": "ecf93cafe7e3df6dfe8774df45fbe60e1fed987e3d8f8e770d464f9953282202",
       "bytes": 723,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_tw.list",
-      "sha256": "2856449093c587a8a57b53789d579dc9df6263dcd0f4d453e152c5aaa5121441",
+      "sha256": "ecf93cafe7e3df6dfe8774df45fbe60e1fed987e3d8f8e770d464f9953282202",
       "bytes": 723,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_us.conf",
-      "sha256": "eef49db974edcb438752e89d6047f5dbaab6cf31b2d0c39a756af5abe6dd8107",
+      "sha256": "eae53a491f6ad61b1077c073779de9b6ee1631cac715b3c028975fda0a8830d9",
       "bytes": 558,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/my_us.list",
-      "sha256": "eef49db974edcb438752e89d6047f5dbaab6cf31b2d0c39a756af5abe6dd8107",
+      "sha256": "eae53a491f6ad61b1077c073779de9b6ee1631cac715b3c028975fda0a8830d9",
       "bytes": 558,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/neteasemusic.conf",
-      "sha256": "e925cebffcc0105424d009e037468d1c8fe6fec605c062fe535abd75d3c9ab5d",
+      "sha256": "a110f8ec22363dd8d415a5da02141f7aca52312ed4cb54fb2789c8d834b60b6f",
       "bytes": 511,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/neteasemusic.list",
-      "sha256": "e925cebffcc0105424d009e037468d1c8fe6fec605c062fe535abd75d3c9ab5d",
+      "sha256": "a110f8ec22363dd8d415a5da02141f7aca52312ed4cb54fb2789c8d834b60b6f",
       "bytes": 511,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/netflix.conf",
-      "sha256": "cdafc5d1716af851a9aa5b15b014dbee21aa6dd7594172c1eececcbf6e23b548",
+      "sha256": "7a30baca38acdf94ecd771d117c95a5c81aabbeaa082046e5ae34f2bbb905249",
       "bytes": 1098,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/netflix.list",
-      "sha256": "cdafc5d1716af851a9aa5b15b014dbee21aa6dd7594172c1eececcbf6e23b548",
+      "sha256": "7a30baca38acdf94ecd771d117c95a5c81aabbeaa082046e5ae34f2bbb905249",
       "bytes": 1098,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/openai.conf",
-      "sha256": "7e588f35fdfcac20e8c81684a094d2eb2d1e68390a8d7833a5916dab1b09185c",
+      "sha256": "ced9ef043c0b05cf66f02ca0dc79bf0ce7905d63fb4541da26007f5f2df69c7f",
       "bytes": 15106,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/openai.list",
-      "sha256": "7e588f35fdfcac20e8c81684a094d2eb2d1e68390a8d7833a5916dab1b09185c",
+      "sha256": "ced9ef043c0b05cf66f02ca0dc79bf0ce7905d63fb4541da26007f5f2df69c7f",
       "bytes": 15106,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/primevideo.conf",
-      "sha256": "720b36e180f6df358b6b748949fd56d43d9ee2673e4d94c9c840f080e89af92a",
+      "sha256": "0de936328f980f11e3ca46875af983ffcfa7e399ff81c9c5bd84607b6840345f",
       "bytes": 1158,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/primevideo.list",
-      "sha256": "720b36e180f6df358b6b748949fd56d43d9ee2673e4d94c9c840f080e89af92a",
+      "sha256": "0de936328f980f11e3ca46875af983ffcfa7e399ff81c9c5bd84607b6840345f",
       "bytes": 1158,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject-drop.conf",
-      "sha256": "1999e31bd54dfa5eb53f0a1a8e2c5a2bb8dd135c3f9b597ee96dc21ad113f748",
+      "sha256": "a1ed95f229d3caebd692c3b33ab48211283c6e38e3a6ec245b68f15b475b6426",
       "bytes": 1325,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject-drop.list",
-      "sha256": "1999e31bd54dfa5eb53f0a1a8e2c5a2bb8dd135c3f9b597ee96dc21ad113f748",
+      "sha256": "a1ed95f229d3caebd692c3b33ab48211283c6e38e3a6ec245b68f15b475b6426",
       "bytes": 1325,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject-fmz.conf",
-      "sha256": "4ebc63f9d8b9ffcc7ad9a84e469fa97ecad88bf6452a82b4fd87144e575f8c81",
+      "sha256": "9182ece5090dd6be1d8fd8d6bb02db0e4959e82bb14cbc8660470d2438ba2695",
       "bytes": 64947,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject-fmz.list",
-      "sha256": "4ebc63f9d8b9ffcc7ad9a84e469fa97ecad88bf6452a82b4fd87144e575f8c81",
+      "sha256": "9182ece5090dd6be1d8fd8d6bb02db0e4959e82bb14cbc8660470d2438ba2695",
       "bytes": 64947,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject-no-drop.conf",
-      "sha256": "b2287b36e6d5c109d03e98e3bc201adf17219befe67e5127a84c98ccb272c94e",
+      "sha256": "f87ad17d4cf5aa72687b777995ccce190793ebbdd2c768433339a4508446f016",
       "bytes": 2012,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject-no-drop.list",
-      "sha256": "b2287b36e6d5c109d03e98e3bc201adf17219befe67e5127a84c98ccb272c94e",
+      "sha256": "f87ad17d4cf5aa72687b777995ccce190793ebbdd2c768433339a4508446f016",
       "bytes": 2012,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject.conf",
-      "sha256": "040ca0d943209e1148640b05833f1196fb699c23b91c39d45011850662b9b437",
+      "sha256": "2d8079ca10e456c57f121d1233f1324ba3046f0ba9676f420c36e3dc2de8bbba",
       "bytes": 5274757,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject.list",
-      "sha256": "040ca0d943209e1148640b05833f1196fb699c23b91c39d45011850662b9b437",
+      "sha256": "2d8079ca10e456c57f121d1233f1324ba3046f0ba9676f420c36e3dc2de8bbba",
       "bytes": 5274757,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject_extra.conf",
-      "sha256": "385258458b8cb5cecc314ab15d0c23f3ef53d4506c00cacc6898b6062a1cc87a",
+      "sha256": "c741dca81ae390be1406a854ba122332c08e4d3cf5bff0035794955eb4f8468b",
       "bytes": 11963130,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject_extra.list",
-      "sha256": "385258458b8cb5cecc314ab15d0c23f3ef53d4506c00cacc6898b6062a1cc87a",
+      "sha256": "c741dca81ae390be1406a854ba122332c08e4d3cf5bff0035794955eb4f8468b",
       "bytes": 11963130,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject_phishing.conf",
-      "sha256": "81f61dd0de5412cfb3f52c3eb6e8184175005d2ac8aff67031a293792b6b1145",
+      "sha256": "2bf99fd6a19c6afb6d58e52185d683267fe6eab902d6d9d316c44c894f6c9bdd",
       "bytes": 4461585,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject_phishing.list",
-      "sha256": "81f61dd0de5412cfb3f52c3eb6e8184175005d2ac8aff67031a293792b6b1145",
+      "sha256": "2bf99fd6a19c6afb6d58e52185d683267fe6eab902d6d9d316c44c894f6c9bdd",
       "bytes": 4461585,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject_url_regex.conf",
-      "sha256": "69d582c042ce7b349182653213d8d51a713ebe067a51e6b86bcce542ec373831",
+      "sha256": "87b83ddd2929a1206c289249a605f5baacf96ca0143dc15ab74c9e8ecb9ac841",
       "bytes": 11973,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/reject_url_regex.list",
-      "sha256": "69d582c042ce7b349182653213d8d51a713ebe067a51e6b86bcce542ec373831",
+      "sha256": "87b83ddd2929a1206c289249a605f5baacf96ca0143dc15ab74c9e8ecb9ac841",
       "bytes": 11973,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/sogouinput.conf",
-      "sha256": "e70d9122dbde62ed9ee99876a6093b59c9b0043c60c6de9e35e6bb0096293a3d",
+      "sha256": "60f88435370ff634e1425551513cd2b5380f9a615cb0b1d50c04f154475ebf5f",
       "bytes": 784,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/sogouinput.list",
-      "sha256": "e70d9122dbde62ed9ee99876a6093b59c9b0043c60c6de9e35e6bb0096293a3d",
+      "sha256": "60f88435370ff634e1425551513cd2b5380f9a615cb0b1d50c04f154475ebf5f",
       "bytes": 784,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/speedtest.conf",
-      "sha256": "839b81aedfb588aacf5c4759c95a56838b3efcf8c2506c8c04b2c96acc055e3c",
+      "sha256": "88013214f5d2bd3e05249f24f53a2dbe94e615fae13a9ae5c039647ce640f8bb",
       "bytes": 117077,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/speedtest.list",
-      "sha256": "839b81aedfb588aacf5c4759c95a56838b3efcf8c2506c8c04b2c96acc055e3c",
+      "sha256": "88013214f5d2bd3e05249f24f53a2dbe94e615fae13a9ae5c039647ce640f8bb",
       "bytes": 117077,
       "origin": "generated"
     },
@@ -3139,451 +3134,451 @@
     },
     {
       "path": "List/non_ip/spotify.conf",
-      "sha256": "7505ebeaf2458aa6a8b2ba9ea5b45adb0e75ab8e7aebc5dd6a2f9c4a8400d8c4",
+      "sha256": "8fea21dc63601050ed25d4a6d90e92b2b7895ea2f215de812c14e02222e97d18",
       "bytes": 1171,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/spotify.list",
-      "sha256": "7505ebeaf2458aa6a8b2ba9ea5b45adb0e75ab8e7aebc5dd6a2f9c4a8400d8c4",
+      "sha256": "8fea21dc63601050ed25d4a6d90e92b2b7895ea2f215de812c14e02222e97d18",
       "bytes": 1171,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream.conf",
-      "sha256": "c9d758cb44e82e774c39dbfe360c3e64b8e3851b2348f0fc71595940b4c55b7a",
+      "sha256": "f6acbb0206ac9f74a8ccb21a706cd36fe0347ab786954aaf7a6d0b79126e7d8c",
       "bytes": 9846,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream.list",
-      "sha256": "c9d758cb44e82e774c39dbfe360c3e64b8e3851b2348f0fc71595940b4c55b7a",
+      "sha256": "f6acbb0206ac9f74a8ccb21a706cd36fe0347ab786954aaf7a6d0b79126e7d8c",
       "bytes": 9846,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_eu.conf",
-      "sha256": "8a981f47ba9ec196d4706c85ea4b398412fe9343f20dce0d548ac9d3c8e41893",
+      "sha256": "f49fa2d65e98f37098ac3acf3e643d6748ec252764319892d081b07541301c35",
       "bytes": 631,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_eu.list",
-      "sha256": "8a981f47ba9ec196d4706c85ea4b398412fe9343f20dce0d548ac9d3c8e41893",
+      "sha256": "f49fa2d65e98f37098ac3acf3e643d6748ec252764319892d081b07541301c35",
       "bytes": 631,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_hk.conf",
-      "sha256": "2bb076d9092dfa0da63cf9e3406c60a3f0bef102a46c2a1dfc78152004801785",
+      "sha256": "4277732c84d1ea800106139e48decb1dd03f2138e2f383e761f32c086ff23f8e",
       "bytes": 1423,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_hk.list",
-      "sha256": "2bb076d9092dfa0da63cf9e3406c60a3f0bef102a46c2a1dfc78152004801785",
+      "sha256": "4277732c84d1ea800106139e48decb1dd03f2138e2f383e761f32c086ff23f8e",
       "bytes": 1423,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_jp.conf",
-      "sha256": "40b9c3faed468dee5ab7a05c9d25e6717f630d4c8a0951132bad90f7fbc41153",
+      "sha256": "d3b1299606f44bf6220d8244fbc456415c878facfbff6b3b80219c2bdb20a3ef",
       "bytes": 1087,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_jp.list",
-      "sha256": "40b9c3faed468dee5ab7a05c9d25e6717f630d4c8a0951132bad90f7fbc41153",
+      "sha256": "d3b1299606f44bf6220d8244fbc456415c878facfbff6b3b80219c2bdb20a3ef",
       "bytes": 1087,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_kr.conf",
-      "sha256": "064c6af314592894531ef86c5382f54474a68e9613d5c6709984a1c2ed849d9c",
+      "sha256": "bb172c76c56763c7f960345f0fb8a03fd38353a7bb4d8ce4e230d9b637f483d5",
       "bytes": 457,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_kr.list",
-      "sha256": "064c6af314592894531ef86c5382f54474a68e9613d5c6709984a1c2ed849d9c",
+      "sha256": "bb172c76c56763c7f960345f0fb8a03fd38353a7bb4d8ce4e230d9b637f483d5",
       "bytes": 457,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_tw.conf",
-      "sha256": "00d77af012472855ef602165816986dfc79782f3bfe518155f39d9c5ccd0cf94",
+      "sha256": "1776dafc933ffad7268318c550d6ff859eb8cf7402a6f6e274dd3153288fac42",
       "bytes": 1464,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_tw.list",
-      "sha256": "00d77af012472855ef602165816986dfc79782f3bfe518155f39d9c5ccd0cf94",
+      "sha256": "1776dafc933ffad7268318c550d6ff859eb8cf7402a6f6e274dd3153288fac42",
       "bytes": 1464,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_us.conf",
-      "sha256": "9863bbde00c629d6637b48aa9e0433b150aa97a8c92084047ebe0cee5a407f1a",
+      "sha256": "4fa16f37f4fbc8ac292fb17373a651c0c3a7753ed77bbba6f2fba5152bf2a33d",
       "bytes": 1735,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/stream_us.list",
-      "sha256": "9863bbde00c629d6637b48aa9e0433b150aa97a8c92084047ebe0cee5a407f1a",
+      "sha256": "4fa16f37f4fbc8ac292fb17373a651c0c3a7753ed77bbba6f2fba5152bf2a33d",
       "bytes": 1735,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/telegram.conf",
-      "sha256": "a941b34c8e09357dd819b1e0ff99abc3b1075b1f573f00983aa5a420177d29b4",
+      "sha256": "9e31141a4b8c61b6b312e4d96a2a5dec895c488aa233e2d5bee646570d843b82",
       "bytes": 715,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/telegram.list",
-      "sha256": "a941b34c8e09357dd819b1e0ff99abc3b1075b1f573f00983aa5a420177d29b4",
+      "sha256": "9e31141a4b8c61b6b312e4d96a2a5dec895c488aa233e2d5bee646570d843b82",
       "bytes": 715,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/tiktok.conf",
-      "sha256": "1e69f0f3b295701717630abb0486e0852205fa74498054174b72515d7b902c4f",
+      "sha256": "89666c97038807eddb79c73e4cf59567e2cd9e09a0b0b31c934325bbef7e763e",
       "bytes": 1597,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/tiktok.list",
-      "sha256": "1e69f0f3b295701717630abb0486e0852205fa74498054174b72515d7b902c4f",
+      "sha256": "89666c97038807eddb79c73e4cf59567e2cd9e09a0b0b31c934325bbef7e763e",
       "bytes": 1597,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/wechat.conf",
-      "sha256": "9a5972c00605ae541e99a1d58f36ff58fc1fea5cc381351f42079c95366f1e24",
+      "sha256": "a386f29967fd0224c759580d431634dc4da62bd46d57b99394e555cbc6a0bddd",
       "bytes": 7425,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/wechat.list",
-      "sha256": "9a5972c00605ae541e99a1d58f36ff58fc1fea5cc381351f42079c95366f1e24",
+      "sha256": "a386f29967fd0224c759580d431634dc4da62bd46d57b99394e555cbc6a0bddd",
       "bytes": 7425,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/youtube.conf",
-      "sha256": "972a176859b6053d184444b563f90fa24319ed8bd0e564c8d4b091aeb8f0379e",
+      "sha256": "347a203ddf63217b7deb8606a350ffc6121126b15efd252922c1b84fe6d29f46",
       "bytes": 5201,
       "origin": "generated"
     },
     {
       "path": "List/non_ip/youtube.list",
-      "sha256": "972a176859b6053d184444b563f90fa24319ed8bd0e564c8d4b091aeb8f0379e",
+      "sha256": "347a203ddf63217b7deb8606a350ffc6121126b15efd252922c1b84fe6d29f46",
       "bytes": 5201,
       "origin": "generated"
     },
     {
       "path": "Loon/ads.list",
-      "sha256": "5dd1885cc7db656723c9a900eb5def46cf67ebdff9fed0b2b3eaa02bb31e76b5",
+      "sha256": "cf131d58fb6a2403c08fcb76afd557f03d8cb8c1fb7f8818ba716a0110bd971f",
       "bytes": 31951,
       "origin": "generated"
     },
     {
       "path": "Loon/ai.list",
-      "sha256": "4cd1792026c3fbeb81285d2863357d8ae27d8765c409ddc2e1238a1ea775a1d2",
+      "sha256": "d9067441f26accb997d8aa202418b515e1cf5eb3219629ca47d1f841db298ebb",
       "bytes": 41026,
       "origin": "generated"
     },
     {
       "path": "Loon/amazon.list",
-      "sha256": "7476626e99973ca8a8de436cccc5b1041a926f10ef9c11f98e0eb997453307f3",
+      "sha256": "af2d18d8f0987e45760743a345c97eb44504a2aee395498e0eb67568b695c595",
       "bytes": 7138,
       "origin": "generated"
     },
     {
       "path": "Loon/anthropic.list",
-      "sha256": "5054427f57db1710207384ff48f33e8106ed0fde32cc0202cc8cb7312c2a618a",
+      "sha256": "cac9407af7b05e9d1e833ddb8c3549fb0a6014976cd9ab2aedda667096725e34",
       "bytes": 1001,
       "origin": "generated"
     },
     {
       "path": "Loon/apple.list",
-      "sha256": "6bff2a8b7dc605f8228b64716fe891c0f693c85596f94966d5d47f0396b5b4f0",
+      "sha256": "28a74564394419d53aeb356c240a242985d780978fe700ff3ec55eb7d28a7240",
       "bytes": 3319,
       "origin": "generated"
     },
     {
       "path": "Loon/apple_cdn.list",
-      "sha256": "480a15c1a3d784f3d51d85f6b3606ec5e5ed0ce8c3d2fb044661bd19e7ab7813",
+      "sha256": "d3d07acc46e3268463569600251cf428efbb3a77c8b6e001ca78f61dafe7c028",
       "bytes": 6417,
       "origin": "generated"
     },
     {
       "path": "Loon/apple_cn.list",
-      "sha256": "3aab32621b85b22a37a760eee9e762845a3444392b09cd50cb7c46a5387e0b5e",
+      "sha256": "77c1965f8a074dd72ad13b0e36ac6f0ab99a1b199e8392f6d0c75791b37bcf63",
       "bytes": 575,
       "origin": "generated"
     },
     {
       "path": "Loon/apple_intelligence.list",
-      "sha256": "d09791f29449511f0e4c4fea668cc5a9977aaae8868f5e3aead3689429c339f6",
+      "sha256": "1c85e36c6fddfca852d1613e220398e888c3b03ed1176f28c6a8534bbfe05081",
       "bytes": 454,
       "origin": "generated"
     },
     {
       "path": "Loon/apple_services.list",
-      "sha256": "34e6b9ac302f8649fe87ca3f78369fdbdd0252514af9f324ffd9ddb92c703b9f",
+      "sha256": "c4ba4d959cf6763564cb2268ee2835c63761c17b92eeb30dc9dc09677a588896",
       "bytes": 771,
       "origin": "generated"
     },
     {
       "path": "Loon/apple_services_ip.list",
-      "sha256": "6dfbd37cb0ffd2c7da2d035aeaa216f7977d5413505cd79c6d22315b787141f5",
+      "sha256": "04efa7b076c255e2997b70f9979b2eb81995914cd6605710da008e4a1220ac96",
       "bytes": 642,
       "origin": "generated"
     },
     {
       "path": "Loon/bilibili.list",
-      "sha256": "683359cfd03aeed926bf19e3acf655ca37811d8710613a0713eccf1a3e7c33f5",
+      "sha256": "89fc14de05ff98ade589abf5bbabfe0d98d59b9e3f29a0e62d1f2c16bc0a206e",
       "bytes": 1854,
       "origin": "generated"
     },
     {
       "path": "Loon/biliintl.list",
-      "sha256": "aaed85db6408709ca2c4c7397e5f0beb6734fa36088e25c46f240ca479a6af28",
+      "sha256": "914681277aff4670dc01f32c994559b51a021cd0a928f741fcb17a48803e2b01",
       "bytes": 462,
       "origin": "generated"
     },
     {
       "path": "Loon/cdn.list",
-      "sha256": "d8046b713096e7f2d3a10a63aee5266fc6fccf44968f50ac7c408d40bdfe9b03",
+      "sha256": "3000630ee9cec4e26c41b1e601af0d40c35a28e72d9442e17827066ece3529db",
       "bytes": 130491,
       "origin": "generated"
     },
     {
       "path": "Loon/china_asn.list",
-      "sha256": "2a9899d65cac2cfa0577c73eda1a4b177fc5ce2e5a1b8309b90e0e5bef8c366a",
+      "sha256": "18c200d6c7c6cd15957e038ec7fecf9c10e25b405b0668a508dc617a3d560d0d",
       "bytes": 250575,
       "origin": "generated"
     },
     {
       "path": "Loon/china_ip.list",
-      "sha256": "634107ef309eb3dc291263779c57f41117fdab1f6d5c106ff561dca6bb943e9d",
+      "sha256": "3eaa5c5cb84122764919e48e7aafd987bc861bd3bb1843dac45019a2c2c3863d",
       "bytes": 91302,
       "origin": "generated"
     },
     {
       "path": "Loon/china_ip_ipv6.list",
-      "sha256": "d3bb9b6db8a3ee26edc50a842179e6ea0cb0d7e90ac8729cbd2c9536e6b103cd",
+      "sha256": "f43f12b072135f00046354c186a6fe625309a7bd448cfd2645239d577abe8106",
       "bytes": 34809,
       "origin": "generated"
     },
     {
       "path": "Loon/direct-fmz.list",
-      "sha256": "830c763bac557bd679e811e35671606a9e0e4f93c0f537847ecba03e72b34011",
+      "sha256": "88f18169788ee0389fe8ff5502564076b43da1e29dfc29a7cd4c43cd28ab434f",
       "bytes": 2024,
       "origin": "generated"
     },
     {
       "path": "Loon/direct.list",
-      "sha256": "ac14316e2b0fb3e3415cbfef1aca170eb41bcf2a6ff004c619d8860d3543d412",
+      "sha256": "9c5797356e22be8b963b2eadc4198d68bc2033273f5b39c7be181688be05cd32",
       "bytes": 5275,
       "origin": "generated"
     },
     {
       "path": "Loon/disney.list",
-      "sha256": "2bc2e08b97d0c77ddfb6cae3898623022794f512a289b59bc5414cc9ded9283a",
+      "sha256": "0d8db28bad3f9e76a25ce81e12b989c97c937c98be3a47e48d61c8ce3892dfe1",
       "bytes": 6980,
       "origin": "generated"
     },
     {
       "path": "Loon/domestic.list",
-      "sha256": "06dd828b5671eedebca2529639d7fc5d74e7bc2950c003c9f9caadb7c808f0d7",
+      "sha256": "85cfcd35a405358c0796b65aef0b0852702fd020ac513072ba065ae2e53014f3",
       "bytes": 22737,
       "origin": "generated"
     },
     {
       "path": "Loon/domestic_cdn.list",
-      "sha256": "d7ebd421e478c10aa6bd2607dc855c82ceecc0e2a6ad462e5488e181bcc7e4fd",
+      "sha256": "c72a251d129eeb7e3fe552e17c8cab3a6c80cf8671b59afd60ca1be2dc5043ac",
       "bytes": 1489,
       "origin": "generated"
     },
     {
       "path": "Loon/download.list",
-      "sha256": "dd7b5c3556a34c9c386ea41a19675120f9a33d2231249a48355e33b01b25f1b9",
+      "sha256": "7ae7ae96008abbd822747fdb8d837dc907d583523d24d518ea97c145f833b175",
       "bytes": 62955,
       "origin": "generated"
     },
     {
       "path": "Loon/download_cn.list",
-      "sha256": "72482e67565d5629a9f34202315b0b09dd742f498b7a8b9849562fb89505b0db",
+      "sha256": "08dcb082bfa69b9c933e35707deb9b046bdabf17c621f75a9e5cc2215c1a376c",
       "bytes": 878,
       "origin": "generated"
     },
     {
       "path": "Loon/download_global.list",
-      "sha256": "cc3cb256dbadf9e07b71b3d6ae6768bc9121311b485f5bdafd4e180a33ab6343",
+      "sha256": "b60783c4d1681255be49d1956d3b1e89bfae3a08ac60ef7e914c799da0798890",
       "bytes": 6647,
       "origin": "generated"
     },
     {
       "path": "Loon/emby.list",
-      "sha256": "1acf7ecf9300fee15337519d43a9601249a94ef0fd5596ade5fb6d45cd205485",
+      "sha256": "6cee84ef596251ea65ce12a47086b449581df32db38c331831341e37a0be3e6e",
       "bytes": 7240,
       "origin": "generated"
     },
     {
       "path": "Loon/game_download.list",
-      "sha256": "7461a43f6669de7fd9e6a0930a69858346479f7c6fd3165b821f832443fb5eef",
+      "sha256": "2f4439a233cb732668d311cd3a495fbe619082ca97ac74052a6bbcca029dc2d3",
       "bytes": 1995,
       "origin": "generated"
     },
     {
       "path": "Loon/github.list",
-      "sha256": "7aee01d012138188f825f91618975a4f3ae81a83b73db8d8e2f838f1653fae7e",
+      "sha256": "9e6f915f769187a2320275640aee214de0903fb04cc67629327fbdfe50f3b762",
       "bytes": 2640,
       "origin": "generated"
     },
     {
       "path": "Loon/gitlab.list",
-      "sha256": "83f5672ceabf044e597b37ba136bc93e23bdfda25006ca041769aa811f415668",
+      "sha256": "1d502083d10bd9b137b2ebdf9f859257635478697ceedfd8340144bc7e41139c",
       "bytes": 301,
       "origin": "generated"
     },
     {
       "path": "Loon/global.list",
-      "sha256": "b1a2676d5d6b7b97f5931c3341795adf9cf7a1a5e6795a76b2d78ee085ebd72f",
+      "sha256": "3cec575eddf40dfe04edd38b421ef6b72f605dbcb30d9210b20f96891a644534",
       "bytes": 33252,
       "origin": "generated"
     },
     {
       "path": "Loon/google.list",
-      "sha256": "5f76f56bd19557ac237d3213b433757aa1124983f7590f2de0999599d53325b9",
+      "sha256": "3302d0f57c5a9e370eca2530d7ee6ea014fa04287634f4713fa260e2ac0d7901",
       "bytes": 37519,
       "origin": "generated"
     },
     {
       "path": "Loon/icloud_private_relay.list",
-      "sha256": "bafdf37e9fcfb314aecfec75714e8b093532dd23e7de7b82840d1d96f96b2356",
+      "sha256": "0190dbb6949346f9d7c5c7825fa811640427512eb3a19caf38cf0f3230e3f3c1",
       "bytes": 469,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/ai.list",
-      "sha256": "a45b1c9cd26007086bd73f9f6a8a12822bda05666cbec583e15476ded37b4d91",
+      "sha256": "16f17a87b6c9292753422ba6d78590f7c06fbf4ca7fa0a92e170f3422671d669",
       "bytes": 31545,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/anthropic.list",
-      "sha256": "f0a8f5b3d254b4d6100fed3a8b25c7b551606fc80f4f7439427258690591bb1a",
+      "sha256": "8c56718fdaf3e8965c05caa5f19983a7b5e9c79e3bf14bdc0c85a520a30a8cdf",
       "bytes": 494,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/apple.list",
-      "sha256": "c771dacbcb853a5b2aec4324774a4ac9ab92c70fc0a01d6e2191f79a19fd0cc8",
+      "sha256": "086eb6489dc7841df4a1a4db716898cddb4860a0b4d5c5175536e8203ce94dc0",
       "bytes": 651,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/apple_services.list",
-      "sha256": "a34be43e419113c3657ff35b4acfd65e8ef215f441884c179232d6e551d751ca",
+      "sha256": "0f7681273dc18dc94d45f882f4cc9631a658c03e6678de75aba953b0bd55c0d3",
       "bytes": 355,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/apple_services_ip.list",
-      "sha256": "f7f7f8415c7c567082e3c9abb9171a612cd53bf54862e68adc5a664c9d815810",
+      "sha256": "3afd705c501b54a9225755111d70412abc9c0bc807b7da8bc54adeee28def1b7",
       "bytes": 675,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/cdn.list",
-      "sha256": "d779054ddcba0402b228dc9bf576a03ca7e995dd19b5e0126a1bf8d5ef66eb92",
+      "sha256": "34636306d361d770374f3a81be18914aca5a5cede1c06bf064a43ac3550f8158",
       "bytes": 380,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/china_asn.list",
-      "sha256": "c26e8b6ee2b15a1c5915c51276b5e79bb2ffdb27d840724c9789a123d18966e0",
+      "sha256": "fe4e5fb6ebd009bc87b9c160aa96035f7ca962cc6f7468cc666eadc80ec67ca4",
       "bytes": 250654,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/china_ip.list",
-      "sha256": "888d4cf3b06ce18c6b8de4c6b4fd5df84048b7d9123d8cf5535e5acd49ad4993",
+      "sha256": "4950010b7353823fb079a734556bf6a233ac391b0929780fd939966346f6eff5",
       "bytes": 91335,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/china_ip_ipv6.list",
-      "sha256": "c38bf4aadc513e4ff8a2ff320d4224040742b5bb3fab4591d5c571a9e203f596",
+      "sha256": "306f85a8ed8eea353733f0852ad9433c0666b3a723700e94cdb2d465cce8ddbc",
       "bytes": 34842,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/direct-fmz.list",
-      "sha256": "f497492c4df7501d4d67b42cb118defeae361f93ae331352b27476458dec5fc6",
+      "sha256": "0298441f304670178cfdacd749e0de92f879dfe034718df4eee135bd30e5815b",
       "bytes": 473,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/domestic.list",
-      "sha256": "2eb50081371c70a9f3792b12b3dd9e77766a5ca9b51d2ff5ac6aaf4a28b4c379",
+      "sha256": "15b983ee2143361b80ceb0f39297143ae94b95663ecd70107d2cef01d81606a6",
       "bytes": 400,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/download.list",
-      "sha256": "d6c1a0259b276e4c1e2ae967ef0132e86ec3a8de7293064725439f86efcf2d15",
+      "sha256": "08d77d35f5353334b6d38ab9508d349c7f33775e21447882ba7950f01aa47404",
       "bytes": 704,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/emby.list",
-      "sha256": "a8eaf092573dbb2607303e361cf195bc8d87310f9a74cd5e5e7c1be8ee9965bc",
+      "sha256": "631ffc0930d6796cb2792efb85793198a8c0c2140ae08f52f0107f03d609047f",
       "bytes": 788,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/google.list",
-      "sha256": "be219ef7a9d4cc0f976fb600c60fdf1ebaae27667b48ece7dc9789ece9aa3d62",
+      "sha256": "030426efe33fba6a187cc8dee81be215ab0278cd88c45239a1d7f97c5d251e38",
       "bytes": 14407,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/lan.list",
-      "sha256": "8de82756a96f327df0375b5c79b11bedf0d906ad628b7c9f6c8d21ef26062c8e",
+      "sha256": "ce3e2c894ff030f4f8bb48a7061cbf921df5bd6837050942191540ee5116c608",
       "bytes": 525,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/neteasemusic.list",
-      "sha256": "b8ec33574453b56610841d29ea0b479934eafd59fa13de9c6bcd43b756558794",
+      "sha256": "a7e89c45a29dde229543b0e1f0000da23302846a533cd8960ee9cd66f02a1609",
       "bytes": 939,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/netflix.list",
-      "sha256": "0c35eed9194c8ee1e4968094d96282c68f6bc8a8b30e67837cd3ff9d40446690",
+      "sha256": "c2dc3dd972dfaba55a4b4b65031792ad20b600273b382c1622f7e0b52cf29aab",
       "bytes": 4999,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/openai.list",
-      "sha256": "fdacae0f0135240c86505654410368d2c5302117fc472ac3bb10addc13813933",
-      "bytes": 31509,
+      "sha256": "5b4b7c209ddb36f6842770a88481113bbdeaedd2c37135761019dd19dff09cfb",
+      "bytes": 31075,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/reject-fmz.list",
-      "sha256": "951fb0a4403183c55dd46450fccc064c9c7ce57192ea484d7a78ecabc67dcacc",
+      "sha256": "9a360700a6b5195d0b2b407612cfb4ca5166728bde4d23b6d5a32896db70d58c",
       "bytes": 1180,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/reject.list",
-      "sha256": "b45ab546239b24175e7e20b316b2c675177adf0b279405f1dfe05570240163ee",
+      "sha256": "0d84f7415c9c787e412fb6c9d63176be91f9d65bd5f41815c750e738525a57c8",
       "bytes": 20417,
       "origin": "generated"
     },
@@ -3595,391 +3590,391 @@
     },
     {
       "path": "Loon/ip/stream.list",
-      "sha256": "bdd30baedf5166c9fe6262a1bf91407a9d26308e89e97b6cbc747ca0afeb22ea",
+      "sha256": "050f6aa25264d5587cf8b133c1725b73827c8de1876ea644af3e12a0e68eab77",
       "bytes": 976,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/telegram.list",
-      "sha256": "5fe5045073f01279e9c479715b808619377f68b2d55d3ef93c0b92b66fd04832",
+      "sha256": "e968f63fb38623a63534fe4ae45113e62d965c9b4ed53581faed97b1d6ebb60d",
       "bytes": 881,
       "origin": "generated"
     },
     {
       "path": "Loon/ip/wechat.list",
-      "sha256": "0c34fdae2a2dc6d83c7464251009fd27441163560bba990c5b7628fddb5044f4",
+      "sha256": "4f06298472635b3f92ad4e045495bd827e9b1aa86c43135c28605d24b67a924a",
       "bytes": 3171,
       "origin": "generated"
     },
     {
       "path": "Loon/lan.list",
-      "sha256": "019843c5a0e4cf0347196f840a441b374ae5eaf8d1f84833ffb74b03bda2adde",
+      "sha256": "19c76e55d89da4abade22c8c4c7bee2ff68551a772a0ce9a9263af17ffd6ec1e",
       "bytes": 1884,
       "origin": "generated"
     },
     {
       "path": "Loon/microsoft.list",
-      "sha256": "428f4299b41b72c1661ee82e8bf2aaa77671c928a8e140369366bba4baed90ec",
+      "sha256": "aea8edb2787dbd308fbc33d51b5ca1c02a34ee87304f3335e783179579cf10a6",
       "bytes": 2614,
       "origin": "generated"
     },
     {
       "path": "Loon/microsoft_cdn.list",
-      "sha256": "b7b8ae8aef14a5a2acc282b2473860405e58a458647ba6c27d07ba17658d4179",
+      "sha256": "c5eca303ea51597452882caf23e68a71be7342ecb9c18b4fe85c305a9d7211d6",
       "bytes": 2617,
       "origin": "generated"
     },
     {
       "path": "Loon/my_git.list",
-      "sha256": "f36fd3adad1bf5809555287ca1c290d8fffe0c7b400542b8dd04c8a485eb0b23",
+      "sha256": "245fff635b2c6d7f231b639e100112ed90afcf5579da0e7a09e95b3a1f5b84cd",
       "bytes": 513,
       "origin": "generated"
     },
     {
       "path": "Loon/my_plus.list",
-      "sha256": "1e00724650f1c0e22151f484b90ed745e253562fd2467adfd1cb42c9835ed3cc",
+      "sha256": "ab9c956b50260274c858587dcc5c8d39aec084ed3c170bad545dca7bb94a92b0",
       "bytes": 771,
       "origin": "generated"
     },
     {
       "path": "Loon/my_proxy.list",
-      "sha256": "18e79d84a9b228e2150d14ee704414f1fae184d522fc2fb8df9655688870771a",
+      "sha256": "3ddf96db55fc2f9bba1bb3bdbacdfe25bdac97bea3f119d92427a1edeaf41bac",
       "bytes": 750,
       "origin": "generated"
     },
     {
       "path": "Loon/my_reject.list",
-      "sha256": "5cd7f14a5c8096ee7bf7ebcdbc568c6d1e1771b0af2a1e97d503dc5b779959ab",
+      "sha256": "4ec1d1d7ac2d6c213491c784749781b6c110d0b20b5e8194b9b1e77818cf2b89",
       "bytes": 1895,
       "origin": "generated"
     },
     {
       "path": "Loon/my_tw.list",
-      "sha256": "a0a2d0959f530b315cb35327306627d456abfad15c5a8cbcee764298b73ad597",
+      "sha256": "28f0ff6dea5e12429bf3f47f18df9a79eee432cacfdf1e6f127223bb260bf424",
       "bytes": 508,
       "origin": "generated"
     },
     {
       "path": "Loon/my_us.list",
-      "sha256": "1493a4e55e8777b78a89080c2479c6d7b930d0299aa3072d120dfb1414a12c54",
+      "sha256": "45862db4464ef1e9288aded74a710720d0722d297ec3fcae0311e02148e91aae",
       "bytes": 473,
       "origin": "generated"
     },
     {
       "path": "Loon/neteasemusic.list",
-      "sha256": "642bbe3c89e0c00bc84f02d629aa564999eb2a8c3c9bfe80775f723fa2641be1",
+      "sha256": "d46249745ac98e9c8f48de452ffebd47013dfb1112172bc22581183bd908bc62",
       "bytes": 1044,
       "origin": "generated"
     },
     {
       "path": "Loon/netflix.list",
-      "sha256": "828b1f39c87720d0a81252a56b01c17a441bfd27d67ccb9894baffe874496245",
+      "sha256": "98a008049158b51b074aabea3c1cdb95212a52df05ec2e45ccd3902a3b2c732c",
       "bytes": 5663,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/ads.list",
-      "sha256": "a825fb8b4d610b89dad0089f011008737fed699a5f1826b72ba2d97fdecdb0bb",
+      "sha256": "449a52111d1630b5a6d539b82e707fed4c5f035ab8fc23b0d56464a25d5aeea1",
       "bytes": 32034,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/ai.list",
-      "sha256": "e0d20b070b16dd0c2f3c5d40da466b074e8e0f873181f412d4120ee2c3c74aeb",
+      "sha256": "64e1158c892c2e2c5927fdd0cc11d7968d923602ca58e98f1bc43f09c2154d00",
       "bytes": 9866,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/amazon.list",
-      "sha256": "c5d188b193f83bd5f4e4bb4d6907ed6426d3db48ecc2b6dc8a9ee3e4dbbb7e97",
+      "sha256": "557b15da900114b38856538a001760acd260110ec73bdb4f12f0628dd1a37791",
       "bytes": 7221,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/anthropic.list",
-      "sha256": "b746537602e69cfd87aaeaf3016a38af85bd3e8bdfe770a6bb5e3da96d6ecff0",
+      "sha256": "0e99640be6c4fdee4de43b55ffbfcd8b84e2fc76f782b4827c10ed7e6b66d656",
       "bytes": 971,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/apple.list",
-      "sha256": "97a12dd871a42ef4b908d107d371921f0113059536df9e85781db32e0a591a73",
+      "sha256": "4958ba757624355071062450da97207051006efab5a40404829b7dc7434fcb6d",
       "bytes": 3059,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/apple_cdn.list",
-      "sha256": "e81e3abf46b11876c36e47550363fb69f921d5cfced985e8c69006d821aacc96",
+      "sha256": "930d8844b4907d4cdafcd1ab4edd62a2a7a8514b4518c62a1efcc9da4501bef9",
       "bytes": 6500,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/apple_cn.list",
-      "sha256": "83586634bcc5c5105ff96bb6a930124403c3424cf7a02f66d2226c67a0bf19f2",
+      "sha256": "abaa70c2697ba47f831990eabd381d2cc65d8010a983d3f83486b63becc3103e",
       "bytes": 658,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/apple_intelligence.list",
-      "sha256": "076415029d3a5be6e5571f91f377617ccb0afc5b534dfdfb1ea43e11e5dfde44",
+      "sha256": "22b7853f19695c1871a67b342fa88a453c0369b34668c5ed39c59e6127bb3d32",
       "bytes": 537,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/apple_services.list",
-      "sha256": "04131a23426234a014a811b4337181578b997bfd4a694e32fb7749c2d5107140",
+      "sha256": "e11202972470a4bde9a9577f5afcb426bf465db2c7073f09d3f41a10e87db6f7",
       "bytes": 824,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/apple_services_ip.list",
-      "sha256": "48b2e6d1f65c4fc7f328f71814012cdfe6c939e86562df29653263087e02d50c",
+      "sha256": "a81d92596db0b843b30aee467b6eb743bd85e6f55ba8edf6b5871f2411f6ab5d",
       "bytes": 381,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/bilibili.list",
-      "sha256": "0a9a115b13086f48da03a4c79917f57f4b226ada9570c40a2523c1be7caba1c9",
+      "sha256": "9c8ed83ba78af293b1936ce01eba4f7df1eb5581fd512910a128f532fa9996f1",
       "bytes": 1937,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/biliintl.list",
-      "sha256": "aacd810fce34535385ec36315e04f7bb3906fa6bed28cb8bb3b66c456b075bf6",
+      "sha256": "deb65133bbcbf1e7df858ea968fa973a347c0f6b8a6c6d350ac4238d28f661c5",
       "bytes": 545,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/cdn.list",
-      "sha256": "c9363fc06fd613e788420ddbecc9e3fe7e0d60751aa7380169c300cf68de7d9e",
+      "sha256": "ad912ecefdc508ab2ed086921c747296816bb644d6915e460e41af1b73580342",
       "bytes": 130497,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/china_ip.list",
-      "sha256": "a53f9269a6fc4f6e9cc872a0d7d15e43b0f5b8e200c6aaf6a31e78862c11401d",
+      "sha256": "aa93cde2e143296e09fac42de81723ea6cd49f7bd903065f938e57c1988f254f",
       "bytes": 397,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/china_ip_ipv6.list",
-      "sha256": "b9562c2e951f1304b62c145d0a098123cac791c8fd2469f945b0964e84d5aad8",
+      "sha256": "258d02c7efdd65b4e78c14579beebfb23ce89b6dbe16eb38da0c0726f4f4992f",
       "bytes": 402,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/direct-fmz.list",
-      "sha256": "62baf47d980a47ca32005f88631444265a6225ea07a2f1dd922c297f73e4f5ae",
+      "sha256": "974b69460c39980721fa4cf37d29045fea260876a2c81de43d7aa5e45f7970c1",
       "bytes": 2084,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/direct.list",
-      "sha256": "af0ddcb64d8b4542a301cbdd59909a1670a69967128152df4968d8e3457de640",
+      "sha256": "6e6981efea9d3e698ded1a845005ecfb2c2bf29acc5a3b888912b2154a9b5499",
       "bytes": 5358,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/disney.list",
-      "sha256": "ba7f2f5b3b0b4b1e8f4ae83c89a750d747cfe61356e8c5c494b1df2f84e2d68a",
+      "sha256": "41822dcde97c02b93c1316e625c3f1ae1cc643dd462d7b4ce458cd96ae8a85a2",
       "bytes": 7063,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/domestic.list",
-      "sha256": "d5a346687ebec2d47a161c0c54af197b2a31fa024f99179395d3a5e9cceddef6",
+      "sha256": "af97052064821f707268e867d403bd46cb69fa04382ad5d4fa3f0bbdd2c30062",
       "bytes": 22753,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/domestic_cdn.list",
-      "sha256": "7aa9cf858e2e72840865abfef4f045059510eaa9236ea50b84f37c4bfc5e62be",
+      "sha256": "85df13d2fbf6daa707b9bdb955598516837d4d58cd853f867959507e600b52c2",
       "bytes": 1572,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/download.list",
-      "sha256": "2ba9edbb77a522b2e2e2d5d53426d9880b0adf0c7beb7ae56bbd8f69f59766a5",
+      "sha256": "5bfe4398d12e8d7469993fca65e2a2c6968cdd7c62aaf3cb3ac25adfa7f12a25",
       "bytes": 62648,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/download_cn.list",
-      "sha256": "a3dfe8e2293ea140a98bbf8525a91d400a038256255cef6f8009a0aca98ed11c",
+      "sha256": "e7e89e890a7ddb758e91200421f75751e42c6620cfa6e2125b4862f763a0fc43",
       "bytes": 961,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/download_global.list",
-      "sha256": "4c23159ae29a003be251bf1826290c2fb1c8ef6b58220ecb4bfe1c32bd7cdba5",
+      "sha256": "842c157f850169799c6e9b47de44b6f08cbd534db503fb83c236c623aac9e9a1",
       "bytes": 6730,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/emby.list",
-      "sha256": "ba24ae2ae062f8f636ad9cfdcba8157029b652a3acacb3cc140fe094e93974cb",
+      "sha256": "c8f281db2fd62b5d50d707a5ee8ac68069e07b44f50b5e93f984c9a669001ff2",
       "bytes": 6841,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/game_download.list",
-      "sha256": "ed43d5a141bcdfe6d454c596c6f62af1c89e92ed1a93520b5290f00fd4ffa524",
+      "sha256": "97186fb36ba3970ac4e8f9aa13a26b16f5f0b7f47392f7154c15dbaf75f79138",
       "bytes": 2078,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/github.list",
-      "sha256": "3049815caa88d74b9b785353127bd3254bfdf25945355019a7ce8e2f97445d9e",
+      "sha256": "1fa70a91750dd823d2e58f9e220869690615f6e62e8264075f047cd5d3732eaa",
       "bytes": 2723,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/gitlab.list",
-      "sha256": "21a5cb76ae3991a1301e07f663127745a2a14be11945923d22585ea19562edaa",
+      "sha256": "7eea20a0edb05cffa568b99000e51e411e7116836885ae0609489bb8e48abed3",
       "bytes": 384,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/global.list",
-      "sha256": "b71c0823664d96e7de0d73a46312231f8e7e03e2e6cd415d85bba5781fa05ad6",
+      "sha256": "cb71eca6fceb52a6932fe41db8a98d6d5e110ac8c81c5288487c40c4e60d2c4b",
       "bytes": 33335,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/google.list",
-      "sha256": "bbb220ee86e70a5fb343a1880a72c58fe62c7352777ba728e7a1b622c8944abf",
+      "sha256": "b8a790e5ef6e8ae07fa1a043e0160e549337dab066dfe41ae218efcb4fe05e8b",
       "bytes": 23574,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/icloud_private_relay.list",
-      "sha256": "d9fc50dbf84df2a3d2436173da0149b87eedb57f294df0601b6d32cbc68139c8",
+      "sha256": "0a17b94526ac916567a9352f1fb7066a2799e2e0e90ab5adedbede297e7cb7d3",
       "bytes": 552,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/lan.list",
-      "sha256": "70920d35b1dd1cee11c48f47acaac9967dcbf04bc626e69a66e5e0db53328900",
+      "sha256": "044b2b1a8129b64929e45ef69867df051d895294b943f8e41a320bcc4a414abd",
       "bytes": 1746,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/microsoft.list",
-      "sha256": "704cbfcb7edbb75102d71a725249ae43b2548bc55d03f6169fc21ef8b6fb41cd",
+      "sha256": "5059538d761c77e38bebc13f6d2838f82363a30839ddc35c70b2419927083ea2",
       "bytes": 2697,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/microsoft_cdn.list",
-      "sha256": "26ea945b1a3ec0caa25c2e038aef122f283f7850f68c73539618024ec782fea3",
+      "sha256": "9355687dcf7609f979b18ba5af6fbb70faa9e92348ebdfc456423f4d10dd6a44",
       "bytes": 2700,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/my_git.list",
-      "sha256": "9e25353c67d6832b9dd4cd6788c17e64276d458d503f1dc683488ddc283b2ddf",
+      "sha256": "654a0949442536467aadbba135f28e028f73a6c66eaf7a41ffb85a48247b7b53",
       "bytes": 596,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/my_plus.list",
-      "sha256": "f68d572dc367e56e2e6e7a0715d0bd520f77d8a56591a81585bd5682f686550c",
+      "sha256": "1f1fa774e9a0bce2b6db61c10d40c7fe6aec254f7c6e63ce980bd91f6025caf6",
       "bytes": 854,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/my_proxy.list",
-      "sha256": "7da89186ce748e00d84bef38d6bb251e76ebe62edd3accc93688d26d314e5e77",
+      "sha256": "d14fcdba0e884ab088f9b58eea5ebfc5cbec6a90de58461166ee010bdac0690e",
       "bytes": 833,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/my_reject.list",
-      "sha256": "f3c1ff7c78f9dc9c26873dd12e72951c5afbee7176f8880077e94a457027f66a",
+      "sha256": "4a47030377a5a139f50093b4ec518ab54d426cda500069a3a0f5df9dad4e590a",
       "bytes": 1978,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/my_tw.list",
-      "sha256": "cb0383bc045d21ad65a457dc7737cf95e634d258ac7f356031150dbd273dd878",
+      "sha256": "270b9c3097aa1cbd1477cee97cff4d925b757246342047f4aaca6ac52bc03b09",
       "bytes": 591,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/my_us.list",
-      "sha256": "c15ebcdbb0ba74da0d5524847ecaff74b6055d49377aa47c5e035b73c9b4d25f",
+      "sha256": "fc848c993619e06822e5e7d7b6ca766dd483ea055f46f8feceb610252b4f2c8f",
       "bytes": 556,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/neteasemusic.list",
-      "sha256": "98171a80cc411efcc9bdee0d087d7ca05c75c4d33cfac8818167810e7cc6fb1d",
+      "sha256": "4b07e1d9f12913c5b95d3771bede1f021a0ea65ee0bf112196c2baa1060426d2",
       "bytes": 509,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/netflix.list",
-      "sha256": "c90088b2fed6184d83b5269d57a2d4a37600a399dd5b39349124ab629069d57a",
+      "sha256": "4f003e58a21dc61340b2f7a39c9ef0588bd2a7e6f5a3accafe95130011fc9522",
       "bytes": 1096,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/openai.list",
-      "sha256": "d144e222fccc9ff18a85dffc28dee059ed0303c6246e69290c0fb949201c1114",
+      "sha256": "03aa3d6f577e0f578096d7a92c98fbb95a0b8127f62b6b32f44f326535adb2c7",
       "bytes": 1309,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/primevideo.list",
-      "sha256": "ca8a196b069e9c916cc77208f768faeef5bb3e86953d646d248da77ca59904b7",
+      "sha256": "409829de4f7256dbc3b8681934e7065b652b7ac5d0de7541a95de306c34f362e",
       "bytes": 1156,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/reject-drop.list",
-      "sha256": "a99e3ccaf78d129be19672cde1f478de528314cc3bcae9f4b6a21f26f0af323b",
+      "sha256": "7440072f16a532210c744109ece50598491edb84dfaadc7c996df0c5d056a7a4",
       "bytes": 1287,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/reject-fmz.list",
-      "sha256": "a2b51af824c541b47d50d8f63ffd6ca477e0beca9dca99f9e0858daf8e49b417",
+      "sha256": "fe8f21ce6ba02fb6603a19454489baf053b34d5fa0574ed3e49d4ab460219f20",
       "bytes": 64945,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/reject-no-drop.list",
-      "sha256": "46b17cad54f3e3ac106ef97f7f8b9e75923b6b6a255c95290afc95cd7fb3bc1c",
+      "sha256": "1b95b5cdd7226b686d6a79c86681e1a6c3250a4bb4744056a611a39b28b85ccd",
       "bytes": 1758,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/reject.list",
-      "sha256": "d28717955121f7c29d33d6074235f6e907174db1ba49677109c81cfedf1e161f",
+      "sha256": "18c8b609d6fd129f96489d7d793c993afb64f7ea838bfb55a950be38a3f95f3c",
       "bytes": 5274189,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/reject_extra.list",
-      "sha256": "ccde49b345d17f7c3645aebc987226ce5d1fae894f40f36b03e4ad802aa926d1",
+      "sha256": "b22967ad06cfc4f4b07bda924bb4d07e20115b4d5f5459e44b371c9260877f64",
       "bytes": 11963128,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/reject_phishing.list",
-      "sha256": "8cfc671df8db98315510d0448fad858866f7a9b86cc4bb8b01915c7c6b0c87b7",
+      "sha256": "0380973b04924eb448ef54a4a14918b2bd3d9b98d51f4687d99b1f72ec6099de",
       "bytes": 4461583,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/sogouinput.list",
-      "sha256": "6bebf459c6cd8f0610e126f0afa7183ab41a709f7653231eb6e6723136e04473",
+      "sha256": "c31517b81dc93b78616be735415eb640d23c5d937dd834dfa7bbac8871ea8081",
       "bytes": 701,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/speedtest.list",
-      "sha256": "5b8a99487778b7606473a91b3ef16efe2b6f6e04426d85e03980432aada5d40b",
+      "sha256": "4656baa9b08c07a90006f55d8a753ae1590b70fe0b40e24a11661d5a629dbb84",
       "bytes": 117075,
       "origin": "generated"
     },
@@ -3997,133 +3992,133 @@
     },
     {
       "path": "Loon/non_ip/spotify.list",
-      "sha256": "25c9923f10dbddb61effc02f30494e5d455a0ba64bfc2a7a633f0264ca82fb42",
+      "sha256": "9a2472e9e25235233764c96400e1d6aadbe7e56b0e5b99a66aaa07c487dc51df",
       "bytes": 1169,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/stream.list",
-      "sha256": "d3b13f65278bc400a5e0cdb119247e0af9fa7fa1101751f9f60b2ef4ad970121",
+      "sha256": "d1c2eb7632997e9976d5fa61005c9c861e8bace98294c40586b109cdfad54b52",
       "bytes": 9428,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/stream_eu.list",
-      "sha256": "2314d6eb969d6245163440e640f2bc65c4ebdc678106a6a93c2eb00db695734e",
+      "sha256": "2b5324a5a86bf91f2258f65f2fec685f91897aba0e196765137abb8437624f0a",
       "bytes": 629,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/stream_hk.list",
-      "sha256": "ce71018a4167fd52cdfaff8a899cf08fbdefaefbf63cc339af69c18ced251064",
+      "sha256": "a55221ab667bf3f7cdb427b94d507170f73b6041b0c46869e6acd8051f1105df",
       "bytes": 1284,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/stream_jp.list",
-      "sha256": "dbfd490a19e73fe45707ba9126ebd14c6f3401de47e67aa06d77903e462906bf",
+      "sha256": "5751a6c34b65c0b701510bb7d2dd00467a7b9d9b37560d2850bc6d28eef24003",
       "bytes": 1085,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/stream_kr.list",
-      "sha256": "c3a7e51ab602f182c3523a7a38e50d1583ec75f6b7789791250588d3b212a372",
+      "sha256": "71f7e5be4fcbf1495307bb155fd37983ffb817394af38db0c13957e5dd8a015f",
       "bytes": 455,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/stream_tw.list",
-      "sha256": "ada210c30c08340c25875d820d2c142486f0273928ae2a2fb17d85ac3eb3e19e",
+      "sha256": "49df726a02e95f949a2028d47c34422de9edf04f6e1b36fa117e5f878dd579fe",
       "bytes": 1429,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/stream_us.list",
-      "sha256": "2150086c469e4fb4fd4cc3407cdabcbd63e9c2bedf439883ade91683834f84b3",
+      "sha256": "1247a26c56e075c3c600157e894bbbf90195af51f414fe5d4fe1eaab651a575e",
       "bytes": 1706,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/telegram.list",
-      "sha256": "8b021597f24f2ea3298b154abbb4bed4eba080d8ef7b89c02344379b02e72cbf",
+      "sha256": "7629d74e936b422fd5ff68fac6fc46602c3335f0a57519ddae5e490b193a3cf4",
       "bytes": 713,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/tiktok.list",
-      "sha256": "ee5b7b4b4320280709910866de16d3866e1f6642c954eb607640ce3f4d2b80ea",
+      "sha256": "6c87f406cb2b936d8d8cc5c1482244f3399419b3603fe54c76eebb2b0673c95d",
       "bytes": 1595,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/wechat.list",
-      "sha256": "6615aaeea253a37172d77a4863903ac7ed2eafe531108f75425ab2d7b7ff2419",
+      "sha256": "bc23ebf8ebe0af0d34cb119e7075644b6715ee86d034ee733c115727e17169b6",
       "bytes": 7423,
       "origin": "generated"
     },
     {
       "path": "Loon/non_ip/youtube.list",
-      "sha256": "3234e0e1de403c5961c8007d03055574db0c7ee3b3dfd8306243e054e0350757",
+      "sha256": "a36e010b287c9d4edaf498ff0cc91123de3ba5db8794fdbb9442a48f6490b94a",
       "bytes": 5199,
       "origin": "generated"
     },
     {
       "path": "Loon/openai.list",
-      "sha256": "b750e8f342c1689f64a917ab635cfc20a952ab85c896c54381859ec2978fd41d",
-      "bytes": 32356,
+      "sha256": "71f6ee38c7889bb19965fc8c9c85b5230d783fb0412840de6536dd7b9cf49dcb",
+      "bytes": 31922,
       "origin": "generated"
     },
     {
       "path": "Loon/primevideo.list",
-      "sha256": "bab95e8a8008a3613fb0fa6bfe1cd59e8ee17ad207e271ca1bd860bd3a9854fd",
+      "sha256": "800daa4ff0a0dd461ade20b62f8f1f5652694e90ad1fd57710214a8182e49ba0",
       "bytes": 1073,
       "origin": "generated"
     },
     {
       "path": "Loon/reject-drop.list",
-      "sha256": "5f66240bfce728b5d68718adfac2b98f31e7a2b577ac0a68b61824ca9ef7796d",
+      "sha256": "c0d3b362445a74e1f5333d2210d8e39dd4a603a810b91c26b3c7801517d4d454",
       "bytes": 1204,
       "origin": "generated"
     },
     {
       "path": "Loon/reject-fmz.list",
-      "sha256": "93a03cb3b2d9683185f2c5e3b35f1ade4e1c891de6337ef3447a62f785420410",
+      "sha256": "a3fd3584888424c7e10ae3105bbfc20867447fa6ae0e9e95c50ff3edda5b25fe",
       "bytes": 65632,
       "origin": "generated"
     },
     {
       "path": "Loon/reject-no-drop.list",
-      "sha256": "4f4411feb20fb7f4e3c39ea7b944b122f9b10cf4457f17aa386f79ce40ce7e4f",
+      "sha256": "5dd8af75001cac51e2061f4834c7182478f1d6e2bbe87f9e23ceb6e3767d1d35",
       "bytes": 1675,
       "origin": "generated"
     },
     {
       "path": "Loon/reject.list",
-      "sha256": "e7a1d9cfe7df14b49cd80fb800ae003f3d2bcd17457d294ad5b055577a248f83",
+      "sha256": "a145e43c087bde300b7f9ae1164303185ff255acff7906b48cfd018a64b0b50f",
       "bytes": 5294146,
       "origin": "generated"
     },
     {
       "path": "Loon/reject_extra.list",
-      "sha256": "0d7e85a0bf8417b41989d870a445d2530e63bf5115b93cc733452a29118fa24d",
+      "sha256": "1e9288f2019b403f21ecfa5872d0efa78e22cbf68220097538bf62a318032844",
       "bytes": 11963045,
       "origin": "generated"
     },
     {
       "path": "Loon/reject_phishing.list",
-      "sha256": "ba6d8d32f15d398d51e1214dea43262fed9c99e64c7b4a8386ed7c6ddc7315a0",
+      "sha256": "f64f0cbbff44fa50b14949a23a2b26c9daa472e116b144611221c83b48d2d408",
       "bytes": 4461500,
       "origin": "generated"
     },
     {
       "path": "Loon/sogouinput.list",
-      "sha256": "ab9da5337015d78e3255c79b61af11b97bb445695edfacb92fc5960785c49b36",
+      "sha256": "cda7844393c3d97586606481e63236d99a95e736aa04b4eb693bbda9ef9bee95",
       "bytes": 618,
       "origin": "generated"
     },
     {
       "path": "Loon/speedtest.list",
-      "sha256": "77ba3616946b81a88c08558192fde186d4a3e431bb3648212b51e9e2f4715430",
+      "sha256": "ecdb1f90986e0b4d554312d81c5d7c6ae77437e19856a99e155ff0e9ca785f9f",
       "bytes": 116992,
       "origin": "generated"
     },
@@ -4141,73 +4136,73 @@
     },
     {
       "path": "Loon/spotify.list",
-      "sha256": "97ec36ba7e15601358e110c0e37913d514753d180db2c5ec8038911044649928",
+      "sha256": "75b3a68b6f04b112354ec2612dbd8033bb5d917a46c9b633d77b02c1c83a1f13",
       "bytes": 1086,
       "origin": "generated"
     },
     {
       "path": "Loon/stream.list",
-      "sha256": "a42783bcf656033ac1683e0d958415ecaa788be6a3f52e661e80b35cfbf5eb07",
+      "sha256": "ad8b33e104252c29fa1d1433f7eff76cb5fb3397aedffe61c63a31a58b28006c",
       "bytes": 10005,
       "origin": "generated"
     },
     {
       "path": "Loon/stream_eu.list",
-      "sha256": "007dacf1618dcf7ebb68f29463dcb8221fa9bee1cad11dc17b16080e1121085f",
+      "sha256": "bd7a213a84abb22d5a07e1b6bec8b0a2d271d49afed01d0aee304cfb914fe2e2",
       "bytes": 546,
       "origin": "generated"
     },
     {
       "path": "Loon/stream_hk.list",
-      "sha256": "1b5f0c7d890c0fb9efc79511a08bf57e2e73cd802807b1e4775c3b0b4870c347",
+      "sha256": "95d71f3439b5f4108b4fc72c3702105f5fadfbaab533cd6f2f79db1a5c83ac43",
       "bytes": 1201,
       "origin": "generated"
     },
     {
       "path": "Loon/stream_jp.list",
-      "sha256": "276446b16650121747d8a082f15fa291e20b59fcb57170c9da0ac4af46905b6f",
+      "sha256": "a7fc605cc0a8ec938cfc70289b786c6512421ffbfc79d5391fbcd52f8bf5d54e",
       "bytes": 1002,
       "origin": "generated"
     },
     {
       "path": "Loon/stream_kr.list",
-      "sha256": "775776f2f2f808529d2e3eb2d35c2c2b2effcf4658f781e7702b85064cd336fe",
+      "sha256": "87a1dd85b85128e589f782fdaf8e05e33a16fa3fb2b0210b873f0f4e0fb2d9af",
       "bytes": 372,
       "origin": "generated"
     },
     {
       "path": "Loon/stream_tw.list",
-      "sha256": "3fa9630226ff1045fec421d22efdae7a7cad26d301d03c5554d1d491646e2c4b",
+      "sha256": "611e4fbb00b0663cf69cc89d327665659c397a634db53cdaa59eff42b9690d81",
       "bytes": 1346,
       "origin": "generated"
     },
     {
       "path": "Loon/stream_us.list",
-      "sha256": "614c9ac05d9a650d8737449cd3e311893591174ef0fb939ea89a55025ccb6862",
+      "sha256": "6c1c5d7d6d14630afa962e3196bf8b19ff15fb95dfe5160aeb416ccd6da27483",
       "bytes": 1623,
       "origin": "generated"
     },
     {
       "path": "Loon/telegram.list",
-      "sha256": "2a687a921219a71983fc29b47ab524675210cbebba0f41087cc0f9680506e22b",
+      "sha256": "136e3ce000ac61fd468ab7e432fccc0995d2825f56fab84e2e300a68dec6e47c",
       "bytes": 1197,
       "origin": "generated"
     },
     {
       "path": "Loon/tiktok.list",
-      "sha256": "7466cfa65cdc95972cee9740607ffdf3890ed5b3446c3bb471a5c6f63b0ac891",
+      "sha256": "24992858836f6e85096edabb5d4540d75612ce7875772f89caaad15589de2009",
       "bytes": 1512,
       "origin": "generated"
     },
     {
       "path": "Loon/wechat.list",
-      "sha256": "d84ef3401bd20814bac5c3ea290929b1579d30b60eddc5dad64057df18dc1d96",
+      "sha256": "d75a0b1a7142b1b9d3322e7f856426a310595b30ef5d76852262d1e2c2648db1",
       "bytes": 10185,
       "origin": "generated"
     },
     {
       "path": "Loon/youtube.list",
-      "sha256": "25b1636f1e717701f03979cdc82d8ba2690767a55862db6bda61ee21a6d2bc9a",
+      "sha256": "a0c993b43a5c5d12f89bfc4f83454c47de2d00ab991551fe0562c03322b20768",
       "bytes": 5116,
       "origin": "generated"
     },
@@ -9796,7 +9791,7 @@
       "sha256": "ad4fd35ff88bfc42a81fb94d75fa26f36546a0f16ffd3b7c66b0981536fa89c6",
       "bytes": 449995,
       "origin": "preserved",
-      "preservedFromCommit": "511ec9ab445a90a04c415be8b08b19465a7c41f1"
+      "preservedFromCommit": "60ae6889fb39ec2ea3a39a36a5b8463160894ad3"
     },
     {
       "path": "Modules/Converted/库街区去广告.sgmodule",
@@ -11027,7 +11022,7 @@
       "sha256": "e13a47f0c527065c5c4012e2a32b0e537ec113cb1d6c0ad7b6154aa31729adb4",
       "bytes": 10446,
       "origin": "preserved",
-      "preservedFromCommit": "511ec9ab445a90a04c415be8b08b19465a7c41f1"
+      "preservedFromCommit": "60ae6889fb39ec2ea3a39a36a5b8463160894ad3"
     },
     {
       "path": "Scripts/504806e4bf45-cron-sync-artifacts.min.js",
@@ -11817,7 +11812,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "faaba3f0dcb6f91ec9f7b49dce32e1090b9b804ef2cbc0e7bdd673c57aae0b0b",
+      "sha256": "0e318e2a98d4b1ce2ef03e5099a98ff537e47994a09535a5be455a60e983fc5a",
       "bytes": 897587,
       "origin": "generated"
     },
@@ -12477,8 +12472,8 @@
     },
     {
       "path": "sing-box/ip/openai.json",
-      "sha256": "fb4dbab5a861286a1268581e1658a6f62311b23487ce4a2f943d3b9d6aa36959",
-      "bytes": 24331,
+      "sha256": "32f7376c26c1d5f7e277a71acfc5f3b89ef1cc251afe8a40f553696ec51ead8f",
+      "bytes": 23993,
       "origin": "generated"
     },
     {
@@ -12975,8 +12970,8 @@
     },
     {
       "path": "sing-box/openai.json",
-      "sha256": "51de97ed58132f394ea231f4b3cea51026d0e11646ce2c1285051085f3aab605",
-      "bytes": 25375,
+      "sha256": "609efff25a914030face62707ce3777e594a17ab3da825d200fc12940b0f9198",
+      "bytes": 25037,
       "origin": "generated"
     },
     {
@@ -13119,7 +13114,7 @@
     },
     {
       "path": "status.json",
-      "sha256": "66e5b7bc68ec0461326a46583792e9662a801c01a7db9589a96825aa3016b796",
+      "sha256": "72314d9034c4739c231ae63cbf57bfe564c3fae8b4fa2f6d6c518f3bfa122832",
       "bytes": 14273,
       "origin": "generated"
     }

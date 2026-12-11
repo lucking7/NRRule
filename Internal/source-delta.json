@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-11T15:45:29.465Z",
+  "generatedAt": "2026-12-11T21:46:48.305Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8468177051"
+    "receiptId": "8475819382"
   },
   "policy": {
     "sampleLimit": 20,
@@ -109,25 +109,22 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 1190,
-      "baselineConditionCount": 1188,
+      "baselineConditionCount": 1190,
       "rawInputChanged": true,
-      "semanticChanged": true,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1176,
-          "baselineConditionCount": 1174,
-          "added": 2,
+          "baselineConditionCount": 1176,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,ampcode.com",
-              "DOMAIN-SUFFIX,onamp.dev"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -135,16 +132,13 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1177,
-          "baselineConditionCount": 1175,
-          "added": 2,
+          "baselineConditionCount": 1177,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,ampcode.com",
-              "DOMAIN-SUFFIX,onamp.dev"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -152,16 +146,13 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1175,
-          "baselineConditionCount": 1173,
-          "added": 2,
+          "baselineConditionCount": 1175,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "domain_suffix:ampcode.com",
-              "domain_suffix:onamp.dev"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -169,37 +160,27 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1177,
-          "baselineConditionCount": 1175,
-          "added": 2,
+          "baselineConditionCount": 1177,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,ampcode.com",
-              "DOMAIN-SUFFIX,onamp.dev"
-            ],
+            "added": [],
             "removed": []
           }
         }
       ],
-      "added": 2,
+      "added": 0,
       "removed": 0,
-      "changeRatio": 0.001684,
-      "addedByType": {
-        "DOMAIN-SUFFIX": 2
-      },
+      "changeRatio": 0,
+      "addedByType": {},
       "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN-SUFFIX,ampcode.com",
-          "DOMAIN-SUFFIX,onamp.dev"
-        ],
+        "added": [],
         "removed": []
       },
-      "sourcesAdded": [
-        "local-module"
-      ],
+      "sourcesAdded": [],
       "sourcesRemoved": [],
       "warnings": []
     },
@@ -210,7 +191,7 @@
       "status": "compared",
       "currentConditionCount": 235,
       "baselineConditionCount": 235,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -858,7 +839,7 @@
       "status": "compared",
       "currentConditionCount": 57,
       "baselineConditionCount": 57,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -1531,7 +1512,7 @@
       "status": "compared",
       "currentConditionCount": 222,
       "baselineConditionCount": 222,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -2422,7 +2403,7 @@
       "status": "compared",
       "currentConditionCount": 1246,
       "baselineConditionCount": 1246,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -3473,77 +3454,144 @@
       "rulesetId": "openai",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 894,
+      "currentConditionCount": 882,
       "baselineConditionCount": 894,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 894,
+          "semanticChanged": true,
+          "currentConditionCount": 882,
           "baselineConditionCount": 894,
           "added": 0,
-          "removed": 0,
+          "removed": 12,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "IP-CIDR,191.237.250.152/32,no-resolve",
+              "IP-CIDR,191.239.244.121/32,no-resolve",
+              "IP-CIDR,20.197.176.39/32,no-resolve",
+              "IP-CIDR,20.197.236.148/32,no-resolve",
+              "IP-CIDR,20.206.90.96/32,no-resolve",
+              "IP-CIDR,20.226.102.146/32,no-resolve",
+              "IP-CIDR,20.226.104.46/32,no-resolve",
+              "IP-CIDR,20.226.25.167/32,no-resolve",
+              "IP-CIDR,20.226.40.52/32,no-resolve",
+              "IP-CIDR,20.226.41.247/32,no-resolve",
+              "IP-CIDR,20.226.51.38/32,no-resolve",
+              "IP-CIDR,4.201.104.14/32,no-resolve"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 893,
+          "semanticChanged": true,
+          "currentConditionCount": 881,
           "baselineConditionCount": 893,
           "added": 0,
-          "removed": 0,
+          "removed": 12,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "IP-CIDR,191.237.250.152/32,no-resolve",
+              "IP-CIDR,191.239.244.121/32,no-resolve",
+              "IP-CIDR,20.197.176.39/32,no-resolve",
+              "IP-CIDR,20.197.236.148/32,no-resolve",
+              "IP-CIDR,20.206.90.96/32,no-resolve",
+              "IP-CIDR,20.226.102.146/32,no-resolve",
+              "IP-CIDR,20.226.104.46/32,no-resolve",
+              "IP-CIDR,20.226.25.167/32,no-resolve",
+              "IP-CIDR,20.226.40.52/32,no-resolve",
+              "IP-CIDR,20.226.41.247/32,no-resolve",
+              "IP-CIDR,20.226.51.38/32,no-resolve",
+              "IP-CIDR,4.201.104.14/32,no-resolve"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 894,
+          "semanticChanged": true,
+          "currentConditionCount": 882,
           "baselineConditionCount": 894,
           "added": 0,
-          "removed": 0,
+          "removed": 12,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "ip_cidr:191.237.250.152/32",
+              "ip_cidr:191.239.244.121/32",
+              "ip_cidr:20.197.176.39/32",
+              "ip_cidr:20.197.236.148/32",
+              "ip_cidr:20.206.90.96/32",
+              "ip_cidr:20.226.102.146/32",
+              "ip_cidr:20.226.104.46/32",
+              "ip_cidr:20.226.25.167/32",
+              "ip_cidr:20.226.40.52/32",
+              "ip_cidr:20.226.41.247/32",
+              "ip_cidr:20.226.51.38/32",
+              "ip_cidr:4.201.104.14/32"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 955,
+          "semanticChanged": true,
+          "currentConditionCount": 943,
           "baselineConditionCount": 955,
           "added": 0,
-          "removed": 0,
+          "removed": 12,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "IP-CIDR,191.237.250.152/32,no-resolve",
+              "IP-CIDR,191.239.244.121/32,no-resolve",
+              "IP-CIDR,20.197.176.39/32,no-resolve",
+              "IP-CIDR,20.197.236.148/32,no-resolve",
+              "IP-CIDR,20.206.90.96/32,no-resolve",
+              "IP-CIDR,20.226.102.146/32,no-resolve",
+              "IP-CIDR,20.226.104.46/32,no-resolve",
+              "IP-CIDR,20.226.25.167/32,no-resolve",
+              "IP-CIDR,20.226.40.52/32,no-resolve",
+              "IP-CIDR,20.226.41.247/32,no-resolve",
+              "IP-CIDR,20.226.51.38/32,no-resolve",
+              "IP-CIDR,4.201.104.14/32,no-resolve"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 12,
+      "changeRatio": 0.013423,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "IP-CIDR": 12
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "IP-CIDR,191.237.250.152/32,no-resolve",
+          "IP-CIDR,191.239.244.121/32,no-resolve",
+          "IP-CIDR,20.197.176.39/32,no-resolve",
+          "IP-CIDR,20.197.236.148/32,no-resolve",
+          "IP-CIDR,20.206.90.96/32,no-resolve",
+          "IP-CIDR,20.226.102.146/32,no-resolve",
+          "IP-CIDR,20.226.104.46/32,no-resolve",
+          "IP-CIDR,20.226.25.167/32,no-resolve",
+          "IP-CIDR,20.226.40.52/32,no-resolve",
+          "IP-CIDR,20.226.41.247/32,no-resolve",
+          "IP-CIDR,20.226.51.38/32,no-resolve",
+          "IP-CIDR,4.201.104.14/32,no-resolve"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
