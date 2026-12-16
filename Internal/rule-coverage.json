@@ -16,7 +16,7 @@
     "auditedSubscriptions": 40,
     "skippedSubscriptions": 0,
     "missingLocalSubscriptions": 0,
-    "domainRules": 162500,
+    "domainRules": 162502,
     "unsupportedRules": 7628,
     "fullyCoveredDomainRules": 546,
     "partlyOverlappingDomainRules": 1098,
@@ -269,8 +269,8 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 90,
-      "domainRules": 28,
+      "totalRules": 91,
+      "domainRules": 29,
       "unsupportedRules": 62,
       "unsupportedTypes": {
         "DOMAIN-WILDCARD": 62
@@ -285,7 +285,7 @@
       "examples": [
         {
           "rule": "DOMAIN,browser-intake-datadoghq.com",
-          "line": 21,
+          "line": 22,
           "coverage": "full",
           "relation": "different-policy",
           "earlier": [
@@ -300,7 +300,7 @@
         },
         {
           "rule": "DOMAIN-SUFFIX,openai.com",
-          "line": 29,
+          "line": 30,
           "coverage": "partial",
           "relation": "different-policy",
           "earlier": [
@@ -408,8 +408,8 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 315,
-      "domainRules": 312,
+      "totalRules": 316,
+      "domainRules": 313,
       "unsupportedRules": 3,
       "unsupportedTypes": {
         "DOMAIN-KEYWORD": 2,
@@ -1000,7 +1000,7 @@
             {
               "subscription": "non_ip/openai.conf",
               "policy": "OpenAI",
-              "line": 17,
+              "line": 18,
               "rule": "DOMAIN,openaicomproductionae4b.blob.core.windows.net",
               "matchMode": "destination"
             },
