@@ -1,24 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T18:11:33.327Z",
+  "generatedAt": "2026-12-16T00:57:30.302Z",
   "threshold": 3,
-  "refreshedDirs": [],
+  "refreshedDirs": [
+    "Mirror",
+    "Modules"
+  ],
   "scripts": [
     {
       "url": "https://raw.githubusercontent.com/001ProMax/Surge/refs/heads/main/Script/Spotify.Crack.Dev.js",
-      "consecutiveMissing": 25,
+      "consecutiveMissing": 26,
       "lastStatus": "missing",
       "httpStatus": 404,
-      "modules": []
+      "modules": [
+        "Mirror/fmz200/sgmodule/categories/S/Spotify.sgmodule",
+        "Mirror/fmz200/sgmodule/广告拦截&净化合集.sgmodule"
+      ]
     },
     {
       "url": "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
-      "consecutiveMissing": 35,
+      "consecutiveMissing": 36,
       "lastStatus": "missing",
       "httpStatus": 404,
       "modules": []
     }
   ],
-  "strippedLines": [],
-  "removedModules": []
+  "strippedLines": [
+    {
+      "module": "Mirror/fmz200/sgmodule/categories/S/Spotify.sgmodule",
+      "url": "https://raw.githubusercontent.com/001ProMax/Surge/refs/heads/main/Script/Spotify.Crack.Dev.js",
+      "lines": 1
+    },
+    {
+      "module": "Mirror/fmz200/sgmodule/广告拦截&净化合集.sgmodule",
+      "url": "https://raw.githubusercontent.com/001ProMax/Surge/refs/heads/main/Script/Spotify.Crack.Dev.js",
+      "lines": 1
+    }
+  ],
+  "removedModules": [
+    "Mirror/fmz200/sgmodule/categories/S/Spotify.sgmodule"
+  ]
 }
