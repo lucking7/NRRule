@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-17T14:56:35.242Z",
+  "generatedAt": "2026-12-17T19:01:29.388Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8635468209"
+    "receiptId": "8635862808"
   },
   "policy": {
     "sampleLimit": 20,
@@ -108,77 +108,89 @@
       "rulesetId": "ai",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 1188,
+      "currentConditionCount": 1187,
       "baselineConditionCount": 1188,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1173,
+          "semanticChanged": true,
+          "currentConditionCount": 1172,
           "baselineConditionCount": 1173,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1174,
+          "semanticChanged": true,
+          "currentConditionCount": 1173,
           "baselineConditionCount": 1174,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1172,
+          "semanticChanged": true,
+          "currentConditionCount": 1171,
           "baselineConditionCount": 1172,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1174,
+          "semanticChanged": true,
+          "currentConditionCount": 1173,
           "baselineConditionCount": 1174,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.000842,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -351,77 +363,89 @@
       "rulesetId": "apple",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 87,
+      "currentConditionCount": 86,
       "baselineConditionCount": 87,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 87,
+          "semanticChanged": true,
+          "currentConditionCount": 86,
           "baselineConditionCount": 87,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 79,
+          "semanticChanged": true,
+          "currentConditionCount": 78,
           "baselineConditionCount": 79,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 79,
+          "semanticChanged": true,
+          "currentConditionCount": 78,
           "baselineConditionCount": 79,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 87,
+          "semanticChanged": true,
+          "currentConditionCount": 86,
           "baselineConditionCount": 87,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.011494,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -432,77 +456,89 @@
       "rulesetId": "apple_cdn",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 160,
+      "currentConditionCount": 159,
       "baselineConditionCount": 160,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 160,
+          "semanticChanged": true,
+          "currentConditionCount": 159,
           "baselineConditionCount": 160,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 160,
+          "semanticChanged": true,
+          "currentConditionCount": 159,
           "baselineConditionCount": 160,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 160,
+          "semanticChanged": true,
+          "currentConditionCount": 159,
           "baselineConditionCount": 160,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 160,
+          "semanticChanged": true,
+          "currentConditionCount": 159,
           "baselineConditionCount": 160,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.00625,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -513,77 +549,89 @@
       "rulesetId": "apple_cn",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 10,
+      "currentConditionCount": 9,
       "baselineConditionCount": 10,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 10,
+          "semanticChanged": true,
+          "currentConditionCount": 9,
           "baselineConditionCount": 10,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 10,
+          "semanticChanged": true,
+          "currentConditionCount": 9,
           "baselineConditionCount": 10,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 10,
+          "semanticChanged": true,
+          "currentConditionCount": 9,
           "baselineConditionCount": 10,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 10,
+          "semanticChanged": true,
+          "currentConditionCount": 9,
           "baselineConditionCount": 10,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.1,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -594,77 +642,89 @@
       "rulesetId": "apple_intelligence",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 6,
+      "currentConditionCount": 5,
       "baselineConditionCount": 6,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 6,
+          "semanticChanged": true,
+          "currentConditionCount": 5,
           "baselineConditionCount": 6,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 6,
+          "semanticChanged": true,
+          "currentConditionCount": 5,
           "baselineConditionCount": 6,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 6,
+          "semanticChanged": true,
+          "currentConditionCount": 5,
           "baselineConditionCount": 6,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 6,
+          "semanticChanged": true,
+          "currentConditionCount": 5,
           "baselineConditionCount": 6,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.166667,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -675,77 +735,89 @@
       "rulesetId": "apple_services",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 26,
+      "currentConditionCount": 25,
       "baselineConditionCount": 26,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 26,
+          "semanticChanged": true,
+          "currentConditionCount": 25,
           "baselineConditionCount": 26,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 18,
+          "semanticChanged": true,
+          "currentConditionCount": 17,
           "baselineConditionCount": 18,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 18,
+          "semanticChanged": true,
+          "currentConditionCount": 17,
           "baselineConditionCount": 18,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 26,
+          "semanticChanged": true,
+          "currentConditionCount": 25,
           "baselineConditionCount": 26,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.038462,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -756,77 +828,89 @@
       "rulesetId": "apple_services_ip",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 11,
+      "currentConditionCount": 10,
       "baselineConditionCount": 11,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 11,
+          "semanticChanged": true,
+          "currentConditionCount": 10,
           "baselineConditionCount": 11,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 11,
+          "semanticChanged": true,
+          "currentConditionCount": 10,
           "baselineConditionCount": 11,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 11,
+          "semanticChanged": true,
+          "currentConditionCount": 10,
           "baselineConditionCount": 11,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 11,
+          "semanticChanged": true,
+          "currentConditionCount": 10,
           "baselineConditionCount": 11,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.090909,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -999,77 +1083,89 @@
       "rulesetId": "cdn",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 4792,
+      "currentConditionCount": 4791,
       "baselineConditionCount": 4792,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 4769,
+          "semanticChanged": true,
+          "currentConditionCount": 4768,
           "baselineConditionCount": 4769,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 4708,
+          "semanticChanged": true,
+          "currentConditionCount": 4707,
           "baselineConditionCount": 4708,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 4769,
+          "semanticChanged": true,
+          "currentConditionCount": 4768,
           "baselineConditionCount": 4769,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 4769,
+          "semanticChanged": true,
+          "currentConditionCount": 4768,
           "baselineConditionCount": 4769,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.000209,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -1149,75 +1245,99 @@
       "status": "compared",
       "currentConditionCount": 3854,
       "baselineConditionCount": 3854,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
+          "semanticChanged": true,
           "currentConditionCount": 3854,
           "baselineConditionCount": 3854,
-          "added": 0,
-          "removed": 0,
+          "added": 1,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "IP-CIDR,102.220.89.0/24"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
+          "semanticChanged": true,
           "currentConditionCount": 3854,
           "baselineConditionCount": 3854,
-          "added": 0,
-          "removed": 0,
+          "added": 1,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "IP-CIDR,102.220.89.0/24"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
+          "semanticChanged": true,
           "currentConditionCount": 3854,
           "baselineConditionCount": 3854,
-          "added": 0,
-          "removed": 0,
+          "added": 1,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "ip_cidr:102.220.89.0/24"
+            ],
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
+          "semanticChanged": true,
           "currentConditionCount": 3854,
           "baselineConditionCount": 3854,
-          "added": 0,
-          "removed": 0,
+          "added": 1,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "IP-CIDR,102.220.89.0/24"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 1,
+      "removed": 1,
+      "changeRatio": 0.000519,
+      "addedByType": {
+        "IP-CIDR": 1
+      },
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "IP-CIDR,102.220.89.0/24"
+        ],
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -1228,77 +1348,89 @@
       "rulesetId": "china_ip_ipv6",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 1293,
+      "currentConditionCount": 1292,
       "baselineConditionCount": 1293,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1293,
+          "semanticChanged": true,
+          "currentConditionCount": 1292,
           "baselineConditionCount": 1293,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1293,
+          "semanticChanged": true,
+          "currentConditionCount": 1292,
           "baselineConditionCount": 1293,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1293,
+          "semanticChanged": true,
+          "currentConditionCount": 1292,
           "baselineConditionCount": 1293,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1293,
+          "semanticChanged": true,
+          "currentConditionCount": 1292,
           "baselineConditionCount": 1293,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.000773,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -1309,35 +1441,41 @@
       "rulesetId": "cloudmounter",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 53,
+      "currentConditionCount": 52,
       "baselineConditionCount": 53,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 53,
+          "semanticChanged": true,
+          "currentConditionCount": 52,
           "baselineConditionCount": 53,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.018868,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -1348,77 +1486,89 @@
       "rulesetId": "direct",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 222,
+      "currentConditionCount": 221,
       "baselineConditionCount": 222,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 221,
+          "semanticChanged": true,
+          "currentConditionCount": 220,
           "baselineConditionCount": 221,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 185,
+          "semanticChanged": true,
+          "currentConditionCount": 184,
           "baselineConditionCount": 185,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 184,
+          "semanticChanged": true,
+          "currentConditionCount": 183,
           "baselineConditionCount": 184,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 222,
+          "semanticChanged": true,
+          "currentConditionCount": 221,
           "baselineConditionCount": 222,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.004505,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -1591,77 +1741,89 @@
       "rulesetId": "domestic",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 881,
+      "currentConditionCount": 880,
       "baselineConditionCount": 881,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 878,
+          "semanticChanged": true,
+          "currentConditionCount": 877,
           "baselineConditionCount": 878,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 880,
+          "semanticChanged": true,
+          "currentConditionCount": 879,
           "baselineConditionCount": 880,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 878,
+          "semanticChanged": true,
+          "currentConditionCount": 877,
           "baselineConditionCount": 878,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 881,
+          "semanticChanged": true,
+          "currentConditionCount": 880,
           "baselineConditionCount": 881,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.001135,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -1672,77 +1834,89 @@
       "rulesetId": "domestic_cdn",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 47,
+      "currentConditionCount": 46,
       "baselineConditionCount": 47,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 47,
+          "semanticChanged": true,
+          "currentConditionCount": 46,
           "baselineConditionCount": 47,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 46,
+          "semanticChanged": true,
+          "currentConditionCount": 45,
           "baselineConditionCount": 46,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 47,
+          "semanticChanged": true,
+          "currentConditionCount": 46,
           "baselineConditionCount": 47,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 47,
+          "semanticChanged": true,
+          "currentConditionCount": 46,
           "baselineConditionCount": 47,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.021277,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -1753,77 +1927,89 @@
       "rulesetId": "download",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 1993,
+      "currentConditionCount": 1992,
       "baselineConditionCount": 1993,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1992,
+          "semanticChanged": true,
+          "currentConditionCount": 1991,
           "baselineConditionCount": 1992,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1984,
+          "semanticChanged": true,
+          "currentConditionCount": 1983,
           "baselineConditionCount": 1984,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1992,
+          "semanticChanged": true,
+          "currentConditionCount": 1991,
           "baselineConditionCount": 1992,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1993,
+          "semanticChanged": true,
+          "currentConditionCount": 1992,
           "baselineConditionCount": 1993,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.000502,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2077,77 +2263,89 @@
       "rulesetId": "game_download",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 53,
+      "currentConditionCount": 52,
       "baselineConditionCount": 53,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 53,
+          "semanticChanged": true,
+          "currentConditionCount": 52,
           "baselineConditionCount": 53,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 53,
+          "semanticChanged": true,
+          "currentConditionCount": 52,
           "baselineConditionCount": 53,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 53,
+          "semanticChanged": true,
+          "currentConditionCount": 52,
           "baselineConditionCount": 53,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 53,
+          "semanticChanged": true,
+          "currentConditionCount": 52,
           "baselineConditionCount": 53,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.018868,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2239,77 +2437,89 @@
       "rulesetId": "gitlab",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 2,
+      "currentConditionCount": 1,
       "baselineConditionCount": 2,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 2,
+          "semanticChanged": true,
+          "currentConditionCount": 1,
           "baselineConditionCount": 2,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 2,
+          "semanticChanged": true,
+          "currentConditionCount": 1,
           "baselineConditionCount": 2,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 2,
+          "semanticChanged": true,
+          "currentConditionCount": 1,
           "baselineConditionCount": 2,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 2,
+          "semanticChanged": true,
+          "currentConditionCount": 1,
           "baselineConditionCount": 2,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.5,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2322,7 +2532,7 @@
       "status": "compared",
       "currentConditionCount": 1278,
       "baselineConditionCount": 1278,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -2482,77 +2692,89 @@
       "rulesetId": "icloud_private_relay",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 7,
+      "currentConditionCount": 6,
       "baselineConditionCount": 7,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 7,
+          "semanticChanged": true,
+          "currentConditionCount": 6,
           "baselineConditionCount": 7,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 7,
+          "semanticChanged": true,
+          "currentConditionCount": 6,
           "baselineConditionCount": 7,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 7,
+          "semanticChanged": true,
+          "currentConditionCount": 6,
           "baselineConditionCount": 7,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 7,
+          "semanticChanged": true,
+          "currentConditionCount": 6,
           "baselineConditionCount": 7,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.142857,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2563,77 +2785,89 @@
       "rulesetId": "lan",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 61,
+      "currentConditionCount": 60,
       "baselineConditionCount": 61,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 61,
+          "semanticChanged": true,
+          "currentConditionCount": 60,
           "baselineConditionCount": 61,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 61,
+          "semanticChanged": true,
+          "currentConditionCount": 60,
           "baselineConditionCount": 61,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 61,
+          "semanticChanged": true,
+          "currentConditionCount": 60,
           "baselineConditionCount": 61,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 61,
+          "semanticChanged": true,
+          "currentConditionCount": 60,
           "baselineConditionCount": 61,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.016393,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2644,77 +2878,89 @@
       "rulesetId": "microsoft",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 124,
+      "currentConditionCount": 123,
       "baselineConditionCount": 124,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 84,
+          "semanticChanged": true,
+          "currentConditionCount": 83,
           "baselineConditionCount": 84,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 86,
+          "semanticChanged": true,
+          "currentConditionCount": 85,
           "baselineConditionCount": 86,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 84,
+          "semanticChanged": true,
+          "currentConditionCount": 83,
           "baselineConditionCount": 84,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 86,
+          "semanticChanged": true,
+          "currentConditionCount": 85,
           "baselineConditionCount": 86,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.008065,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2725,77 +2971,89 @@
       "rulesetId": "microsoft_cdn",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 50,
+      "currentConditionCount": 49,
       "baselineConditionCount": 50,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 48,
+          "semanticChanged": true,
+          "currentConditionCount": 47,
           "baselineConditionCount": 48,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 50,
+          "semanticChanged": true,
+          "currentConditionCount": 49,
           "baselineConditionCount": 50,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 48,
+          "semanticChanged": true,
+          "currentConditionCount": 47,
           "baselineConditionCount": 48,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 50,
+          "semanticChanged": true,
+          "currentConditionCount": 49,
           "baselineConditionCount": 50,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.02,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2806,77 +3064,89 @@
       "rulesetId": "my_git",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 8,
+      "currentConditionCount": 7,
       "baselineConditionCount": 8,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 8,
+          "semanticChanged": true,
+          "currentConditionCount": 7,
           "baselineConditionCount": 8,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 8,
+          "semanticChanged": true,
+          "currentConditionCount": 7,
           "baselineConditionCount": 8,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 8,
+          "semanticChanged": true,
+          "currentConditionCount": 7,
           "baselineConditionCount": 8,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 8,
+          "semanticChanged": true,
+          "currentConditionCount": 7,
           "baselineConditionCount": 8,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.125,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2887,77 +3157,89 @@
       "rulesetId": "my_plus",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 16,
+      "currentConditionCount": 15,
       "baselineConditionCount": 16,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 16,
+          "semanticChanged": true,
+          "currentConditionCount": 15,
           "baselineConditionCount": 16,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 16,
+          "semanticChanged": true,
+          "currentConditionCount": 15,
           "baselineConditionCount": 16,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 16,
+          "semanticChanged": true,
+          "currentConditionCount": 15,
           "baselineConditionCount": 16,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 16,
+          "semanticChanged": true,
+          "currentConditionCount": 15,
           "baselineConditionCount": 16,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.0625,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2968,77 +3250,89 @@
       "rulesetId": "my_proxy",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 17,
+      "currentConditionCount": 16,
       "baselineConditionCount": 17,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 17,
+          "semanticChanged": true,
+          "currentConditionCount": 16,
           "baselineConditionCount": 17,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 17,
+          "semanticChanged": true,
+          "currentConditionCount": 16,
           "baselineConditionCount": 17,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 17,
+          "semanticChanged": true,
+          "currentConditionCount": 16,
           "baselineConditionCount": 17,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 17,
+          "semanticChanged": true,
+          "currentConditionCount": 16,
           "baselineConditionCount": 17,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.058824,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3049,77 +3343,89 @@
       "rulesetId": "my_reject",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 56,
+      "currentConditionCount": 55,
       "baselineConditionCount": 56,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 56,
+          "semanticChanged": true,
+          "currentConditionCount": 55,
           "baselineConditionCount": 56,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 51,
+          "semanticChanged": true,
+          "currentConditionCount": 50,
           "baselineConditionCount": 51,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 49,
+          "semanticChanged": true,
+          "currentConditionCount": 48,
           "baselineConditionCount": 49,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 56,
+          "semanticChanged": true,
+          "currentConditionCount": 55,
           "baselineConditionCount": 56,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.017857,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3130,77 +3436,89 @@
       "rulesetId": "my_tw",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 13,
+      "currentConditionCount": 12,
       "baselineConditionCount": 13,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 13,
+          "semanticChanged": true,
+          "currentConditionCount": 12,
           "baselineConditionCount": 13,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 9,
+          "semanticChanged": true,
+          "currentConditionCount": 8,
           "baselineConditionCount": 9,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 13,
+          "semanticChanged": true,
+          "currentConditionCount": 12,
           "baselineConditionCount": 13,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 13,
+          "semanticChanged": true,
+          "currentConditionCount": 12,
           "baselineConditionCount": 13,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.076923,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3211,77 +3529,89 @@
       "rulesetId": "my_us",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 7,
+      "currentConditionCount": 6,
       "baselineConditionCount": 7,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 7,
+          "semanticChanged": true,
+          "currentConditionCount": 6,
           "baselineConditionCount": 7,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 7,
+          "semanticChanged": true,
+          "currentConditionCount": 6,
           "baselineConditionCount": 7,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 7,
+          "semanticChanged": true,
+          "currentConditionCount": 6,
           "baselineConditionCount": 7,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 7,
+          "semanticChanged": true,
+          "currentConditionCount": 6,
           "baselineConditionCount": 7,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.142857,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3292,77 +3622,89 @@
       "rulesetId": "neteasemusic",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 22,
+      "currentConditionCount": 21,
       "baselineConditionCount": 22,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 20,
+          "semanticChanged": true,
+          "currentConditionCount": 19,
           "baselineConditionCount": 20,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 22,
+          "semanticChanged": true,
+          "currentConditionCount": 21,
           "baselineConditionCount": 22,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 20,
+          "semanticChanged": true,
+          "currentConditionCount": 19,
           "baselineConditionCount": 20,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 22,
+          "semanticChanged": true,
+          "currentConditionCount": 21,
           "baselineConditionCount": 22,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.045455,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3616,77 +3958,218 @@
       "rulesetId": "reject",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 152598,
+      "currentConditionCount": 152667,
       "baselineConditionCount": 152598,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 152595,
+          "semanticChanged": true,
+          "currentConditionCount": 152664,
           "baselineConditionCount": 152595,
-          "added": 0,
-          "removed": 0,
+          "added": 74,
+          "removed": 5,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,alanyldecamp.com",
+              "DOMAIN-SUFFIX,api.haobird.site",
+              "DOMAIN-SUFFIX,asaleamusias.cfd",
+              "DOMAIN-SUFFIX,asaronbelight.qpon",
+              "DOMAIN-SUFFIX,atpobfe1y.com",
+              "DOMAIN-SUFFIX,axedzshaehrkv.space",
+              "DOMAIN-SUFFIX,azotiteunugly.rest",
+              "DOMAIN-SUFFIX,bony-teaching.com",
+              "DOMAIN-SUFFIX,boredomgonged.com",
+              "DOMAIN-SUFFIX,cbnmmlozszzov.site",
+              "DOMAIN-SUFFIX,cepurmcevzy.com",
+              "DOMAIN-SUFFIX,clvrnlsxiazkp.site",
+              "DOMAIN-SUFFIX,cqdkxp5fh.com",
+              "DOMAIN-SUFFIX,cuqirphyxcgjl.site",
+              "DOMAIN-SUFFIX,dragscag.cyou",
+              "DOMAIN-SUFFIX,dtdnwtmcjyadm.website",
+              "DOMAIN-SUFFIX,eprqshewixlar.space",
+              "DOMAIN-SUFFIX,fqyfwkirtwumy.space",
+              "DOMAIN-SUFFIX,funfestancone.cyou",
+              "DOMAIN-SUFFIX,fvbzsfqbedojy.online"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "IP-CIDR6,2001:240:bb46:8267:0:1:dae1:f840/128",
+              "IP-CIDR6,2001:240:bb5f:1980:0:1:80b:ad00/128",
+              "IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve",
+              "IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad9:c3a/128,no-resolve"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 152583,
+          "semanticChanged": true,
+          "currentConditionCount": 152652,
           "baselineConditionCount": 152583,
-          "added": 0,
-          "removed": 0,
+          "added": 74,
+          "removed": 5,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,alanyldecamp.com",
+              "DOMAIN-SUFFIX,api.haobird.site",
+              "DOMAIN-SUFFIX,asaleamusias.cfd",
+              "DOMAIN-SUFFIX,asaronbelight.qpon",
+              "DOMAIN-SUFFIX,atpobfe1y.com",
+              "DOMAIN-SUFFIX,axedzshaehrkv.space",
+              "DOMAIN-SUFFIX,azotiteunugly.rest",
+              "DOMAIN-SUFFIX,bony-teaching.com",
+              "DOMAIN-SUFFIX,boredomgonged.com",
+              "DOMAIN-SUFFIX,cbnmmlozszzov.site",
+              "DOMAIN-SUFFIX,cepurmcevzy.com",
+              "DOMAIN-SUFFIX,clvrnlsxiazkp.site",
+              "DOMAIN-SUFFIX,cqdkxp5fh.com",
+              "DOMAIN-SUFFIX,cuqirphyxcgjl.site",
+              "DOMAIN-SUFFIX,dragscag.cyou",
+              "DOMAIN-SUFFIX,dtdnwtmcjyadm.website",
+              "DOMAIN-SUFFIX,eprqshewixlar.space",
+              "DOMAIN-SUFFIX,fqyfwkirtwumy.space",
+              "DOMAIN-SUFFIX,funfestancone.cyou",
+              "DOMAIN-SUFFIX,fvbzsfqbedojy.online"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "IP-CIDR6,2001:240:bb46:8267:0:1:dae1:f840/128",
+              "IP-CIDR6,2001:240:bb5f:1980:0:1:80b:ad00/128",
+              "IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve",
+              "IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad9:c3a/128,no-resolve"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 152580,
+          "semanticChanged": true,
+          "currentConditionCount": 152649,
           "baselineConditionCount": 152580,
-          "added": 0,
-          "removed": 0,
+          "added": 74,
+          "removed": 5,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "domain_suffix:alanyldecamp.com",
+              "domain_suffix:api.haobird.site",
+              "domain_suffix:asaleamusias.cfd",
+              "domain_suffix:asaronbelight.qpon",
+              "domain_suffix:atpobfe1y.com",
+              "domain_suffix:axedzshaehrkv.space",
+              "domain_suffix:azotiteunugly.rest",
+              "domain_suffix:bony-teaching.com",
+              "domain_suffix:boredomgonged.com",
+              "domain_suffix:cbnmmlozszzov.site",
+              "domain_suffix:cepurmcevzy.com",
+              "domain_suffix:clvrnlsxiazkp.site",
+              "domain_suffix:cqdkxp5fh.com",
+              "domain_suffix:cuqirphyxcgjl.site",
+              "domain_suffix:dragscag.cyou",
+              "domain_suffix:dtdnwtmcjyadm.website",
+              "domain_suffix:eprqshewixlar.space",
+              "domain_suffix:fqyfwkirtwumy.space",
+              "domain_suffix:funfestancone.cyou",
+              "domain_suffix:fvbzsfqbedojy.online"
+            ],
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "ip_cidr:2001:240:bb46:8267:0:1:dae1:f840/128",
+              "ip_cidr:2001:240:bb5f:1980:0:1:80b:ad00/128",
+              "ip_cidr:2402:4e00:1200:ed00:0:9089:6dac:96b6/128",
+              "ip_cidr:2402:4e00:1900:1700:0:9554:1ad9:c3a/128"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 152598,
+          "semanticChanged": true,
+          "currentConditionCount": 152667,
           "baselineConditionCount": 152598,
-          "added": 0,
-          "removed": 0,
+          "added": 74,
+          "removed": 5,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,alanyldecamp.com",
+              "DOMAIN-SUFFIX,api.haobird.site",
+              "DOMAIN-SUFFIX,asaleamusias.cfd",
+              "DOMAIN-SUFFIX,asaronbelight.qpon",
+              "DOMAIN-SUFFIX,atpobfe1y.com",
+              "DOMAIN-SUFFIX,axedzshaehrkv.space",
+              "DOMAIN-SUFFIX,azotiteunugly.rest",
+              "DOMAIN-SUFFIX,bony-teaching.com",
+              "DOMAIN-SUFFIX,boredomgonged.com",
+              "DOMAIN-SUFFIX,cbnmmlozszzov.site",
+              "DOMAIN-SUFFIX,cepurmcevzy.com",
+              "DOMAIN-SUFFIX,clvrnlsxiazkp.site",
+              "DOMAIN-SUFFIX,cqdkxp5fh.com",
+              "DOMAIN-SUFFIX,cuqirphyxcgjl.site",
+              "DOMAIN-SUFFIX,dragscag.cyou",
+              "DOMAIN-SUFFIX,dtdnwtmcjyadm.website",
+              "DOMAIN-SUFFIX,eprqshewixlar.space",
+              "DOMAIN-SUFFIX,fqyfwkirtwumy.space",
+              "DOMAIN-SUFFIX,funfestancone.cyou",
+              "DOMAIN-SUFFIX,fvbzsfqbedojy.online"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "IP-CIDR6,2001:240:bb46:8267:0:1:dae1:f840/128",
+              "IP-CIDR6,2001:240:bb5f:1980:0:1:80b:ad00/128",
+              "IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve",
+              "IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad9:c3a/128,no-resolve"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 74,
+      "removed": 5,
+      "changeRatio": 0.000518,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 70,
+        "IP-CIDR6": 4
+      },
+      "removedByType": {
+        "DOMAIN": 1,
+        "IP-CIDR6": 4
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN-SUFFIX,alanyldecamp.com",
+          "DOMAIN-SUFFIX,api.haobird.site",
+          "DOMAIN-SUFFIX,asaleamusias.cfd",
+          "DOMAIN-SUFFIX,asaronbelight.qpon",
+          "DOMAIN-SUFFIX,atpobfe1y.com",
+          "DOMAIN-SUFFIX,axedzshaehrkv.space",
+          "DOMAIN-SUFFIX,azotiteunugly.rest",
+          "DOMAIN-SUFFIX,bony-teaching.com",
+          "DOMAIN-SUFFIX,boredomgonged.com",
+          "DOMAIN-SUFFIX,cbnmmlozszzov.site",
+          "DOMAIN-SUFFIX,cepurmcevzy.com",
+          "DOMAIN-SUFFIX,clvrnlsxiazkp.site",
+          "DOMAIN-SUFFIX,cqdkxp5fh.com",
+          "DOMAIN-SUFFIX,cuqirphyxcgjl.site",
+          "DOMAIN-SUFFIX,dragscag.cyou",
+          "DOMAIN-SUFFIX,dtdnwtmcjyadm.website",
+          "DOMAIN-SUFFIX,eprqshewixlar.space",
+          "DOMAIN-SUFFIX,fqyfwkirtwumy.space",
+          "DOMAIN-SUFFIX,funfestancone.cyou",
+          "DOMAIN-SUFFIX,fvbzsfqbedojy.online"
+        ],
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+          "IP-CIDR6,2001:240:bb46:8267:0:1:dae1:f840/128",
+          "IP-CIDR6,2001:240:bb5f:1980:0:1:80b:ad00/128",
+          "IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve",
+          "IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad9:c3a/128,no-resolve"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3697,77 +4180,292 @@
       "rulesetId": "reject_extra",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 365017,
+      "currentConditionCount": 365064,
       "baselineConditionCount": 365017,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 365017,
+          "semanticChanged": true,
+          "currentConditionCount": 365064,
           "baselineConditionCount": 365017,
-          "added": 0,
-          "removed": 0,
+          "added": 67,
+          "removed": 20,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,ad.netowl.jp",
+              "DOMAIN-SUFFIX,adguanggao.eee114.com",
+              "DOMAIN-SUFFIX,adm.funshion.com",
+              "DOMAIN-SUFFIX,adping.qq.com",
+              "DOMAIN-SUFFIX,ads.eu.msn.com",
+              "DOMAIN-SUFFIX,ads.gmodules.com",
+              "DOMAIN-SUFFIX,ads.ign.com",
+              "DOMAIN-SUFFIX,ads.msn.com",
+              "DOMAIN-SUFFIX,ads.yimg.com",
+              "DOMAIN-SUFFIX,adsclick.qq.com",
+              "DOMAIN-SUFFIX,adsfile.qq.com",
+              "DOMAIN-SUFFIX,adsgroup.qq.com",
+              "DOMAIN-SUFFIX,adshmct.qq.com",
+              "DOMAIN-SUFFIX,adshmmsg.qq.com",
+              "DOMAIN-SUFFIX,adslvfile.qq.com",
+              "DOMAIN-SUFFIX,adslvseed.qq.com",
+              "DOMAIN-SUFFIX,adsqqclick.qq.com",
+              "DOMAIN-SUFFIX,adsrich.qq.com",
+              "DOMAIN-SUFFIX,adstextview.qq.com",
+              "DOMAIN-SUFFIX,adsview.qq.com"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "DOMAIN-SUFFIX,178.248.3.202.ll.sta.mana.pf",
+              "DOMAIN-SUFFIX,crm.lanhsin.eu",
+              "DOMAIN-SUFFIX,download.kaobeitu.com",
+              "DOMAIN-SUFFIX,gathkenya.com",
+              "DOMAIN-SUFFIX,gwtunnel.sbs",
+              "DOMAIN-SUFFIX,haiwnagsapp.com",
+              "DOMAIN-SUFFIX,programloader.click",
+              "DOMAIN-SUFFIX,roblox-executor.net",
+              "DOMAIN-SUFFIX,runelight.net",
+              "DOMAIN-SUFFIX,sgivertise.xyz",
+              "DOMAIN-SUFFIX,silver-hubdachwohnwagen.de",
+              "DOMAIN-SUFFIX,static.3001.net",
+              "DOMAIN-SUFFIX,stellaspicy.org",
+              "DOMAIN-SUFFIX,toolix.me",
+              "DOMAIN-SUFFIX,tools.bombay.st",
+              "DOMAIN-SUFFIX,tpp.om-stock.com",
+              "DOMAIN-SUFFIX,trail-99.com",
+              "DOMAIN-SUFFIX,ttjalmpyrnpvn.online",
+              "DOMAIN-SUFFIX,yektamehr.com"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 365017,
+          "semanticChanged": true,
+          "currentConditionCount": 365064,
           "baselineConditionCount": 365017,
-          "added": 0,
-          "removed": 0,
+          "added": 67,
+          "removed": 20,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,ad.netowl.jp",
+              "DOMAIN-SUFFIX,adguanggao.eee114.com",
+              "DOMAIN-SUFFIX,adm.funshion.com",
+              "DOMAIN-SUFFIX,adping.qq.com",
+              "DOMAIN-SUFFIX,ads.eu.msn.com",
+              "DOMAIN-SUFFIX,ads.gmodules.com",
+              "DOMAIN-SUFFIX,ads.ign.com",
+              "DOMAIN-SUFFIX,ads.msn.com",
+              "DOMAIN-SUFFIX,ads.yimg.com",
+              "DOMAIN-SUFFIX,adsclick.qq.com",
+              "DOMAIN-SUFFIX,adsfile.qq.com",
+              "DOMAIN-SUFFIX,adsgroup.qq.com",
+              "DOMAIN-SUFFIX,adshmct.qq.com",
+              "DOMAIN-SUFFIX,adshmmsg.qq.com",
+              "DOMAIN-SUFFIX,adslvfile.qq.com",
+              "DOMAIN-SUFFIX,adslvseed.qq.com",
+              "DOMAIN-SUFFIX,adsqqclick.qq.com",
+              "DOMAIN-SUFFIX,adsrich.qq.com",
+              "DOMAIN-SUFFIX,adstextview.qq.com",
+              "DOMAIN-SUFFIX,adsview.qq.com"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "DOMAIN-SUFFIX,178.248.3.202.ll.sta.mana.pf",
+              "DOMAIN-SUFFIX,crm.lanhsin.eu",
+              "DOMAIN-SUFFIX,download.kaobeitu.com",
+              "DOMAIN-SUFFIX,gathkenya.com",
+              "DOMAIN-SUFFIX,gwtunnel.sbs",
+              "DOMAIN-SUFFIX,haiwnagsapp.com",
+              "DOMAIN-SUFFIX,programloader.click",
+              "DOMAIN-SUFFIX,roblox-executor.net",
+              "DOMAIN-SUFFIX,runelight.net",
+              "DOMAIN-SUFFIX,sgivertise.xyz",
+              "DOMAIN-SUFFIX,silver-hubdachwohnwagen.de",
+              "DOMAIN-SUFFIX,static.3001.net",
+              "DOMAIN-SUFFIX,stellaspicy.org",
+              "DOMAIN-SUFFIX,toolix.me",
+              "DOMAIN-SUFFIX,tools.bombay.st",
+              "DOMAIN-SUFFIX,tpp.om-stock.com",
+              "DOMAIN-SUFFIX,trail-99.com",
+              "DOMAIN-SUFFIX,ttjalmpyrnpvn.online",
+              "DOMAIN-SUFFIX,yektamehr.com"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 365017,
+          "semanticChanged": true,
+          "currentConditionCount": 365064,
           "baselineConditionCount": 365017,
-          "added": 0,
-          "removed": 0,
+          "added": 67,
+          "removed": 20,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "domain_suffix:ad.netowl.jp",
+              "domain_suffix:adguanggao.eee114.com",
+              "domain_suffix:adm.funshion.com",
+              "domain_suffix:adping.qq.com",
+              "domain_suffix:ads.eu.msn.com",
+              "domain_suffix:ads.gmodules.com",
+              "domain_suffix:ads.ign.com",
+              "domain_suffix:ads.msn.com",
+              "domain_suffix:ads.yimg.com",
+              "domain_suffix:adsclick.qq.com",
+              "domain_suffix:adsfile.qq.com",
+              "domain_suffix:adsgroup.qq.com",
+              "domain_suffix:adshmct.qq.com",
+              "domain_suffix:adshmmsg.qq.com",
+              "domain_suffix:adslvfile.qq.com",
+              "domain_suffix:adslvseed.qq.com",
+              "domain_suffix:adsqqclick.qq.com",
+              "domain_suffix:adsrich.qq.com",
+              "domain_suffix:adstextview.qq.com",
+              "domain_suffix:adsview.qq.com"
+            ],
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "domain_suffix:178.248.3.202.ll.sta.mana.pf",
+              "domain_suffix:crm.lanhsin.eu",
+              "domain_suffix:download.kaobeitu.com",
+              "domain_suffix:gathkenya.com",
+              "domain_suffix:gwtunnel.sbs",
+              "domain_suffix:haiwnagsapp.com",
+              "domain_suffix:programloader.click",
+              "domain_suffix:roblox-executor.net",
+              "domain_suffix:runelight.net",
+              "domain_suffix:sgivertise.xyz",
+              "domain_suffix:silver-hubdachwohnwagen.de",
+              "domain_suffix:static.3001.net",
+              "domain_suffix:stellaspicy.org",
+              "domain_suffix:toolix.me",
+              "domain_suffix:tools.bombay.st",
+              "domain_suffix:tpp.om-stock.com",
+              "domain_suffix:trail-99.com",
+              "domain_suffix:ttjalmpyrnpvn.online",
+              "domain_suffix:yektamehr.com"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 365017,
+          "semanticChanged": true,
+          "currentConditionCount": 365064,
           "baselineConditionCount": 365017,
-          "added": 0,
-          "removed": 0,
+          "added": 67,
+          "removed": 20,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,ad.netowl.jp",
+              "DOMAIN-SUFFIX,adguanggao.eee114.com",
+              "DOMAIN-SUFFIX,adm.funshion.com",
+              "DOMAIN-SUFFIX,adping.qq.com",
+              "DOMAIN-SUFFIX,ads.eu.msn.com",
+              "DOMAIN-SUFFIX,ads.gmodules.com",
+              "DOMAIN-SUFFIX,ads.ign.com",
+              "DOMAIN-SUFFIX,ads.msn.com",
+              "DOMAIN-SUFFIX,ads.yimg.com",
+              "DOMAIN-SUFFIX,adsclick.qq.com",
+              "DOMAIN-SUFFIX,adsfile.qq.com",
+              "DOMAIN-SUFFIX,adsgroup.qq.com",
+              "DOMAIN-SUFFIX,adshmct.qq.com",
+              "DOMAIN-SUFFIX,adshmmsg.qq.com",
+              "DOMAIN-SUFFIX,adslvfile.qq.com",
+              "DOMAIN-SUFFIX,adslvseed.qq.com",
+              "DOMAIN-SUFFIX,adsqqclick.qq.com",
+              "DOMAIN-SUFFIX,adsrich.qq.com",
+              "DOMAIN-SUFFIX,adstextview.qq.com",
+              "DOMAIN-SUFFIX,adsview.qq.com"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "DOMAIN-SUFFIX,178.248.3.202.ll.sta.mana.pf",
+              "DOMAIN-SUFFIX,crm.lanhsin.eu",
+              "DOMAIN-SUFFIX,download.kaobeitu.com",
+              "DOMAIN-SUFFIX,gathkenya.com",
+              "DOMAIN-SUFFIX,gwtunnel.sbs",
+              "DOMAIN-SUFFIX,haiwnagsapp.com",
+              "DOMAIN-SUFFIX,programloader.click",
+              "DOMAIN-SUFFIX,roblox-executor.net",
+              "DOMAIN-SUFFIX,runelight.net",
+              "DOMAIN-SUFFIX,sgivertise.xyz",
+              "DOMAIN-SUFFIX,silver-hubdachwohnwagen.de",
+              "DOMAIN-SUFFIX,static.3001.net",
+              "DOMAIN-SUFFIX,stellaspicy.org",
+              "DOMAIN-SUFFIX,toolix.me",
+              "DOMAIN-SUFFIX,tools.bombay.st",
+              "DOMAIN-SUFFIX,tpp.om-stock.com",
+              "DOMAIN-SUFFIX,trail-99.com",
+              "DOMAIN-SUFFIX,ttjalmpyrnpvn.online",
+              "DOMAIN-SUFFIX,yektamehr.com"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 67,
+      "removed": 20,
+      "changeRatio": 0.000238,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 67
+      },
+      "removedByType": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 19
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN-SUFFIX,ad.netowl.jp",
+          "DOMAIN-SUFFIX,adguanggao.eee114.com",
+          "DOMAIN-SUFFIX,adm.funshion.com",
+          "DOMAIN-SUFFIX,adping.qq.com",
+          "DOMAIN-SUFFIX,ads.eu.msn.com",
+          "DOMAIN-SUFFIX,ads.gmodules.com",
+          "DOMAIN-SUFFIX,ads.ign.com",
+          "DOMAIN-SUFFIX,ads.msn.com",
+          "DOMAIN-SUFFIX,ads.yimg.com",
+          "DOMAIN-SUFFIX,adsclick.qq.com",
+          "DOMAIN-SUFFIX,adsfile.qq.com",
+          "DOMAIN-SUFFIX,adsgroup.qq.com",
+          "DOMAIN-SUFFIX,adshmct.qq.com",
+          "DOMAIN-SUFFIX,adshmmsg.qq.com",
+          "DOMAIN-SUFFIX,adslvfile.qq.com",
+          "DOMAIN-SUFFIX,adslvseed.qq.com",
+          "DOMAIN-SUFFIX,adsqqclick.qq.com",
+          "DOMAIN-SUFFIX,adsrich.qq.com",
+          "DOMAIN-SUFFIX,adstextview.qq.com",
+          "DOMAIN-SUFFIX,adsview.qq.com"
+        ],
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+          "DOMAIN-SUFFIX,178.248.3.202.ll.sta.mana.pf",
+          "DOMAIN-SUFFIX,crm.lanhsin.eu",
+          "DOMAIN-SUFFIX,download.kaobeitu.com",
+          "DOMAIN-SUFFIX,gathkenya.com",
+          "DOMAIN-SUFFIX,gwtunnel.sbs",
+          "DOMAIN-SUFFIX,haiwnagsapp.com",
+          "DOMAIN-SUFFIX,programloader.click",
+          "DOMAIN-SUFFIX,roblox-executor.net",
+          "DOMAIN-SUFFIX,runelight.net",
+          "DOMAIN-SUFFIX,sgivertise.xyz",
+          "DOMAIN-SUFFIX,silver-hubdachwohnwagen.de",
+          "DOMAIN-SUFFIX,static.3001.net",
+          "DOMAIN-SUFFIX,stellaspicy.org",
+          "DOMAIN-SUFFIX,toolix.me",
+          "DOMAIN-SUFFIX,tools.bombay.st",
+          "DOMAIN-SUFFIX,tpp.om-stock.com",
+          "DOMAIN-SUFFIX,trail-99.com",
+          "DOMAIN-SUFFIX,ttjalmpyrnpvn.online",
+          "DOMAIN-SUFFIX,yektamehr.com"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3778,77 +4476,292 @@
       "rulesetId": "reject_phishing",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 129494,
+      "currentConditionCount": 129481,
       "baselineConditionCount": 129494,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 129494,
+          "semanticChanged": true,
+          "currentConditionCount": 129481,
           "baselineConditionCount": 129494,
-          "added": 0,
-          "removed": 0,
+          "added": 1187,
+          "removed": 1200,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,00olh-pe2-12x8-3gmh3-10122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,01lup-e14-o2eb-og4ej-15122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,056e3fdlnj-a03clxe-uqlfmxisyu-dxt5vmkqs.pages.dev",
+              "DOMAIN-SUFFIX,098974242-imz7o6h-6wtw3lu3ep-d34g6xhct5.pages.dev",
+              "DOMAIN-SUFFIX,0xrafi-dpf8k7971j39.edgeone.dev",
+              "DOMAIN-SUFFIX,100candi-dphkk2k7187i.edgeone.dev",
+              "DOMAIN-SUFFIX,100candiforaisah-dpt34h34eu2s.edgeone.dev",
+              "DOMAIN-SUFFIX,1904233531-soqeidqhv-533500944-qmqbfuqxx.pages.dev",
+              "DOMAIN-SUFFIX,1u4j1-574-6mjv-6oo2h-15122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,23.32.xmhsdshop.top",
+              "DOMAIN-SUFFIX,235092066-51382625-mgir4t5d-jwgbtyn.pages.dev",
+              "DOMAIN-SUFFIX,235363.xyz",
+              "DOMAIN-SUFFIX,2500905321-42556298-vjeozaq-t84uc3s.pages.dev",
+              "DOMAIN-SUFFIX,2dminecraft-cloud-v9-dp9dxs368uma.edgeone.dev",
+              "DOMAIN-SUFFIX,2fjo9-l40-0ntx-icgo1-11122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,2jwhy-joy-kf00-46vbt-12122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,33850380-kohbtzlk87-300088430-5r7bx25jcl.pages.dev",
+              "DOMAIN-SUFFIX,43qo1ghhd3-8ur845yvg-6o8jv89-30950961.pages.dev",
+              "DOMAIN-SUFFIX,4c869amb-1kiaowddz-egggnad-y4wpvobulj.pages.dev",
+              "DOMAIN-SUFFIX,4dzo1-w0k-ifs3-epinr-08122026-aa.pages.dev"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "DOMAIN-SUFFIX,00fjt-16q-dfug-oib2x-12122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,01kk.vip",
+              "DOMAIN-SUFFIX,02u23hq.skin",
+              "DOMAIN-SUFFIX,096307373-dffiaeylf-akflg3w6-9922793367.pages.dev",
+              "DOMAIN-SUFFIX,0lv7d-lsp-rg7o-5i6lz-13122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,0zyab-j1b-xgb8-o73o8-15122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,101891.bet12121.com",
+              "DOMAIN-SUFFIX,10400-dpgzpfiygayp.edgeone.dev",
+              "DOMAIN-SUFFIX,128ccc8.pro",
+              "DOMAIN-SUFFIX,17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
+              "DOMAIN-SUFFIX,17ff1-1wd-rc6b-hrx3u-13122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,1aw.net",
+              "DOMAIN-SUFFIX,2020ensam.weebly.com",
+              "DOMAIN-SUFFIX,2550983.cc",
+              "DOMAIN-SUFFIX,294115263-ms681hd5-r7770u7b7w-zrdmdash.pages.dev",
+              "DOMAIN-SUFFIX,2c2wcemn-b7i3j7gqcs-55suk3uq2-815576627.pages.dev",
+              "DOMAIN-SUFFIX,31123-dpbzhh4kuim2.edgeone.dev",
+              "DOMAIN-SUFFIX,3210772-ygzktvdd-84358127-j7djk99au7.pages.dev",
+              "DOMAIN-SUFFIX,39175482.xyz"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 129494,
+          "semanticChanged": true,
+          "currentConditionCount": 129481,
           "baselineConditionCount": 129494,
-          "added": 0,
-          "removed": 0,
+          "added": 1187,
+          "removed": 1200,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,00olh-pe2-12x8-3gmh3-10122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,01lup-e14-o2eb-og4ej-15122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,056e3fdlnj-a03clxe-uqlfmxisyu-dxt5vmkqs.pages.dev",
+              "DOMAIN-SUFFIX,098974242-imz7o6h-6wtw3lu3ep-d34g6xhct5.pages.dev",
+              "DOMAIN-SUFFIX,0xrafi-dpf8k7971j39.edgeone.dev",
+              "DOMAIN-SUFFIX,100candi-dphkk2k7187i.edgeone.dev",
+              "DOMAIN-SUFFIX,100candiforaisah-dpt34h34eu2s.edgeone.dev",
+              "DOMAIN-SUFFIX,1904233531-soqeidqhv-533500944-qmqbfuqxx.pages.dev",
+              "DOMAIN-SUFFIX,1u4j1-574-6mjv-6oo2h-15122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,23.32.xmhsdshop.top",
+              "DOMAIN-SUFFIX,235092066-51382625-mgir4t5d-jwgbtyn.pages.dev",
+              "DOMAIN-SUFFIX,235363.xyz",
+              "DOMAIN-SUFFIX,2500905321-42556298-vjeozaq-t84uc3s.pages.dev",
+              "DOMAIN-SUFFIX,2dminecraft-cloud-v9-dp9dxs368uma.edgeone.dev",
+              "DOMAIN-SUFFIX,2fjo9-l40-0ntx-icgo1-11122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,2jwhy-joy-kf00-46vbt-12122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,33850380-kohbtzlk87-300088430-5r7bx25jcl.pages.dev",
+              "DOMAIN-SUFFIX,43qo1ghhd3-8ur845yvg-6o8jv89-30950961.pages.dev",
+              "DOMAIN-SUFFIX,4c869amb-1kiaowddz-egggnad-y4wpvobulj.pages.dev",
+              "DOMAIN-SUFFIX,4dzo1-w0k-ifs3-epinr-08122026-aa.pages.dev"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "DOMAIN-SUFFIX,00fjt-16q-dfug-oib2x-12122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,01kk.vip",
+              "DOMAIN-SUFFIX,02u23hq.skin",
+              "DOMAIN-SUFFIX,096307373-dffiaeylf-akflg3w6-9922793367.pages.dev",
+              "DOMAIN-SUFFIX,0lv7d-lsp-rg7o-5i6lz-13122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,0zyab-j1b-xgb8-o73o8-15122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,101891.bet12121.com",
+              "DOMAIN-SUFFIX,10400-dpgzpfiygayp.edgeone.dev",
+              "DOMAIN-SUFFIX,128ccc8.pro",
+              "DOMAIN-SUFFIX,17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
+              "DOMAIN-SUFFIX,17ff1-1wd-rc6b-hrx3u-13122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,1aw.net",
+              "DOMAIN-SUFFIX,2020ensam.weebly.com",
+              "DOMAIN-SUFFIX,2550983.cc",
+              "DOMAIN-SUFFIX,294115263-ms681hd5-r7770u7b7w-zrdmdash.pages.dev",
+              "DOMAIN-SUFFIX,2c2wcemn-b7i3j7gqcs-55suk3uq2-815576627.pages.dev",
+              "DOMAIN-SUFFIX,31123-dpbzhh4kuim2.edgeone.dev",
+              "DOMAIN-SUFFIX,3210772-ygzktvdd-84358127-j7djk99au7.pages.dev",
+              "DOMAIN-SUFFIX,39175482.xyz"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 129494,
+          "semanticChanged": true,
+          "currentConditionCount": 129481,
           "baselineConditionCount": 129494,
-          "added": 0,
-          "removed": 0,
+          "added": 1187,
+          "removed": 1200,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "domain_suffix:00olh-pe2-12x8-3gmh3-10122026-aa.pages.dev",
+              "domain_suffix:01lup-e14-o2eb-og4ej-15122026-aa.pages.dev",
+              "domain_suffix:056e3fdlnj-a03clxe-uqlfmxisyu-dxt5vmkqs.pages.dev",
+              "domain_suffix:098974242-imz7o6h-6wtw3lu3ep-d34g6xhct5.pages.dev",
+              "domain_suffix:0xrafi-dpf8k7971j39.edgeone.dev",
+              "domain_suffix:100candi-dphkk2k7187i.edgeone.dev",
+              "domain_suffix:100candiforaisah-dpt34h34eu2s.edgeone.dev",
+              "domain_suffix:1904233531-soqeidqhv-533500944-qmqbfuqxx.pages.dev",
+              "domain_suffix:1u4j1-574-6mjv-6oo2h-15122026-aa.pages.dev",
+              "domain_suffix:23.32.xmhsdshop.top",
+              "domain_suffix:235092066-51382625-mgir4t5d-jwgbtyn.pages.dev",
+              "domain_suffix:235363.xyz",
+              "domain_suffix:2500905321-42556298-vjeozaq-t84uc3s.pages.dev",
+              "domain_suffix:2dminecraft-cloud-v9-dp9dxs368uma.edgeone.dev",
+              "domain_suffix:2fjo9-l40-0ntx-icgo1-11122026-aa.pages.dev",
+              "domain_suffix:2jwhy-joy-kf00-46vbt-12122026-aa.pages.dev",
+              "domain_suffix:33850380-kohbtzlk87-300088430-5r7bx25jcl.pages.dev",
+              "domain_suffix:43qo1ghhd3-8ur845yvg-6o8jv89-30950961.pages.dev",
+              "domain_suffix:4c869amb-1kiaowddz-egggnad-y4wpvobulj.pages.dev",
+              "domain_suffix:4dzo1-w0k-ifs3-epinr-08122026-aa.pages.dev"
+            ],
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "domain_suffix:00fjt-16q-dfug-oib2x-12122026-aa.pages.dev",
+              "domain_suffix:01kk.vip",
+              "domain_suffix:02u23hq.skin",
+              "domain_suffix:096307373-dffiaeylf-akflg3w6-9922793367.pages.dev",
+              "domain_suffix:0lv7d-lsp-rg7o-5i6lz-13122026-aa.pages.dev",
+              "domain_suffix:0zyab-j1b-xgb8-o73o8-15122026-aa.pages.dev",
+              "domain_suffix:101891.bet12121.com",
+              "domain_suffix:10400-dpgzpfiygayp.edgeone.dev",
+              "domain_suffix:128ccc8.pro",
+              "domain_suffix:17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
+              "domain_suffix:17ff1-1wd-rc6b-hrx3u-13122026-aa.pages.dev",
+              "domain_suffix:1aw.net",
+              "domain_suffix:2020ensam.weebly.com",
+              "domain_suffix:2550983.cc",
+              "domain_suffix:294115263-ms681hd5-r7770u7b7w-zrdmdash.pages.dev",
+              "domain_suffix:2c2wcemn-b7i3j7gqcs-55suk3uq2-815576627.pages.dev",
+              "domain_suffix:31123-dpbzhh4kuim2.edgeone.dev",
+              "domain_suffix:3210772-ygzktvdd-84358127-j7djk99au7.pages.dev",
+              "domain_suffix:39175482.xyz"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 129494,
+          "semanticChanged": true,
+          "currentConditionCount": 129481,
           "baselineConditionCount": 129494,
-          "added": 0,
-          "removed": 0,
+          "added": 1187,
+          "removed": 1200,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,00olh-pe2-12x8-3gmh3-10122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,01lup-e14-o2eb-og4ej-15122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,056e3fdlnj-a03clxe-uqlfmxisyu-dxt5vmkqs.pages.dev",
+              "DOMAIN-SUFFIX,098974242-imz7o6h-6wtw3lu3ep-d34g6xhct5.pages.dev",
+              "DOMAIN-SUFFIX,0xrafi-dpf8k7971j39.edgeone.dev",
+              "DOMAIN-SUFFIX,100candi-dphkk2k7187i.edgeone.dev",
+              "DOMAIN-SUFFIX,100candiforaisah-dpt34h34eu2s.edgeone.dev",
+              "DOMAIN-SUFFIX,1904233531-soqeidqhv-533500944-qmqbfuqxx.pages.dev",
+              "DOMAIN-SUFFIX,1u4j1-574-6mjv-6oo2h-15122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,23.32.xmhsdshop.top",
+              "DOMAIN-SUFFIX,235092066-51382625-mgir4t5d-jwgbtyn.pages.dev",
+              "DOMAIN-SUFFIX,235363.xyz",
+              "DOMAIN-SUFFIX,2500905321-42556298-vjeozaq-t84uc3s.pages.dev",
+              "DOMAIN-SUFFIX,2dminecraft-cloud-v9-dp9dxs368uma.edgeone.dev",
+              "DOMAIN-SUFFIX,2fjo9-l40-0ntx-icgo1-11122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,2jwhy-joy-kf00-46vbt-12122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,33850380-kohbtzlk87-300088430-5r7bx25jcl.pages.dev",
+              "DOMAIN-SUFFIX,43qo1ghhd3-8ur845yvg-6o8jv89-30950961.pages.dev",
+              "DOMAIN-SUFFIX,4c869amb-1kiaowddz-egggnad-y4wpvobulj.pages.dev",
+              "DOMAIN-SUFFIX,4dzo1-w0k-ifs3-epinr-08122026-aa.pages.dev"
+            ],
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "DOMAIN-SUFFIX,00fjt-16q-dfug-oib2x-12122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,01kk.vip",
+              "DOMAIN-SUFFIX,02u23hq.skin",
+              "DOMAIN-SUFFIX,096307373-dffiaeylf-akflg3w6-9922793367.pages.dev",
+              "DOMAIN-SUFFIX,0lv7d-lsp-rg7o-5i6lz-13122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,0zyab-j1b-xgb8-o73o8-15122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,101891.bet12121.com",
+              "DOMAIN-SUFFIX,10400-dpgzpfiygayp.edgeone.dev",
+              "DOMAIN-SUFFIX,128ccc8.pro",
+              "DOMAIN-SUFFIX,17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
+              "DOMAIN-SUFFIX,17ff1-1wd-rc6b-hrx3u-13122026-aa.pages.dev",
+              "DOMAIN-SUFFIX,1aw.net",
+              "DOMAIN-SUFFIX,2020ensam.weebly.com",
+              "DOMAIN-SUFFIX,2550983.cc",
+              "DOMAIN-SUFFIX,294115263-ms681hd5-r7770u7b7w-zrdmdash.pages.dev",
+              "DOMAIN-SUFFIX,2c2wcemn-b7i3j7gqcs-55suk3uq2-815576627.pages.dev",
+              "DOMAIN-SUFFIX,31123-dpbzhh4kuim2.edgeone.dev",
+              "DOMAIN-SUFFIX,3210772-ygzktvdd-84358127-j7djk99au7.pages.dev",
+              "DOMAIN-SUFFIX,39175482.xyz"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 1187,
+      "removed": 1200,
+      "changeRatio": 0.018433,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 1187
+      },
+      "removedByType": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1199
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN-SUFFIX,00olh-pe2-12x8-3gmh3-10122026-aa.pages.dev",
+          "DOMAIN-SUFFIX,01lup-e14-o2eb-og4ej-15122026-aa.pages.dev",
+          "DOMAIN-SUFFIX,056e3fdlnj-a03clxe-uqlfmxisyu-dxt5vmkqs.pages.dev",
+          "DOMAIN-SUFFIX,098974242-imz7o6h-6wtw3lu3ep-d34g6xhct5.pages.dev",
+          "DOMAIN-SUFFIX,0xrafi-dpf8k7971j39.edgeone.dev",
+          "DOMAIN-SUFFIX,100candi-dphkk2k7187i.edgeone.dev",
+          "DOMAIN-SUFFIX,100candiforaisah-dpt34h34eu2s.edgeone.dev",
+          "DOMAIN-SUFFIX,1904233531-soqeidqhv-533500944-qmqbfuqxx.pages.dev",
+          "DOMAIN-SUFFIX,1u4j1-574-6mjv-6oo2h-15122026-aa.pages.dev",
+          "DOMAIN-SUFFIX,23.32.xmhsdshop.top",
+          "DOMAIN-SUFFIX,235092066-51382625-mgir4t5d-jwgbtyn.pages.dev",
+          "DOMAIN-SUFFIX,235363.xyz",
+          "DOMAIN-SUFFIX,2500905321-42556298-vjeozaq-t84uc3s.pages.dev",
+          "DOMAIN-SUFFIX,2dminecraft-cloud-v9-dp9dxs368uma.edgeone.dev",
+          "DOMAIN-SUFFIX,2fjo9-l40-0ntx-icgo1-11122026-aa.pages.dev",
+          "DOMAIN-SUFFIX,2jwhy-joy-kf00-46vbt-12122026-aa.pages.dev",
+          "DOMAIN-SUFFIX,33850380-kohbtzlk87-300088430-5r7bx25jcl.pages.dev",
+          "DOMAIN-SUFFIX,43qo1ghhd3-8ur845yvg-6o8jv89-30950961.pages.dev",
+          "DOMAIN-SUFFIX,4c869amb-1kiaowddz-egggnad-y4wpvobulj.pages.dev",
+          "DOMAIN-SUFFIX,4dzo1-w0k-ifs3-epinr-08122026-aa.pages.dev"
+        ],
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+          "DOMAIN-SUFFIX,00fjt-16q-dfug-oib2x-12122026-aa.pages.dev",
+          "DOMAIN-SUFFIX,01kk.vip",
+          "DOMAIN-SUFFIX,02u23hq.skin",
+          "DOMAIN-SUFFIX,096307373-dffiaeylf-akflg3w6-9922793367.pages.dev",
+          "DOMAIN-SUFFIX,0lv7d-lsp-rg7o-5i6lz-13122026-aa.pages.dev",
+          "DOMAIN-SUFFIX,0zyab-j1b-xgb8-o73o8-15122026-aa.pages.dev",
+          "DOMAIN-SUFFIX,101891.bet12121.com",
+          "DOMAIN-SUFFIX,10400-dpgzpfiygayp.edgeone.dev",
+          "DOMAIN-SUFFIX,128ccc8.pro",
+          "DOMAIN-SUFFIX,17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
+          "DOMAIN-SUFFIX,17ff1-1wd-rc6b-hrx3u-13122026-aa.pages.dev",
+          "DOMAIN-SUFFIX,1aw.net",
+          "DOMAIN-SUFFIX,2020ensam.weebly.com",
+          "DOMAIN-SUFFIX,2550983.cc",
+          "DOMAIN-SUFFIX,294115263-ms681hd5-r7770u7b7w-zrdmdash.pages.dev",
+          "DOMAIN-SUFFIX,2c2wcemn-b7i3j7gqcs-55suk3uq2-815576627.pages.dev",
+          "DOMAIN-SUFFIX,31123-dpbzhh4kuim2.edgeone.dev",
+          "DOMAIN-SUFFIX,3210772-ygzktvdd-84358127-j7djk99au7.pages.dev",
+          "DOMAIN-SUFFIX,39175482.xyz"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3859,35 +4772,41 @@
       "rulesetId": "reject_url_regex",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 177,
+      "currentConditionCount": 176,
       "baselineConditionCount": 177,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 177,
+          "semanticChanged": true,
+          "currentConditionCount": 176,
           "baselineConditionCount": 177,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.00565,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3898,77 +4817,89 @@
       "rulesetId": "reject-drop",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 32,
+      "currentConditionCount": 31,
       "baselineConditionCount": 32,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 32,
+          "semanticChanged": true,
+          "currentConditionCount": 31,
           "baselineConditionCount": 32,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 31,
+          "semanticChanged": true,
+          "currentConditionCount": 30,
           "baselineConditionCount": 31,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 32,
+          "semanticChanged": true,
+          "currentConditionCount": 31,
           "baselineConditionCount": 32,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 32,
+          "semanticChanged": true,
+          "currentConditionCount": 31,
           "baselineConditionCount": 32,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.03125,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -4060,77 +4991,89 @@
       "rulesetId": "reject-no-drop",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 52,
+      "currentConditionCount": 51,
       "baselineConditionCount": 52,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 52,
+          "semanticChanged": true,
+          "currentConditionCount": 51,
           "baselineConditionCount": 52,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 45,
+          "semanticChanged": true,
+          "currentConditionCount": 44,
           "baselineConditionCount": 45,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 51,
+          "semanticChanged": true,
+          "currentConditionCount": 50,
           "baselineConditionCount": 51,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 52,
+          "semanticChanged": true,
+          "currentConditionCount": 51,
           "baselineConditionCount": 52,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.019231,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -4141,77 +5084,89 @@
       "rulesetId": "sogouinput",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 15,
+      "currentConditionCount": 14,
       "baselineConditionCount": 15,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 13,
+          "semanticChanged": true,
+          "currentConditionCount": 12,
           "baselineConditionCount": 13,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 12,
+          "semanticChanged": true,
+          "currentConditionCount": 11,
           "baselineConditionCount": 12,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 10,
+          "semanticChanged": true,
+          "currentConditionCount": 9,
           "baselineConditionCount": 10,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 15,
+          "semanticChanged": true,
+          "currentConditionCount": 14,
           "baselineConditionCount": 15,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.066667,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -4224,7 +5179,7 @@
       "status": "compared",
       "currentConditionCount": 3564,
       "baselineConditionCount": 3564,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -4546,77 +5501,89 @@
       "rulesetId": "stream",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 362,
+      "currentConditionCount": 361,
       "baselineConditionCount": 362,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 313,
+          "semanticChanged": true,
+          "currentConditionCount": 312,
           "baselineConditionCount": 313,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 348,
+          "semanticChanged": true,
+          "currentConditionCount": 347,
           "baselineConditionCount": 348,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 299,
+          "semanticChanged": true,
+          "currentConditionCount": 298,
           "baselineConditionCount": 299,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 362,
+          "semanticChanged": true,
+          "currentConditionCount": 361,
           "baselineConditionCount": 362,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.002762,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -4627,77 +5594,89 @@
       "rulesetId": "stream_eu",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 11,
+      "currentConditionCount": 10,
       "baselineConditionCount": 11,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 9,
+          "semanticChanged": true,
+          "currentConditionCount": 8,
           "baselineConditionCount": 9,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 11,
+          "semanticChanged": true,
+          "currentConditionCount": 10,
           "baselineConditionCount": 11,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 9,
+          "semanticChanged": true,
+          "currentConditionCount": 8,
           "baselineConditionCount": 9,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 11,
+          "semanticChanged": true,
+          "currentConditionCount": 10,
           "baselineConditionCount": 11,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.090909,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -4708,77 +5687,89 @@
       "rulesetId": "stream_hk",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 37,
+      "currentConditionCount": 36,
       "baselineConditionCount": 37,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 35,
+          "semanticChanged": true,
+          "currentConditionCount": 34,
           "baselineConditionCount": 35,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 32,
+          "semanticChanged": true,
+          "currentConditionCount": 31,
           "baselineConditionCount": 32,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 30,
+          "semanticChanged": true,
+          "currentConditionCount": 29,
           "baselineConditionCount": 30,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 37,
+          "semanticChanged": true,
+          "currentConditionCount": 36,
           "baselineConditionCount": 37,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.027027,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -4789,77 +5780,89 @@
       "rulesetId": "stream_jp",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 28,
+      "currentConditionCount": 27,
       "baselineConditionCount": 28,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 26,
+          "semanticChanged": true,
+          "currentConditionCount": 25,
           "baselineConditionCount": 26,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 28,
+          "semanticChanged": true,
+          "currentConditionCount": 27,
           "baselineConditionCount": 28,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 26,
+          "semanticChanged": true,
+          "currentConditionCount": 25,
           "baselineConditionCount": 26,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 28,
+          "semanticChanged": true,
+          "currentConditionCount": 27,
           "baselineConditionCount": 28,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.035714,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -4870,77 +5873,89 @@
       "rulesetId": "stream_kr",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 4,
+      "currentConditionCount": 3,
       "baselineConditionCount": 4,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 3,
+          "semanticChanged": true,
+          "currentConditionCount": 2,
           "baselineConditionCount": 3,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 4,
+          "semanticChanged": true,
+          "currentConditionCount": 3,
           "baselineConditionCount": 4,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 3,
+          "semanticChanged": true,
+          "currentConditionCount": 2,
           "baselineConditionCount": 3,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 4,
+          "semanticChanged": true,
+          "currentConditionCount": 3,
           "baselineConditionCount": 4,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.25,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -4951,77 +5966,89 @@
       "rulesetId": "stream_tw",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 39,
+      "currentConditionCount": 38,
       "baselineConditionCount": 39,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 35,
+          "semanticChanged": true,
+          "currentConditionCount": 34,
           "baselineConditionCount": 35,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 38,
+          "semanticChanged": true,
+          "currentConditionCount": 37,
           "baselineConditionCount": 38,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 34,
+          "semanticChanged": true,
+          "currentConditionCount": 33,
           "baselineConditionCount": 34,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 39,
+          "semanticChanged": true,
+          "currentConditionCount": 38,
           "baselineConditionCount": 39,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.025641,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -5032,77 +6059,89 @@
       "rulesetId": "stream_us",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 50,
+      "currentConditionCount": 49,
       "baselineConditionCount": 50,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 41,
+          "semanticChanged": true,
+          "currentConditionCount": 40,
           "baselineConditionCount": 41,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 49,
+          "semanticChanged": true,
+          "currentConditionCount": 48,
           "baselineConditionCount": 49,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 40,
+          "semanticChanged": true,
+          "currentConditionCount": 39,
           "baselineConditionCount": 40,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 50,
+          "semanticChanged": true,
+          "currentConditionCount": 49,
           "baselineConditionCount": 50,
           "added": 0,
-          "removed": 0,
+          "removed": 1,
           "samples": {
             "added": [],
-            "removed": []
+            "removed": [
+              "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+            ]
           }
         }
       ],
       "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
+      "removed": 1,
+      "changeRatio": 0.02,
       "addedByType": {},
-      "removedByType": {},
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
         "added": [],
-        "removed": []
+        "removed": [
+          "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -5115,7 +6154,7 @@
       "status": "compared",
       "currentConditionCount": 34,
       "baselineConditionCount": 34,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [

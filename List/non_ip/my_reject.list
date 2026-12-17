@@ -1,7 +1,7 @@
 #########################################
 # Sukka Personal Reject (Optional)
-# Last Updated: 2026-12-17T14:56:15.620Z
-# Size: 56
+# Last Updated: 2026-12-17T19:01:09.467Z
+# Size: 55
 # Rules for Sukka Personal Reject (Optional)
 # Merged from 1 sources
 # Variant: non_ip. Load every published non_ip and ip variant for complete coverage.
@@ -11,7 +11,6 @@ DOMAIN-SUFFIX,jr.airstarfinance.net
 DOMAIN-SUFFIX,tongdun.net
 DOMAIN-SUFFIX,mtvod-ali.meituan.net
 DOMAIN-SUFFIX,mtvod.meituan.net
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,unicompayment.com
 DOMAIN-SUFFIX,easytomessage.com
 DOMAIN-SUFFIX,xiaomimobile.com
@@ -51,15 +50,15 @@ DOMAIN,push.12306.cn
 DOMAIN,ad.12306.cn
 DOMAIN-SUFFIX,mall.10010.cn
 DOMAIN-SUFFIX,pipi.cn
-DOMAIN-KEYWORD,bahoom
+DOMAIN-KEYWORD,-fin.meituan.com
 DOMAIN-KEYWORD,-flv.meituan.net
 DOMAIN-KEYWORD,-live.meituan.net
-DOMAIN-KEYWORD,-fin.meituan.com
-PROCESS-NAME,Tencent Lemon
-PROCESS-NAME,LemonMonitor
-PROCESS-NAME,LemonDaemon
+DOMAIN-KEYWORD,bahoom
 PROCESS-NAME,LemonAgent
+PROCESS-NAME,LemonDaemon
+PROCESS-NAME,LemonMonitor
 PROCESS-NAME,LemonService
+PROCESS-NAME,Tencent Lemon
 DEST-PORT,7680
 AND,((DOMAIN-KEYWORD,genuine),(DOMAIN-KEYWORD,autodesk))
 ################## EOF ##################

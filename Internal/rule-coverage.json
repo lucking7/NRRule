@@ -12,18 +12,18 @@
     "DOMAIN-SET files are parsed as native domain sets (bare domain = DOMAIN, leading dot = DOMAIN-SUFFIX); RULE-SET files as classical rules. Split variants are audited when the reference resolves to a local file with the matching format. Retired subscriptions, absent variants, format mismatches and unresolved references are reported as not-covered."
   ],
   "summary": {
-    "subscriptions": 40,
-    "auditedSubscriptions": 40,
+    "subscriptions": 38,
+    "auditedSubscriptions": 38,
     "skippedSubscriptions": 0,
     "missingLocalSubscriptions": 0,
-    "domainRules": 162750,
-    "unsupportedRules": 7617,
-    "fullyCoveredDomainRules": 546,
+    "domainRules": 162803,
+    "unsupportedRules": 7618,
+    "fullyCoveredDomainRules": 529,
     "partlyOverlappingDomainRules": 1099,
-    "samePolicyRedundancies": 37,
-    "differentPolicyConflicts": 1596,
-    "fullyShadowedSubscriptions": 3,
-    "fullyShadowedDomainSubscriptions": 4,
+    "samePolicyRedundancies": 36,
+    "differentPolicyConflicts": 1580,
+    "fullyShadowedSubscriptions": 1,
+    "fullyShadowedDomainSubscriptions": 1,
     "conditionalWarnings": 77,
     "notCoveredSubscriptions": 0,
     "absentVariantSubscriptions": 0,
@@ -39,8 +39,8 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 151818,
-      "domainRules": 151598,
+      "totalRules": 151887,
+      "domainRules": 151667,
       "unsupportedRules": 220,
       "unsupportedTypes": {
         "DOMAIN-KEYWORD": 151,
@@ -66,8 +66,8 @@
       "format": "rule-set",
       "variant": "ip",
       "reviewStatus": "reviewed",
-      "totalRules": 781,
-      "domainRules": 1,
+      "totalRules": 780,
+      "domainRules": 0,
       "unsupportedRules": 780,
       "unsupportedTypes": {
         "IP-CIDR": 763,
@@ -75,29 +75,13 @@
         "IP-ASN": 15
       },
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 1,
+      "fullyCoveredDomainRules": 0,
       "partlyOverlappingDomainRules": 0,
-      "samePolicyRedundancies": 1,
+      "samePolicyRedundancies": 0,
       "differentPolicyConflicts": 0,
-      "fullyShadowedDomains": true,
+      "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
-      "examples": [
-        {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 9,
-          "coverage": "full",
-          "relation": "same-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        }
-      ]
+      "examples": []
     },
     {
       "id": "non_ip/wechat.conf",
@@ -131,7 +115,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 12456,
+              "line": 12500,
               "rule": "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net",
               "matchMode": "destination"
             }
@@ -146,7 +130,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 39809,
+              "line": 39860,
               "rule": "DOMAIN,badjs.weixinbridge.com",
               "matchMode": "destination"
             }
@@ -161,7 +145,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 80748,
+              "line": 80808,
               "rule": "DOMAIN,dns.wechat.com",
               "matchMode": "destination"
             }
@@ -176,7 +160,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 91286,
+              "line": 91347,
               "rule": "DOMAIN,aedns.weixin.qq.com",
               "matchMode": "destination"
             }
@@ -191,7 +175,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 91331,
+              "line": 91392,
               "rule": "DOMAIN-SUFFIX,imtt.qq.com",
               "matchMode": "destination"
             }
@@ -232,34 +216,18 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 6,
-      "domainRules": 6,
+      "totalRules": 5,
+      "domainRules": 5,
       "unsupportedRules": 0,
       "unsupportedTypes": {},
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 1,
+      "fullyCoveredDomainRules": 0,
       "partlyOverlappingDomainRules": 0,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 1,
+      "differentPolicyConflicts": 0,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
-      "examples": [
-        {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 9,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        }
-      ]
+      "examples": []
     },
     {
       "id": "non_ip/openai.conf",
@@ -292,7 +260,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 17063,
+              "line": 17106,
               "rule": "DOMAIN-SUFFIX,browser-intake-datadoghq.com",
               "matchMode": "destination"
             }
@@ -307,7 +275,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 82357,
+              "line": 82417,
               "rule": "DOMAIN-SUFFIX,bzrcdn.openai.com",
               "matchMode": "destination"
             }
@@ -367,7 +335,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 67213,
+              "line": 67271,
               "rule": "DOMAIN-SUFFIX,statsig.anthropic.com",
               "matchMode": "destination"
             }
@@ -408,18 +376,18 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 316,
-      "domainRules": 313,
+      "totalRules": 315,
+      "domainRules": 312,
       "unsupportedRules": 3,
       "unsupportedTypes": {
         "DOMAIN-KEYWORD": 2,
         "URL-REGEX": 1
       },
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 45,
+      "fullyCoveredDomainRules": 44,
       "partlyOverlappingDomainRules": 6,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 51,
+      "differentPolicyConflicts": 50,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
@@ -579,8 +547,8 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 343,
-      "domainRules": 266,
+      "totalRules": 342,
+      "domainRules": 265,
       "unsupportedRules": 77,
       "unsupportedTypes": {
         "DOMAIN-KEYWORD": 14,
@@ -588,10 +556,10 @@
         "PROCESS-NAME": 14
       },
       "conditionalRules": 63,
-      "fullyCoveredDomainRules": 2,
+      "fullyCoveredDomainRules": 1,
       "partlyOverlappingDomainRules": 63,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 65,
+      "differentPolicyConflicts": 64,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
@@ -604,7 +572,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 11994,
+              "line": 12038,
               "rule": "DOMAIN-SUFFIX,microsite.pbs.org",
               "matchMode": "destination"
             }
@@ -619,7 +587,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14433,
+              "line": 14477,
               "rule": "DOMAIN-SUFFIX,beaconimages.netflix.net",
               "matchMode": "destination"
             }
@@ -634,7 +602,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14579,
+              "line": 14623,
               "rule": "DOMAIN-SUFFIX,s3-iad-ww.cf.videorolls.row.aiv-cdn.net",
               "matchMode": "destination"
             }
@@ -649,23 +617,23 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14784,
+              "line": 14828,
               "rule": "DOMAIN-SUFFIX,adsmg.fanfox.net",
               "matchMode": "destination"
             }
           ]
         },
         {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 69,
-          "coverage": "full",
+          "rule": "DOMAIN-SUFFIX,smartmediarep.com",
+          "line": 79,
+          "coverage": "partial",
           "relation": "different-policy",
           "earlier": [
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+              "line": 35370,
+              "rule": "DOMAIN-SUFFIX,adtracking.smartmediarep.com",
               "matchMode": "destination"
             }
           ]
@@ -709,29 +677,13 @@
       "unsupportedRules": 0,
       "unsupportedTypes": {},
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 1,
+      "fullyCoveredDomainRules": 0,
       "partlyOverlappingDomainRules": 0,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 1,
+      "differentPolicyConflicts": 0,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
-      "examples": [
-        {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 14,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        }
-      ]
+      "examples": []
     },
     {
       "id": "ip/telegram.conf",
@@ -766,43 +718,28 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 160,
-      "domainRules": 160,
+      "totalRules": 159,
+      "domainRules": 159,
       "unsupportedRules": 0,
       "unsupportedTypes": {},
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 1,
+      "fullyCoveredDomainRules": 0,
       "partlyOverlappingDomainRules": 1,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 2,
+      "differentPolicyConflicts": 1,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
         {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 44,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        },
-        {
           "rule": "DOMAIN-SUFFIX,itunes.apple.com",
-          "line": 120,
+          "line": 119,
           "coverage": "partial",
           "relation": "different-policy",
           "earlier": [
             {
               "subscription": "non_ip/stream.conf",
               "policy": "Streaming",
-              "line": 186,
+              "line": 185,
               "rule": "DOMAIN,play-edge.itunes.apple.com",
               "matchMode": "destination"
             }
@@ -818,43 +755,28 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 10,
-      "domainRules": 10,
+      "totalRules": 9,
+      "domainRules": 9,
       "unsupportedRules": 0,
       "unsupportedTypes": {},
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 3,
+      "fullyCoveredDomainRules": 2,
       "partlyOverlappingDomainRules": 0,
       "samePolicyRedundancies": 2,
-      "differentPolicyConflicts": 1,
+      "differentPolicyConflicts": 0,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
         {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 9,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        },
-        {
           "rule": "DOMAIN,gs-loc-cn.apple.com",
-          "line": 10,
+          "line": 9,
           "coverage": "full",
           "relation": "same-policy",
           "earlier": [
             {
               "subscription": "non_ip/apple_cdn.conf",
               "policy": "DIRECT",
-              "line": 107,
+              "line": 106,
               "rule": "DOMAIN-SUFFIX,gs-loc-cn.apple.com",
               "matchMode": "destination"
             }
@@ -862,14 +784,14 @@
         },
         {
           "rule": "DOMAIN-SUFFIX,gspe19-cn-ssl.ls.apple.com",
-          "line": 12,
+          "line": 11,
           "coverage": "full",
           "relation": "same-policy",
           "earlier": [
             {
               "subscription": "non_ip/apple_cdn.conf",
               "policy": "DIRECT",
-              "line": 157,
+              "line": 156,
               "rule": "DOMAIN-SUFFIX,gspe19-cn-ssl.ls.apple.com",
               "matchMode": "destination"
             }
@@ -885,36 +807,20 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 50,
-      "domainRules": 48,
+      "totalRules": 49,
+      "domainRules": 47,
       "unsupportedRules": 2,
       "unsupportedTypes": {
         "URL-REGEX": 2
       },
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 1,
+      "fullyCoveredDomainRules": 0,
       "partlyOverlappingDomainRules": 0,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 1,
+      "differentPolicyConflicts": 0,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
-      "examples": [
-        {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 16,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        }
-      ]
+      "examples": []
     },
     {
       "id": "non_ip/download.conf",
@@ -924,18 +830,18 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 1982,
-      "domainRules": 1972,
+      "totalRules": 1981,
+      "domainRules": 1971,
       "unsupportedRules": 10,
       "unsupportedTypes": {
         "DOMAIN-WILDCARD": 9,
         "URL-REGEX": 1
       },
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 11,
+      "fullyCoveredDomainRules": 10,
       "partlyOverlappingDomainRules": 13,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 24,
+      "differentPolicyConflicts": 23,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
@@ -948,7 +854,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 11596,
+              "line": 11640,
               "rule": "DOMAIN-SUFFIX,analytics.archive.org",
               "matchMode": "destination"
             }
@@ -963,7 +869,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 12760,
+              "line": 12804,
               "rule": "DOMAIN-SUFFIX,mercury.dl.playstation.net",
               "matchMode": "destination"
             }
@@ -978,7 +884,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14067,
+              "line": 14111,
               "rule": "DOMAIN-SUFFIX,sprofile-lp1.cdn.nintendo.net",
               "matchMode": "destination"
             }
@@ -993,7 +899,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14315,
+              "line": 14359,
               "rule": "DOMAIN,37bvsblobprodcus311.blob.core.windows.net",
               "matchMode": "destination"
             },
@@ -1022,7 +928,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14617,
+              "line": 14661,
               "rule": "DOMAIN-SUFFIX,abt.s3.yandex.net",
               "matchMode": "destination"
             }
@@ -1062,17 +968,17 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 47,
-      "domainRules": 46,
+      "totalRules": 46,
+      "domainRules": 45,
       "unsupportedRules": 1,
       "unsupportedTypes": {
         "DOMAIN-WILDCARD": 1
       },
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 9,
+      "fullyCoveredDomainRules": 8,
       "partlyOverlappingDomainRules": 9,
       "samePolicyRedundancies": 7,
-      "differentPolicyConflicts": 11,
+      "differentPolicyConflicts": 10,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
@@ -1085,37 +991,22 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 15332,
+              "line": 15376,
               "rule": "DOMAIN,iadmusicmatvideo.music.126.net",
               "matchMode": "destination"
             }
           ]
         },
         {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 11,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        },
-        {
           "rule": "DOMAIN-SUFFIX,shangri-la.com",
-          "line": 14,
+          "line": 13,
           "coverage": "partial",
           "relation": "different-policy",
           "earlier": [
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 53764,
+              "line": 53819,
               "rule": "DOMAIN-SUFFIX,metrics.shangri-la.com",
               "matchMode": "destination"
             }
@@ -1123,14 +1014,14 @@
         },
         {
           "rule": "DOMAIN-SUFFIX,bilivideo.com",
-          "line": 18,
+          "line": 17,
           "coverage": "partial",
           "relation": "different-policy",
           "earlier": [
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 66883,
+              "line": 66940,
               "rule": "DOMAIN-SUFFIX,httpdns.bilivideo.com",
               "matchMode": "destination"
             }
@@ -1138,6 +1029,21 @@
         },
         {
           "rule": "DOMAIN,szilinkshort.weixin.com",
+          "line": 24,
+          "coverage": "full",
+          "relation": "same-policy",
+          "earlier": [
+            {
+              "subscription": "non_ip/wechat.conf",
+              "policy": "DIRECT",
+              "line": 18,
+              "rule": "DOMAIN-SUFFIX,weixin.com",
+              "matchMode": "destination"
+            }
+          ]
+        },
+        {
+          "rule": "DOMAIN,szilinklong.weixin.com",
           "line": 25,
           "coverage": "full",
           "relation": "same-policy",
@@ -1161,18 +1067,18 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 879,
-      "domainRules": 875,
+      "totalRules": 878,
+      "domainRules": 874,
       "unsupportedRules": 4,
       "unsupportedTypes": {
         "DOMAIN-WILDCARD": 1,
         "USER-AGENT": 3
       },
       "conditionalRules": 3,
-      "fullyCoveredDomainRules": 38,
+      "fullyCoveredDomainRules": 37,
       "partlyOverlappingDomainRules": 255,
       "samePolicyRedundancies": 16,
-      "differentPolicyConflicts": 275,
+      "differentPolicyConflicts": 274,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
@@ -1185,7 +1091,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 11731,
+              "line": 11775,
               "rule": "DOMAIN-SUFFIX,ynuf.aliapp.org",
               "matchMode": "destination"
             }
@@ -1200,7 +1106,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 11972,
+              "line": 12016,
               "rule": "DOMAIN-SUFFIX,gxqzz.7766.org",
               "matchMode": "destination"
             }
@@ -1215,7 +1121,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 12455,
+              "line": 12499,
               "rule": "DOMAIN-SUFFIX,trace.zhiyan.tencent-cloud.net",
               "matchMode": "destination"
             }
@@ -1245,7 +1151,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14236,
+              "line": 14280,
               "rule": "DOMAIN-SUFFIX,line1-log.biligame.net",
               "matchMode": "destination"
             }
@@ -1284,18 +1190,18 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 4766,
-      "domainRules": 4685,
+      "totalRules": 4765,
+      "domainRules": 4684,
       "unsupportedRules": 81,
       "unsupportedTypes": {
         "DOMAIN-KEYWORD": 20,
         "DOMAIN-WILDCARD": 61
       },
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 190,
+      "fullyCoveredDomainRules": 189,
       "partlyOverlappingDomainRules": 81,
       "samePolicyRedundancies": 5,
-      "differentPolicyConflicts": 256,
+      "differentPolicyConflicts": 255,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
@@ -1407,17 +1313,17 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 25,
-      "domainRules": 17,
+      "totalRules": 24,
+      "domainRules": 16,
       "unsupportedRules": 8,
       "unsupportedTypes": {
         "PROCESS-NAME": 8
       },
       "conditionalRules": 8,
-      "fullyCoveredDomainRules": 1,
+      "fullyCoveredDomainRules": 0,
       "partlyOverlappingDomainRules": 7,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 8,
+      "differentPolicyConflicts": 7,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
@@ -1452,30 +1358,15 @@
           ]
         },
         {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 12,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        },
-        {
           "rule": "DOMAIN-SUFFIX,apple-mapkit.com",
-          "line": 16,
+          "line": 15,
           "coverage": "partial",
           "relation": "different-policy",
           "earlier": [
             {
               "subscription": "non_ip/apple_cdn.conf",
               "policy": "DIRECT",
-              "line": 45,
+              "line": 44,
               "rule": "DOMAIN-SUFFIX,cdn-cn4.apple-mapkit.com",
               "matchMode": "destination"
             }
@@ -1483,22 +1374,44 @@
         },
         {
           "rule": "DOMAIN-SUFFIX,cdn-apple.com",
-          "line": 17,
+          "line": 16,
           "coverage": "partial",
           "relation": "different-policy",
           "earlier": [
             {
               "subscription": "non_ip/apple_cdn.conf",
               "policy": "DIRECT",
-              "line": 54,
+              "line": 53,
               "rule": "DOMAIN-SUFFIX,app-site-association.cdn-apple.com",
               "matchMode": "destination"
             },
             {
               "subscription": "non_ip/cdn.conf",
               "policy": "CDN",
-              "line": 2203,
+              "line": 2202,
               "rule": "DOMAIN,sequoia.cdn-apple.com",
+              "matchMode": "destination"
+            }
+          ]
+        },
+        {
+          "rule": "DOMAIN-SUFFIX,aaplimg.com",
+          "line": 18,
+          "coverage": "partial",
+          "relation": "different-policy",
+          "earlier": [
+            {
+              "subscription": "non_ip/reject.conf",
+              "policy": "REJECT",
+              "line": 80325,
+              "rule": "DOMAIN-SUFFIX,securemetrics-z.v.aaplimg.com",
+              "matchMode": "destination"
+            },
+            {
+              "subscription": "non_ip/apple_cdn.conf",
+              "policy": "DIRECT",
+              "line": 80,
+              "rule": "DOMAIN-SUFFIX,swallow-apple-com.v.aaplimg.com",
               "matchMode": "destination"
             }
           ]
@@ -1527,43 +1440,6 @@
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": []
-    },
-    {
-      "id": "non_ip/apple_services_ip.conf",
-      "policy": "Apple",
-      "kind": "subscription",
-      "status": "audited",
-      "format": "rule-set",
-      "variant": "non_ip",
-      "reviewStatus": "reviewed",
-      "totalRules": 1,
-      "domainRules": 1,
-      "unsupportedRules": 0,
-      "unsupportedTypes": {},
-      "conditionalRules": 0,
-      "fullyCoveredDomainRules": 1,
-      "partlyOverlappingDomainRules": 0,
-      "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 1,
-      "fullyShadowedDomains": true,
-      "fullyShadowedSubscription": true,
-      "examples": [
-        {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 9,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        }
-      ]
     },
     {
       "id": "ip/apple_services_ip.conf",
@@ -1596,15 +1472,15 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 7,
-      "domainRules": 7,
+      "totalRules": 6,
+      "domainRules": 6,
       "unsupportedRules": 0,
       "unsupportedTypes": {},
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 7,
+      "fullyCoveredDomainRules": 6,
       "partlyOverlappingDomainRules": 0,
       "samePolicyRedundancies": 6,
-      "differentPolicyConflicts": 1,
+      "differentPolicyConflicts": 0,
       "fullyShadowedDomains": true,
       "fullyShadowedSubscription": true,
       "examples": [
@@ -1639,30 +1515,15 @@
           ]
         },
         {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 11,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        },
-        {
           "rule": "DOMAIN,mask-canary.icloud.com",
-          "line": 12,
+          "line": 11,
           "coverage": "full",
           "relation": "same-policy",
           "earlier": [
             {
               "subscription": "non_ip/apple_services.conf",
               "policy": "Apple",
-              "line": 21,
+              "line": 20,
               "rule": "DOMAIN-SUFFIX,icloud.com",
               "matchMode": "destination"
             }
@@ -1670,6 +1531,21 @@
         },
         {
           "rule": "DOMAIN,mask-api.icloud.com",
+          "line": 12,
+          "coverage": "full",
+          "relation": "same-policy",
+          "earlier": [
+            {
+              "subscription": "non_ip/apple_services.conf",
+              "policy": "Apple",
+              "line": 20,
+              "rule": "DOMAIN-SUFFIX,icloud.com",
+              "matchMode": "destination"
+            }
+          ]
+        },
+        {
+          "rule": "DOMAIN,mask-h2.icloud.com",
           "line": 13,
           "coverage": "full",
           "relation": "same-policy",
@@ -1677,7 +1553,7 @@
             {
               "subscription": "non_ip/apple_services.conf",
               "policy": "Apple",
-              "line": 21,
+              "line": 20,
               "rule": "DOMAIN-SUFFIX,icloud.com",
               "matchMode": "destination"
             }
@@ -1744,7 +1620,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 7879,
+              "line": 7916,
               "rule": "DOMAIN-SUFFIX,merchant-center-analytics.goog",
               "matchMode": "destination"
             },
@@ -1849,7 +1725,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 2713,
+              "line": 2729,
               "rule": "DOMAIN-SUFFIX,paa-reporting-advertising.amazon",
               "matchMode": "destination"
             }
@@ -1901,7 +1777,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 13104,
+              "line": 13148,
               "rule": "DOMAIN-SUFFIX,d3vw4uehoh23hx.cloudfront.net",
               "matchMode": "destination"
             },
@@ -1930,7 +1806,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 14579,
+              "line": 14623,
               "rule": "DOMAIN-SUFFIX,s3-iad-ww.cf.videorolls.row.aiv-cdn.net",
               "matchMode": "destination"
             }
@@ -1985,7 +1861,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 882,
+              "line": 890,
               "rule": "DOMAIN-SUFFIX,grow.urbandictionary.network",
               "matchMode": "destination"
             },
@@ -2022,7 +1898,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 1101,
+              "line": 1109,
               "rule": "DOMAIN-SUFFIX,stats.digitalprojections.studio",
               "matchMode": "destination"
             },
@@ -2051,7 +1927,7 @@
             {
               "subscription": "non_ip/reject.conf",
               "policy": "REJECT",
-              "line": 1147,
+              "line": 1155,
               "rule": "DOMAIN-SUFFIX,sgtm.getbizzy.social",
               "matchMode": "destination"
             },
@@ -2074,34 +1950,18 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 50,
-      "domainRules": 50,
+      "totalRules": 49,
+      "domainRules": 49,
       "unsupportedRules": 0,
       "unsupportedTypes": {},
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 1,
+      "fullyCoveredDomainRules": 0,
       "partlyOverlappingDomainRules": 0,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 1,
+      "differentPolicyConflicts": 0,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
-      "examples": [
-        {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 46,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        }
-      ]
+      "examples": []
     },
     {
       "id": "ip/lan.conf",
@@ -2128,43 +1988,6 @@
       "examples": []
     },
     {
-      "id": "non_ip/china_ip.conf",
-      "policy": "DIRECT",
-      "kind": "subscription",
-      "status": "audited",
-      "format": "rule-set",
-      "variant": "non_ip",
-      "reviewStatus": "reviewed",
-      "totalRules": 1,
-      "domainRules": 1,
-      "unsupportedRules": 0,
-      "unsupportedTypes": {},
-      "conditionalRules": 0,
-      "fullyCoveredDomainRules": 1,
-      "partlyOverlappingDomainRules": 0,
-      "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 1,
-      "fullyShadowedDomains": true,
-      "fullyShadowedSubscription": true,
-      "examples": [
-        {
-          "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-          "line": 9,
-          "coverage": "full",
-          "relation": "different-policy",
-          "earlier": [
-            {
-              "subscription": "non_ip/reject.conf",
-              "policy": "REJECT",
-              "line": 15366,
-              "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-              "matchMode": "destination"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ip/china_ip.conf",
       "policy": "DIRECT",
       "kind": "subscription",
@@ -2172,11 +1995,11 @@
       "format": "rule-set",
       "variant": "ip",
       "reviewStatus": "reviewed",
-      "totalRules": 3853,
+      "totalRules": 3854,
       "domainRules": 0,
-      "unsupportedRules": 3853,
+      "unsupportedRules": 3854,
       "unsupportedTypes": {
-        "IP-CIDR": 3853
+        "IP-CIDR": 3854
       },
       "conditionalRules": 0,
       "fullyCoveredDomainRules": 0,
@@ -2197,7 +2020,7 @@
       "matchMode": "destination",
       "condition": "USER-AGENT",
       "compound": false,
-      "laterSubscriptions": 37
+      "laterSubscriptions": 35
     },
     {
       "subscription": "non_ip/wechat.conf",
@@ -2207,7 +2030,17 @@
       "matchMode": "destination",
       "condition": "USER-AGENT",
       "compound": false,
-      "laterSubscriptions": 37
+      "laterSubscriptions": 35
+    },
+    {
+      "subscription": "non_ip/stream.conf",
+      "policy": "Streaming",
+      "line": 288,
+      "rule": "USER-AGENT,*Spotify*",
+      "matchMode": "destination",
+      "condition": "USER-AGENT",
+      "compound": false,
+      "laterSubscriptions": 24
     },
     {
       "subscription": "non_ip/stream.conf",
@@ -2217,97 +2050,97 @@
       "matchMode": "destination",
       "condition": "USER-AGENT",
       "compound": false,
-      "laterSubscriptions": 26
+      "laterSubscriptions": 24
     },
     {
       "subscription": "non_ip/stream.conf",
       "policy": "Streaming",
       "line": 290,
-      "rule": "USER-AGENT,InstantVideo.US*",
+      "rule": "USER-AGENT,All4*",
       "matchMode": "destination",
       "condition": "USER-AGENT",
       "compound": false,
-      "laterSubscriptions": 26
+      "laterSubscriptions": 24
     },
     {
       "subscription": "non_ip/stream.conf",
       "policy": "Streaming",
       "line": 291,
-      "rule": "USER-AGENT,Prime Video*",
+      "rule": "USER-AGENT,Anime*",
       "matchMode": "destination",
       "condition": "USER-AGENT",
       "compound": false,
-      "laterSubscriptions": 26
+      "laterSubscriptions": 24
     },
     {
       "subscription": "non_ip/stream.conf",
       "policy": "Streaming",
       "line": 292,
-      "rule": "USER-AGENT,All4*",
-      "matchMode": "destination",
-      "condition": "USER-AGENT",
-      "compound": false,
-      "laterSubscriptions": 26
-    },
-    {
-      "subscription": "non_ip/stream.conf",
-      "policy": "Streaming",
-      "line": 293,
       "rule": "USER-AGENT,AppleTV*",
       "matchMode": "destination",
       "condition": "USER-AGENT",
       "compound": false,
-      "laterSubscriptions": 26
+      "laterSubscriptions": 24
+    },
+    {
+      "subscription": "non_ip/domestic.conf",
+      "policy": "DIRECT",
+      "line": 884,
+      "rule": "USER-AGENT,%E4%BC%98%E9%85%B7*",
+      "matchMode": "destination",
+      "condition": "USER-AGENT",
+      "compound": false,
+      "laterSubscriptions": 14
     },
     {
       "subscription": "non_ip/domestic.conf",
       "policy": "DIRECT",
       "line": 885,
-      "rule": "USER-AGENT,%E4%BC%98%E9%85%B7*",
+      "rule": "USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*",
       "matchMode": "destination",
       "condition": "USER-AGENT",
       "compound": false,
-      "laterSubscriptions": 16
+      "laterSubscriptions": 14
     },
     {
       "subscription": "non_ip/domestic.conf",
       "policy": "DIRECT",
       "line": 886,
-      "rule": "USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*",
-      "matchMode": "destination",
-      "condition": "USER-AGENT",
-      "compound": false,
-      "laterSubscriptions": 16
-    },
-    {
-      "subscription": "non_ip/domestic.conf",
-      "policy": "DIRECT",
-      "line": 887,
       "rule": "USER-AGENT,TeslaMap",
       "matchMode": "destination",
       "condition": "USER-AGENT",
       "compound": false,
-      "laterSubscriptions": 16
+      "laterSubscriptions": 14
+    },
+    {
+      "subscription": "non_ip/apple_services.conf",
+      "policy": "Apple",
+      "line": 25,
+      "rule": "PROCESS-NAME,CoreLocationAgent",
+      "matchMode": "destination",
+      "condition": "PROCESS-NAME",
+      "compound": false,
+      "laterSubscriptions": 10
     },
     {
       "subscription": "non_ip/apple_services.conf",
       "policy": "Apple",
       "line": 26,
-      "rule": "PROCESS-NAME,com.apple.geod",
+      "rule": "PROCESS-NAME,WeatherWidget",
       "matchMode": "destination",
       "condition": "PROCESS-NAME",
       "compound": false,
-      "laterSubscriptions": 12
+      "laterSubscriptions": 10
     },
     {
       "subscription": "non_ip/apple_services.conf",
       "policy": "Apple",
       "line": 27,
-      "rule": "PROCESS-NAME,mapspushd",
+      "rule": "PROCESS-NAME,apsd",
       "matchMode": "destination",
       "condition": "PROCESS-NAME",
       "compound": false,
-      "laterSubscriptions": 12
+      "laterSubscriptions": 10
     },
     {
       "subscription": "non_ip/apple_services.conf",
@@ -2317,27 +2150,17 @@
       "matchMode": "destination",
       "condition": "PROCESS-NAME",
       "compound": false,
-      "laterSubscriptions": 12
+      "laterSubscriptions": 10
     },
     {
       "subscription": "non_ip/apple_services.conf",
       "policy": "Apple",
       "line": 29,
-      "rule": "PROCESS-NAME,apsd",
+      "rule": "PROCESS-NAME,com.apple.geod",
       "matchMode": "destination",
       "condition": "PROCESS-NAME",
       "compound": false,
-      "laterSubscriptions": 12
-    },
-    {
-      "subscription": "non_ip/apple_services.conf",
-      "policy": "Apple",
-      "line": 30,
-      "rule": "PROCESS-NAME,fmfd",
-      "matchMode": "destination",
-      "condition": "PROCESS-NAME",
-      "compound": false,
-      "laterSubscriptions": 12
+      "laterSubscriptions": 10
     },
     {
       "subscription": "non_ip/global.conf",
@@ -2347,7 +2170,7 @@
       "matchMode": "destination",
       "condition": "USER-AGENT",
       "compound": false,
-      "laterSubscriptions": 4
+      "laterSubscriptions": 3
     }
   ]
 }
