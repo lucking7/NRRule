@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-19T16:33:22.410Z",
+  "generatedAt": "2026-12-19T18:17:53.285Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8687980425"
+    "receiptId": "8690294810"
   },
   "policy": {
     "sampleLimit": 20,
@@ -1997,115 +1997,76 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 258,
-      "baselineConditionCount": 261,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 258,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 258,
-          "baselineConditionCount": 261,
-          "added": 1,
-          "removed": 4,
+          "baselineConditionCount": 258,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,yuchu.tv"
-            ],
-            "removed": [
-              "DOMAIN,aaa.yusen6.ccwu.cc",
-              "DOMAIN,emby.yusen.cc.cd",
-              "DOMAIN,emby.yusen.us.ci",
-              "DOMAIN,embya.yusen.cyou"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 258,
-          "baselineConditionCount": 261,
-          "added": 1,
-          "removed": 4,
+          "baselineConditionCount": 258,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,yuchu.tv"
-            ],
-            "removed": [
-              "DOMAIN,aaa.yusen6.ccwu.cc",
-              "DOMAIN,emby.yusen.cc.cd",
-              "DOMAIN,emby.yusen.us.ci",
-              "DOMAIN,embya.yusen.cyou"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 258,
-          "baselineConditionCount": 261,
-          "added": 1,
-          "removed": 4,
+          "baselineConditionCount": 258,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "domain:yuchu.tv"
-            ],
-            "removed": [
-              "domain:aaa.yusen6.ccwu.cc",
-              "domain:emby.yusen.cc.cd",
-              "domain:emby.yusen.us.ci",
-              "domain:embya.yusen.cyou"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 258,
-          "baselineConditionCount": 261,
-          "added": 1,
-          "removed": 4,
+          "baselineConditionCount": 258,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,yuchu.tv"
-            ],
-            "removed": [
-              "DOMAIN,aaa.yusen6.ccwu.cc",
-              "DOMAIN,emby.yusen.cc.cd",
-              "DOMAIN,emby.yusen.us.ci",
-              "DOMAIN,embya.yusen.cyou"
-            ]
+            "added": [],
+            "removed": []
           }
         }
       ],
-      "added": 1,
-      "removed": 4,
-      "changeRatio": 0.019157,
-      "addedByType": {
-        "DOMAIN": 1
-      },
-      "removedByType": {
-        "DOMAIN": 4
-      },
+      "added": 0,
+      "removed": 0,
+      "changeRatio": 0,
+      "addedByType": {},
+      "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN,yuchu.tv"
-        ],
-        "removed": [
-          "DOMAIN,aaa.yusen6.ccwu.cc",
-          "DOMAIN,emby.yusen.cc.cd",
-          "DOMAIN,emby.yusen.us.ci",
-          "DOMAIN,embya.yusen.cyou"
-        ]
+        "added": [],
+        "removed": []
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
