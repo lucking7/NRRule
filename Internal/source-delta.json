@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-20T00:48:09.896Z",
+  "generatedAt": "2026-12-20T03:36:18.441Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8695197696"
+    "receiptId": "8696569114"
   },
   "policy": {
     "sampleLimit": 20,
@@ -108,23 +108,32 @@
       "rulesetId": "ai",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 1187,
+      "currentConditionCount": 1195,
       "baselineConditionCount": 1187,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1172,
+          "semanticChanged": true,
+          "currentConditionCount": 1180,
           "baselineConditionCount": 1172,
-          "added": 0,
+          "added": 8,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,bolt.new",
+              "DOMAIN-SUFFIX,lovable.app",
+              "DOMAIN-SUFFIX,lovable.dev",
+              "DOMAIN-SUFFIX,lovableproject.com",
+              "DOMAIN-SUFFIX,suno.ai",
+              "DOMAIN-SUFFIX,suno.com",
+              "DOMAIN-SUFFIX,v0.app",
+              "DOMAIN-SUFFIX,v0.dev"
+            ],
             "removed": []
           }
         },
@@ -132,13 +141,22 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1173,
+          "semanticChanged": true,
+          "currentConditionCount": 1181,
           "baselineConditionCount": 1173,
-          "added": 0,
+          "added": 8,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,bolt.new",
+              "DOMAIN-SUFFIX,lovable.app",
+              "DOMAIN-SUFFIX,lovable.dev",
+              "DOMAIN-SUFFIX,lovableproject.com",
+              "DOMAIN-SUFFIX,suno.ai",
+              "DOMAIN-SUFFIX,suno.com",
+              "DOMAIN-SUFFIX,v0.app",
+              "DOMAIN-SUFFIX,v0.dev"
+            ],
             "removed": []
           }
         },
@@ -146,13 +164,22 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1171,
+          "semanticChanged": true,
+          "currentConditionCount": 1179,
           "baselineConditionCount": 1171,
-          "added": 0,
+          "added": 8,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "domain_suffix:bolt.new",
+              "domain_suffix:lovable.app",
+              "domain_suffix:lovable.dev",
+              "domain_suffix:lovableproject.com",
+              "domain_suffix:suno.ai",
+              "domain_suffix:suno.com",
+              "domain_suffix:v0.app",
+              "domain_suffix:v0.dev"
+            ],
             "removed": []
           }
         },
@@ -160,24 +187,44 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1173,
+          "semanticChanged": true,
+          "currentConditionCount": 1181,
           "baselineConditionCount": 1173,
-          "added": 0,
+          "added": 8,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,bolt.new",
+              "DOMAIN-SUFFIX,lovable.app",
+              "DOMAIN-SUFFIX,lovable.dev",
+              "DOMAIN-SUFFIX,lovableproject.com",
+              "DOMAIN-SUFFIX,suno.ai",
+              "DOMAIN-SUFFIX,suno.com",
+              "DOMAIN-SUFFIX,v0.app",
+              "DOMAIN-SUFFIX,v0.dev"
+            ],
             "removed": []
           }
         }
       ],
-      "added": 0,
+      "added": 8,
       "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
+      "changeRatio": 0.00674,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 8
+      },
       "removedByType": {},
       "samples": {
-        "added": [],
+        "added": [
+          "DOMAIN-SUFFIX,bolt.new",
+          "DOMAIN-SUFFIX,lovable.app",
+          "DOMAIN-SUFFIX,lovable.dev",
+          "DOMAIN-SUFFIX,lovableproject.com",
+          "DOMAIN-SUFFIX,suno.ai",
+          "DOMAIN-SUFFIX,suno.com",
+          "DOMAIN-SUFFIX,v0.app",
+          "DOMAIN-SUFFIX,v0.dev"
+        ],
         "removed": []
       },
       "sourcesAdded": [],
@@ -1512,7 +1559,7 @@
       "status": "compared",
       "currentConditionCount": 222,
       "baselineConditionCount": 222,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -2403,7 +2450,7 @@
       "status": "compared",
       "currentConditionCount": 1248,
       "baselineConditionCount": 1248,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [

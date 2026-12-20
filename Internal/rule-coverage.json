@@ -16,12 +16,12 @@
     "auditedSubscriptions": 38,
     "skippedSubscriptions": 0,
     "missingLocalSubscriptions": 0,
-    "domainRules": 163140,
+    "domainRules": 163148,
     "unsupportedRules": 7620,
-    "fullyCoveredDomainRules": 529,
-    "partlyOverlappingDomainRules": 1099,
+    "fullyCoveredDomainRules": 532,
+    "partlyOverlappingDomainRules": 1101,
     "samePolicyRedundancies": 36,
-    "differentPolicyConflicts": 1580,
+    "differentPolicyConflicts": 1585,
     "fullyShadowedSubscriptions": 1,
     "fullyShadowedDomainSubscriptions": 1,
     "conditionalWarnings": 77,
@@ -376,8 +376,8 @@
       "format": "rule-set",
       "variant": "non_ip",
       "reviewStatus": "reviewed",
-      "totalRules": 315,
-      "domainRules": 312,
+      "totalRules": 323,
+      "domainRules": 320,
       "unsupportedRules": 3,
       "unsupportedTypes": {
         "DOMAIN-KEYWORD": 2,
@@ -385,9 +385,9 @@
       },
       "conditionalRules": 0,
       "fullyCoveredDomainRules": 44,
-      "partlyOverlappingDomainRules": 6,
+      "partlyOverlappingDomainRules": 8,
       "samePolicyRedundancies": 0,
-      "differentPolicyConflicts": 50,
+      "differentPolicyConflicts": 52,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
@@ -913,7 +913,7 @@
             {
               "subscription": "non_ip/ai.conf",
               "policy": "AI",
-              "line": 50,
+              "line": 51,
               "rule": "DOMAIN,copilotprodattachments.blob.core.windows.net",
               "matchMode": "destination"
             }
@@ -1198,10 +1198,10 @@
         "DOMAIN-WILDCARD": 61
       },
       "conditionalRules": 0,
-      "fullyCoveredDomainRules": 189,
+      "fullyCoveredDomainRules": 192,
       "partlyOverlappingDomainRules": 81,
       "samePolicyRedundancies": 5,
-      "differentPolicyConflicts": 255,
+      "differentPolicyConflicts": 258,
       "fullyShadowedDomains": false,
       "fullyShadowedSubscription": false,
       "examples": [
@@ -1336,7 +1336,7 @@
             {
               "subscription": "non_ip/ai.conf",
               "policy": "AI",
-              "line": 47,
+              "line": 48,
               "rule": "DOMAIN,apple-relay.mask.apple-dns.net",
               "matchMode": "destination"
             }
