@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-21T03:57:00.823Z",
+  "generatedAt": "2026-12-21T11:37:00.269Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8714711885"
+    "receiptId": "8717031582"
   },
   "policy": {
     "sampleLimit": 20,
@@ -109,24 +109,22 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 1196,
-      "baselineConditionCount": 1195,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 1196,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1181,
-          "baselineConditionCount": 1180,
-          "added": 1,
+          "baselineConditionCount": 1181,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,kling.ai"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -134,15 +132,13 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1182,
-          "baselineConditionCount": 1181,
-          "added": 1,
+          "baselineConditionCount": 1182,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,kling.ai"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -150,15 +146,13 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1180,
-          "baselineConditionCount": 1179,
-          "added": 1,
+          "baselineConditionCount": 1180,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "domain_suffix:kling.ai"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -166,30 +160,24 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1182,
-          "baselineConditionCount": 1181,
-          "added": 1,
+          "baselineConditionCount": 1182,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,kling.ai"
-            ],
+            "added": [],
             "removed": []
           }
         }
       ],
-      "added": 1,
+      "added": 0,
       "removed": 0,
-      "changeRatio": 0.000837,
-      "addedByType": {
-        "DOMAIN-SUFFIX": 1
-      },
+      "changeRatio": 0,
+      "addedByType": {},
       "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN-SUFFIX,kling.ai"
-        ],
+        "added": [],
         "removed": []
       },
       "sourcesAdded": [],
@@ -203,7 +191,7 @@
       "status": "compared",
       "currentConditionCount": 235,
       "baselineConditionCount": 235,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -1524,7 +1512,7 @@
       "status": "compared",
       "currentConditionCount": 222,
       "baselineConditionCount": 222,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -2415,7 +2403,7 @@
       "status": "compared",
       "currentConditionCount": 1248,
       "baselineConditionCount": 1248,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
