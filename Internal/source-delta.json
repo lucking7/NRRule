@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-22T15:38:29.505Z",
+  "generatedAt": "2026-12-22T20:25:34.580Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8762736909"
+    "receiptId": "8763228752"
   },
   "policy": {
     "sampleLimit": 20,
@@ -110,7 +110,7 @@
       "status": "compared",
       "currentConditionCount": 1196,
       "baselineConditionCount": 1196,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -272,7 +272,7 @@
       "status": "compared",
       "currentConditionCount": 25,
       "baselineConditionCount": 25,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -1996,77 +1996,152 @@
       "rulesetId": "emby",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 258,
+      "currentConditionCount": 264,
       "baselineConditionCount": 258,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 258,
+          "semanticChanged": true,
+          "currentConditionCount": 264,
           "baselineConditionCount": 258,
-          "added": 0,
-          "removed": 0,
+          "added": 9,
+          "removed": 3,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN,danmu.kongcheng666.dpdns.org",
+              "DOMAIN,emoss.eeew.eu.org",
+              "DOMAIN,play.ccisp.eu.org",
+              "DOMAIN,us.aemby.de",
+              "DOMAIN-SUFFIX,111449.xyz",
+              "DOMAIN-SUFFIX,chapanda.site",
+              "DOMAIN-SUFFIX,eplayerx.com",
+              "DOMAIN-SUFFIX,hohai.eu.org",
+              "DOMAIN-SUFFIX,vegatela.com"
+            ],
+            "removed": [
+              "DOMAIN,emby-npo.hohai.eu.org",
+              "DOMAIN,emby.111449.xyz",
+              "DOMAIN,emby.hohai.eu.org"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 258,
+          "semanticChanged": true,
+          "currentConditionCount": 264,
           "baselineConditionCount": 258,
-          "added": 0,
-          "removed": 0,
+          "added": 9,
+          "removed": 3,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN,danmu.kongcheng666.dpdns.org",
+              "DOMAIN,emoss.eeew.eu.org",
+              "DOMAIN,play.ccisp.eu.org",
+              "DOMAIN,us.aemby.de",
+              "DOMAIN-SUFFIX,111449.xyz",
+              "DOMAIN-SUFFIX,chapanda.site",
+              "DOMAIN-SUFFIX,eplayerx.com",
+              "DOMAIN-SUFFIX,hohai.eu.org",
+              "DOMAIN-SUFFIX,vegatela.com"
+            ],
+            "removed": [
+              "DOMAIN,emby-npo.hohai.eu.org",
+              "DOMAIN,emby.111449.xyz",
+              "DOMAIN,emby.hohai.eu.org"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 258,
+          "semanticChanged": true,
+          "currentConditionCount": 264,
           "baselineConditionCount": 258,
-          "added": 0,
-          "removed": 0,
+          "added": 9,
+          "removed": 3,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "domain:danmu.kongcheng666.dpdns.org",
+              "domain:emoss.eeew.eu.org",
+              "domain:play.ccisp.eu.org",
+              "domain:us.aemby.de",
+              "domain_suffix:111449.xyz",
+              "domain_suffix:chapanda.site",
+              "domain_suffix:eplayerx.com",
+              "domain_suffix:hohai.eu.org",
+              "domain_suffix:vegatela.com"
+            ],
+            "removed": [
+              "domain:emby-npo.hohai.eu.org",
+              "domain:emby.111449.xyz",
+              "domain:emby.hohai.eu.org"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 258,
+          "semanticChanged": true,
+          "currentConditionCount": 264,
           "baselineConditionCount": 258,
-          "added": 0,
-          "removed": 0,
+          "added": 9,
+          "removed": 3,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN,danmu.kongcheng666.dpdns.org",
+              "DOMAIN,emoss.eeew.eu.org",
+              "DOMAIN,play.ccisp.eu.org",
+              "DOMAIN,us.aemby.de",
+              "DOMAIN-SUFFIX,111449.xyz",
+              "DOMAIN-SUFFIX,chapanda.site",
+              "DOMAIN-SUFFIX,eplayerx.com",
+              "DOMAIN-SUFFIX,hohai.eu.org",
+              "DOMAIN-SUFFIX,vegatela.com"
+            ],
+            "removed": [
+              "DOMAIN,emby-npo.hohai.eu.org",
+              "DOMAIN,emby.111449.xyz",
+              "DOMAIN,emby.hohai.eu.org"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 9,
+      "removed": 3,
+      "changeRatio": 0.046512,
+      "addedByType": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 5
+      },
+      "removedByType": {
+        "DOMAIN": 3
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN,danmu.kongcheng666.dpdns.org",
+          "DOMAIN,emoss.eeew.eu.org",
+          "DOMAIN,play.ccisp.eu.org",
+          "DOMAIN,us.aemby.de",
+          "DOMAIN-SUFFIX,111449.xyz",
+          "DOMAIN-SUFFIX,chapanda.site",
+          "DOMAIN-SUFFIX,eplayerx.com",
+          "DOMAIN-SUFFIX,hohai.eu.org",
+          "DOMAIN-SUFFIX,vegatela.com"
+        ],
+        "removed": [
+          "DOMAIN,emby-npo.hohai.eu.org",
+          "DOMAIN,emby.111449.xyz",
+          "DOMAIN,emby.hohai.eu.org"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
