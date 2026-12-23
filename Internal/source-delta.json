@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-23T04:48:32.453Z",
+  "generatedAt": "2026-12-23T12:05:40.132Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8778243636"
+    "receiptId": "8781059039"
   },
   "policy": {
     "sampleLimit": 20,
@@ -191,7 +191,7 @@
       "status": "compared",
       "currentConditionCount": 235,
       "baselineConditionCount": 235,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -272,7 +272,7 @@
       "status": "compared",
       "currentConditionCount": 25,
       "baselineConditionCount": 25,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -839,7 +839,7 @@
       "status": "compared",
       "currentConditionCount": 57,
       "baselineConditionCount": 57,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -1228,77 +1228,196 @@
       "rulesetId": "china_ip_ipv6",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 1310,
+      "currentConditionCount": 1293,
       "baselineConditionCount": 1310,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1310,
+          "semanticChanged": true,
+          "currentConditionCount": 1293,
           "baselineConditionCount": 1310,
-          "added": 0,
-          "removed": 0,
+          "added": 2,
+          "removed": 19,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "IP-CIDR6,240a:a400::/22",
+              "IP-CIDR6,240a:aa00::/23"
+            ],
+            "removed": [
+              "IP-CIDR6,240a:a400::/23",
+              "IP-CIDR6,240a:a600::/25",
+              "IP-CIDR6,240a:a680::/26",
+              "IP-CIDR6,240a:a6c0::/28",
+              "IP-CIDR6,240a:a6d1::/32",
+              "IP-CIDR6,240a:a6d2::/31",
+              "IP-CIDR6,240a:a6d4::/30",
+              "IP-CIDR6,240a:a6d8::/29",
+              "IP-CIDR6,240a:a6e0::/27",
+              "IP-CIDR6,240a:a700::/24",
+              "IP-CIDR6,240a:aa00::/26",
+              "IP-CIDR6,240a:aa40::/27",
+              "IP-CIDR6,240a:aa60::/29",
+              "IP-CIDR6,240a:aa68::/32",
+              "IP-CIDR6,240a:aa6a::/31",
+              "IP-CIDR6,240a:aa6c::/30",
+              "IP-CIDR6,240a:aa70::/28",
+              "IP-CIDR6,240a:aa80::/25",
+              "IP-CIDR6,240a:ab00::/24"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1310,
+          "semanticChanged": true,
+          "currentConditionCount": 1293,
           "baselineConditionCount": 1310,
-          "added": 0,
-          "removed": 0,
+          "added": 2,
+          "removed": 19,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "IP-CIDR6,240a:a400::/22",
+              "IP-CIDR6,240a:aa00::/23"
+            ],
+            "removed": [
+              "IP-CIDR6,240a:a400::/23",
+              "IP-CIDR6,240a:a600::/25",
+              "IP-CIDR6,240a:a680::/26",
+              "IP-CIDR6,240a:a6c0::/28",
+              "IP-CIDR6,240a:a6d1::/32",
+              "IP-CIDR6,240a:a6d2::/31",
+              "IP-CIDR6,240a:a6d4::/30",
+              "IP-CIDR6,240a:a6d8::/29",
+              "IP-CIDR6,240a:a6e0::/27",
+              "IP-CIDR6,240a:a700::/24",
+              "IP-CIDR6,240a:aa00::/26",
+              "IP-CIDR6,240a:aa40::/27",
+              "IP-CIDR6,240a:aa60::/29",
+              "IP-CIDR6,240a:aa68::/32",
+              "IP-CIDR6,240a:aa6a::/31",
+              "IP-CIDR6,240a:aa6c::/30",
+              "IP-CIDR6,240a:aa70::/28",
+              "IP-CIDR6,240a:aa80::/25",
+              "IP-CIDR6,240a:ab00::/24"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1310,
+          "semanticChanged": true,
+          "currentConditionCount": 1293,
           "baselineConditionCount": 1310,
-          "added": 0,
-          "removed": 0,
+          "added": 2,
+          "removed": 19,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "ip_cidr:240a:a400::/22",
+              "ip_cidr:240a:aa00::/23"
+            ],
+            "removed": [
+              "ip_cidr:240a:a400::/23",
+              "ip_cidr:240a:a600::/25",
+              "ip_cidr:240a:a680::/26",
+              "ip_cidr:240a:a6c0::/28",
+              "ip_cidr:240a:a6d1::/32",
+              "ip_cidr:240a:a6d2::/31",
+              "ip_cidr:240a:a6d4::/30",
+              "ip_cidr:240a:a6d8::/29",
+              "ip_cidr:240a:a6e0::/27",
+              "ip_cidr:240a:a700::/24",
+              "ip_cidr:240a:aa00::/26",
+              "ip_cidr:240a:aa40::/27",
+              "ip_cidr:240a:aa60::/29",
+              "ip_cidr:240a:aa68::/32",
+              "ip_cidr:240a:aa6a::/31",
+              "ip_cidr:240a:aa6c::/30",
+              "ip_cidr:240a:aa70::/28",
+              "ip_cidr:240a:aa80::/25",
+              "ip_cidr:240a:ab00::/24"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1310,
+          "semanticChanged": true,
+          "currentConditionCount": 1293,
           "baselineConditionCount": 1310,
-          "added": 0,
-          "removed": 0,
+          "added": 2,
+          "removed": 19,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "IP-CIDR6,240a:a400::/22",
+              "IP-CIDR6,240a:aa00::/23"
+            ],
+            "removed": [
+              "IP-CIDR6,240a:a400::/23",
+              "IP-CIDR6,240a:a600::/25",
+              "IP-CIDR6,240a:a680::/26",
+              "IP-CIDR6,240a:a6c0::/28",
+              "IP-CIDR6,240a:a6d1::/32",
+              "IP-CIDR6,240a:a6d2::/31",
+              "IP-CIDR6,240a:a6d4::/30",
+              "IP-CIDR6,240a:a6d8::/29",
+              "IP-CIDR6,240a:a6e0::/27",
+              "IP-CIDR6,240a:a700::/24",
+              "IP-CIDR6,240a:aa00::/26",
+              "IP-CIDR6,240a:aa40::/27",
+              "IP-CIDR6,240a:aa60::/29",
+              "IP-CIDR6,240a:aa68::/32",
+              "IP-CIDR6,240a:aa6a::/31",
+              "IP-CIDR6,240a:aa6c::/30",
+              "IP-CIDR6,240a:aa70::/28",
+              "IP-CIDR6,240a:aa80::/25",
+              "IP-CIDR6,240a:ab00::/24"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 2,
+      "removed": 19,
+      "changeRatio": 0.016031,
+      "addedByType": {
+        "IP-CIDR6": 2
+      },
+      "removedByType": {
+        "IP-CIDR6": 19
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "IP-CIDR6,240a:a400::/22",
+          "IP-CIDR6,240a:aa00::/23"
+        ],
+        "removed": [
+          "IP-CIDR6,240a:a400::/23",
+          "IP-CIDR6,240a:a600::/25",
+          "IP-CIDR6,240a:a680::/26",
+          "IP-CIDR6,240a:a6c0::/28",
+          "IP-CIDR6,240a:a6d1::/32",
+          "IP-CIDR6,240a:a6d2::/31",
+          "IP-CIDR6,240a:a6d4::/30",
+          "IP-CIDR6,240a:a6d8::/29",
+          "IP-CIDR6,240a:a6e0::/27",
+          "IP-CIDR6,240a:a700::/24",
+          "IP-CIDR6,240a:aa00::/26",
+          "IP-CIDR6,240a:aa40::/27",
+          "IP-CIDR6,240a:aa60::/29",
+          "IP-CIDR6,240a:aa68::/32",
+          "IP-CIDR6,240a:aa6a::/31",
+          "IP-CIDR6,240a:aa6c::/30",
+          "IP-CIDR6,240a:aa70::/28",
+          "IP-CIDR6,240a:aa80::/25",
+          "IP-CIDR6,240a:ab00::/24"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -1591,23 +1710,27 @@
       "rulesetId": "domestic",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 880,
+      "currentConditionCount": 883,
       "baselineConditionCount": 880,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 877,
+          "semanticChanged": true,
+          "currentConditionCount": 880,
           "baselineConditionCount": 877,
-          "added": 0,
+          "added": 3,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,71edge.com",
+              "DOMAIN-SUFFIX,71edge.net",
+              "DOMAIN-SUFFIX,wxlivecdn.com"
+            ],
             "removed": []
           }
         },
@@ -1615,13 +1738,17 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 879,
+          "semanticChanged": true,
+          "currentConditionCount": 882,
           "baselineConditionCount": 879,
-          "added": 0,
+          "added": 3,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,71edge.com",
+              "DOMAIN-SUFFIX,71edge.net",
+              "DOMAIN-SUFFIX,wxlivecdn.com"
+            ],
             "removed": []
           }
         },
@@ -1629,13 +1756,17 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 877,
+          "semanticChanged": true,
+          "currentConditionCount": 880,
           "baselineConditionCount": 877,
-          "added": 0,
+          "added": 3,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "domain_suffix:71edge.com",
+              "domain_suffix:71edge.net",
+              "domain_suffix:wxlivecdn.com"
+            ],
             "removed": []
           }
         },
@@ -1643,24 +1774,34 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 880,
+          "semanticChanged": true,
+          "currentConditionCount": 883,
           "baselineConditionCount": 880,
-          "added": 0,
+          "added": 3,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,71edge.com",
+              "DOMAIN-SUFFIX,71edge.net",
+              "DOMAIN-SUFFIX,wxlivecdn.com"
+            ],
             "removed": []
           }
         }
       ],
-      "added": 0,
+      "added": 3,
       "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
+      "changeRatio": 0.003409,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 3
+      },
       "removedByType": {},
       "samples": {
-        "added": [],
+        "added": [
+          "DOMAIN-SUFFIX,71edge.com",
+          "DOMAIN-SUFFIX,71edge.net",
+          "DOMAIN-SUFFIX,wxlivecdn.com"
+        ],
         "removed": []
       },
       "sourcesAdded": [],
@@ -1674,75 +1815,99 @@
       "status": "compared",
       "currentConditionCount": 46,
       "baselineConditionCount": 46,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
+          "semanticChanged": true,
           "currentConditionCount": 46,
           "baselineConditionCount": 46,
-          "added": 0,
-          "removed": 0,
+          "added": 1,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,npmmirror.com"
+            ],
+            "removed": [
+              "DOMAIN,registry.npmmirror.com"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
+          "semanticChanged": true,
           "currentConditionCount": 45,
           "baselineConditionCount": 45,
-          "added": 0,
-          "removed": 0,
+          "added": 1,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,npmmirror.com"
+            ],
+            "removed": [
+              "DOMAIN,registry.npmmirror.com"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
+          "semanticChanged": true,
           "currentConditionCount": 46,
           "baselineConditionCount": 46,
-          "added": 0,
-          "removed": 0,
+          "added": 1,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "domain_suffix:npmmirror.com"
+            ],
+            "removed": [
+              "domain:registry.npmmirror.com"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
+          "semanticChanged": true,
           "currentConditionCount": 46,
           "baselineConditionCount": 46,
-          "added": 0,
-          "removed": 0,
+          "added": 1,
+          "removed": 1,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,npmmirror.com"
+            ],
+            "removed": [
+              "DOMAIN,registry.npmmirror.com"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 1,
+      "removed": 1,
+      "changeRatio": 0.043478,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 1
+      },
+      "removedByType": {
+        "DOMAIN": 1
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN-SUFFIX,npmmirror.com"
+        ],
+        "removed": [
+          "DOMAIN,registry.npmmirror.com"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -1997,24 +2162,22 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 265,
-      "baselineConditionCount": 264,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 265,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 265,
-          "baselineConditionCount": 264,
-          "added": 1,
+          "baselineConditionCount": 265,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,louyumingdeshizhu.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -2022,15 +2185,13 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 265,
-          "baselineConditionCount": 264,
-          "added": 1,
+          "baselineConditionCount": 265,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,louyumingdeshizhu.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -2038,15 +2199,13 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 265,
-          "baselineConditionCount": 264,
-          "added": 1,
+          "baselineConditionCount": 265,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "domain_suffix:louyumingdeshizhu.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -2054,30 +2213,24 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 265,
-          "baselineConditionCount": 264,
-          "added": 1,
+          "baselineConditionCount": 265,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,louyumingdeshizhu.com"
-            ],
+            "added": [],
             "removed": []
           }
         }
       ],
-      "added": 1,
+      "added": 0,
       "removed": 0,
-      "changeRatio": 0.003788,
-      "addedByType": {
-        "DOMAIN-SUFFIX": 1
-      },
+      "changeRatio": 0,
+      "addedByType": {},
       "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN-SUFFIX,louyumingdeshizhu.com"
-        ],
+        "added": [],
         "removed": []
       },
       "sourcesAdded": [],
@@ -2172,7 +2325,7 @@
       "status": "compared",
       "currentConditionCount": 60,
       "baselineConditionCount": 60,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -2415,7 +2568,7 @@
       "status": "compared",
       "currentConditionCount": 1248,
       "baselineConditionCount": 1248,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -3628,77 +3781,291 @@
       "rulesetId": "reject",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 153444,
+      "currentConditionCount": 153262,
       "baselineConditionCount": 153444,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 153441,
+          "semanticChanged": true,
+          "currentConditionCount": 153259,
           "baselineConditionCount": 153441,
-          "added": 0,
-          "removed": 0,
+          "added": 291,
+          "removed": 473,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,049bv1hdzn.com",
+              "DOMAIN-SUFFIX,0hqq3dnjf.com",
+              "DOMAIN-SUFFIX,1bm3n8sld.de",
+              "DOMAIN-SUFFIX,1hul7zez7bq1box653.cfd",
+              "DOMAIN-SUFFIX,4j7mf4mmx.com",
+              "DOMAIN-SUFFIX,4ylb5rnhxjp6t197.rest",
+              "DOMAIN-SUFFIX,5cnyo7i.xnboo8l32flmyyzo.cfd",
+              "DOMAIN-SUFFIX,7nb71ub2xi.com",
+              "DOMAIN-SUFFIX,7w7kditsz.com",
+              "DOMAIN-SUFFIX,864feb57ruary.com",
+              "DOMAIN-SUFFIX,a.enbres.xyz",
+              "DOMAIN-SUFFIX,aaaaaco.com",
+              "DOMAIN-SUFFIX,abacasloessal.click",
+              "DOMAIN-SUFFIX,abcd.zle.com",
+              "DOMAIN-SUFFIX,abductkhatri.rest",
+              "DOMAIN-SUFFIX,ablebarn.com",
+              "DOMAIN-SUFFIX,acornharbor.me",
+              "DOMAIN-SUFFIX,acrylshoppes.click",
+              "DOMAIN-SUFFIX,acutessima.com",
+              "DOMAIN-SUFFIX,adlbnbntyyvvti.com"
+            ],
+            "removed": [
+              "DOMAIN-SUFFIX,00c8741ed3.com",
+              "DOMAIN-SUFFIX,0bb8jytek.com",
+              "DOMAIN-SUFFIX,0fae9be8f1.com",
+              "DOMAIN-SUFFIX,0h9yewgei.com",
+              "DOMAIN-SUFFIX,0oi1ej7mo.com",
+              "DOMAIN-SUFFIX,104i5bbzs.com",
+              "DOMAIN-SUFFIX,121xpp689.com",
+              "DOMAIN-SUFFIX,1mb71rr5oo.com",
+              "DOMAIN-SUFFIX,1qkssfop4l.com",
+              "DOMAIN-SUFFIX,202xs.com",
+              "DOMAIN-SUFFIX,21ojgpuwg6.com",
+              "DOMAIN-SUFFIX,2kbmdtlgme.com",
+              "DOMAIN-SUFFIX,2omfz9ygz2.com",
+              "DOMAIN-SUFFIX,2orln75bry.com",
+              "DOMAIN-SUFFIX,2r1jqii2c.com",
+              "DOMAIN-SUFFIX,303marketplace.com",
+              "DOMAIN-SUFFIX,3k2frl8r79.com",
+              "DOMAIN-SUFFIX,49ioqq6kt.com",
+              "DOMAIN-SUFFIX,4h87y9pc59.com",
+              "DOMAIN-SUFFIX,4v9oc84lv4p8lpt.cfd"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 153429,
+          "semanticChanged": true,
+          "currentConditionCount": 153247,
           "baselineConditionCount": 153429,
-          "added": 0,
-          "removed": 0,
+          "added": 291,
+          "removed": 473,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,049bv1hdzn.com",
+              "DOMAIN-SUFFIX,0hqq3dnjf.com",
+              "DOMAIN-SUFFIX,1bm3n8sld.de",
+              "DOMAIN-SUFFIX,1hul7zez7bq1box653.cfd",
+              "DOMAIN-SUFFIX,4j7mf4mmx.com",
+              "DOMAIN-SUFFIX,4ylb5rnhxjp6t197.rest",
+              "DOMAIN-SUFFIX,5cnyo7i.xnboo8l32flmyyzo.cfd",
+              "DOMAIN-SUFFIX,7nb71ub2xi.com",
+              "DOMAIN-SUFFIX,7w7kditsz.com",
+              "DOMAIN-SUFFIX,864feb57ruary.com",
+              "DOMAIN-SUFFIX,a.enbres.xyz",
+              "DOMAIN-SUFFIX,aaaaaco.com",
+              "DOMAIN-SUFFIX,abacasloessal.click",
+              "DOMAIN-SUFFIX,abcd.zle.com",
+              "DOMAIN-SUFFIX,abductkhatri.rest",
+              "DOMAIN-SUFFIX,ablebarn.com",
+              "DOMAIN-SUFFIX,acornharbor.me",
+              "DOMAIN-SUFFIX,acrylshoppes.click",
+              "DOMAIN-SUFFIX,acutessima.com",
+              "DOMAIN-SUFFIX,adlbnbntyyvvti.com"
+            ],
+            "removed": [
+              "DOMAIN-SUFFIX,00c8741ed3.com",
+              "DOMAIN-SUFFIX,0bb8jytek.com",
+              "DOMAIN-SUFFIX,0fae9be8f1.com",
+              "DOMAIN-SUFFIX,0h9yewgei.com",
+              "DOMAIN-SUFFIX,0oi1ej7mo.com",
+              "DOMAIN-SUFFIX,104i5bbzs.com",
+              "DOMAIN-SUFFIX,121xpp689.com",
+              "DOMAIN-SUFFIX,1mb71rr5oo.com",
+              "DOMAIN-SUFFIX,1qkssfop4l.com",
+              "DOMAIN-SUFFIX,202xs.com",
+              "DOMAIN-SUFFIX,21ojgpuwg6.com",
+              "DOMAIN-SUFFIX,2kbmdtlgme.com",
+              "DOMAIN-SUFFIX,2omfz9ygz2.com",
+              "DOMAIN-SUFFIX,2orln75bry.com",
+              "DOMAIN-SUFFIX,2r1jqii2c.com",
+              "DOMAIN-SUFFIX,303marketplace.com",
+              "DOMAIN-SUFFIX,3k2frl8r79.com",
+              "DOMAIN-SUFFIX,49ioqq6kt.com",
+              "DOMAIN-SUFFIX,4h87y9pc59.com",
+              "DOMAIN-SUFFIX,4v9oc84lv4p8lpt.cfd"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 153426,
+          "semanticChanged": true,
+          "currentConditionCount": 153244,
           "baselineConditionCount": 153426,
-          "added": 0,
-          "removed": 0,
+          "added": 291,
+          "removed": 473,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "domain_suffix:049bv1hdzn.com",
+              "domain_suffix:0hqq3dnjf.com",
+              "domain_suffix:1bm3n8sld.de",
+              "domain_suffix:1hul7zez7bq1box653.cfd",
+              "domain_suffix:4j7mf4mmx.com",
+              "domain_suffix:4ylb5rnhxjp6t197.rest",
+              "domain_suffix:5cnyo7i.xnboo8l32flmyyzo.cfd",
+              "domain_suffix:7nb71ub2xi.com",
+              "domain_suffix:7w7kditsz.com",
+              "domain_suffix:864feb57ruary.com",
+              "domain_suffix:a.enbres.xyz",
+              "domain_suffix:aaaaaco.com",
+              "domain_suffix:abacasloessal.click",
+              "domain_suffix:abcd.zle.com",
+              "domain_suffix:abductkhatri.rest",
+              "domain_suffix:ablebarn.com",
+              "domain_suffix:acornharbor.me",
+              "domain_suffix:acrylshoppes.click",
+              "domain_suffix:acutessima.com",
+              "domain_suffix:adlbnbntyyvvti.com"
+            ],
+            "removed": [
+              "domain_suffix:00c8741ed3.com",
+              "domain_suffix:0bb8jytek.com",
+              "domain_suffix:0fae9be8f1.com",
+              "domain_suffix:0h9yewgei.com",
+              "domain_suffix:0oi1ej7mo.com",
+              "domain_suffix:104i5bbzs.com",
+              "domain_suffix:121xpp689.com",
+              "domain_suffix:1mb71rr5oo.com",
+              "domain_suffix:1qkssfop4l.com",
+              "domain_suffix:202xs.com",
+              "domain_suffix:21ojgpuwg6.com",
+              "domain_suffix:2kbmdtlgme.com",
+              "domain_suffix:2omfz9ygz2.com",
+              "domain_suffix:2orln75bry.com",
+              "domain_suffix:2r1jqii2c.com",
+              "domain_suffix:303marketplace.com",
+              "domain_suffix:3k2frl8r79.com",
+              "domain_suffix:49ioqq6kt.com",
+              "domain_suffix:4h87y9pc59.com",
+              "domain_suffix:4v9oc84lv4p8lpt.cfd"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 153444,
+          "semanticChanged": true,
+          "currentConditionCount": 153262,
           "baselineConditionCount": 153444,
-          "added": 0,
-          "removed": 0,
+          "added": 291,
+          "removed": 473,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,049bv1hdzn.com",
+              "DOMAIN-SUFFIX,0hqq3dnjf.com",
+              "DOMAIN-SUFFIX,1bm3n8sld.de",
+              "DOMAIN-SUFFIX,1hul7zez7bq1box653.cfd",
+              "DOMAIN-SUFFIX,4j7mf4mmx.com",
+              "DOMAIN-SUFFIX,4ylb5rnhxjp6t197.rest",
+              "DOMAIN-SUFFIX,5cnyo7i.xnboo8l32flmyyzo.cfd",
+              "DOMAIN-SUFFIX,7nb71ub2xi.com",
+              "DOMAIN-SUFFIX,7w7kditsz.com",
+              "DOMAIN-SUFFIX,864feb57ruary.com",
+              "DOMAIN-SUFFIX,a.enbres.xyz",
+              "DOMAIN-SUFFIX,aaaaaco.com",
+              "DOMAIN-SUFFIX,abacasloessal.click",
+              "DOMAIN-SUFFIX,abcd.zle.com",
+              "DOMAIN-SUFFIX,abductkhatri.rest",
+              "DOMAIN-SUFFIX,ablebarn.com",
+              "DOMAIN-SUFFIX,acornharbor.me",
+              "DOMAIN-SUFFIX,acrylshoppes.click",
+              "DOMAIN-SUFFIX,acutessima.com",
+              "DOMAIN-SUFFIX,adlbnbntyyvvti.com"
+            ],
+            "removed": [
+              "DOMAIN-SUFFIX,00c8741ed3.com",
+              "DOMAIN-SUFFIX,0bb8jytek.com",
+              "DOMAIN-SUFFIX,0fae9be8f1.com",
+              "DOMAIN-SUFFIX,0h9yewgei.com",
+              "DOMAIN-SUFFIX,0oi1ej7mo.com",
+              "DOMAIN-SUFFIX,104i5bbzs.com",
+              "DOMAIN-SUFFIX,121xpp689.com",
+              "DOMAIN-SUFFIX,1mb71rr5oo.com",
+              "DOMAIN-SUFFIX,1qkssfop4l.com",
+              "DOMAIN-SUFFIX,202xs.com",
+              "DOMAIN-SUFFIX,21ojgpuwg6.com",
+              "DOMAIN-SUFFIX,2kbmdtlgme.com",
+              "DOMAIN-SUFFIX,2omfz9ygz2.com",
+              "DOMAIN-SUFFIX,2orln75bry.com",
+              "DOMAIN-SUFFIX,2r1jqii2c.com",
+              "DOMAIN-SUFFIX,303marketplace.com",
+              "DOMAIN-SUFFIX,3k2frl8r79.com",
+              "DOMAIN-SUFFIX,49ioqq6kt.com",
+              "DOMAIN-SUFFIX,4h87y9pc59.com",
+              "DOMAIN-SUFFIX,4v9oc84lv4p8lpt.cfd"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 291,
+      "removed": 473,
+      "changeRatio": 0.004979,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 291
+      },
+      "removedByType": {
+        "DOMAIN-SUFFIX": 473
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN-SUFFIX,049bv1hdzn.com",
+          "DOMAIN-SUFFIX,0hqq3dnjf.com",
+          "DOMAIN-SUFFIX,1bm3n8sld.de",
+          "DOMAIN-SUFFIX,1hul7zez7bq1box653.cfd",
+          "DOMAIN-SUFFIX,4j7mf4mmx.com",
+          "DOMAIN-SUFFIX,4ylb5rnhxjp6t197.rest",
+          "DOMAIN-SUFFIX,5cnyo7i.xnboo8l32flmyyzo.cfd",
+          "DOMAIN-SUFFIX,7nb71ub2xi.com",
+          "DOMAIN-SUFFIX,7w7kditsz.com",
+          "DOMAIN-SUFFIX,864feb57ruary.com",
+          "DOMAIN-SUFFIX,a.enbres.xyz",
+          "DOMAIN-SUFFIX,aaaaaco.com",
+          "DOMAIN-SUFFIX,abacasloessal.click",
+          "DOMAIN-SUFFIX,abcd.zle.com",
+          "DOMAIN-SUFFIX,abductkhatri.rest",
+          "DOMAIN-SUFFIX,ablebarn.com",
+          "DOMAIN-SUFFIX,acornharbor.me",
+          "DOMAIN-SUFFIX,acrylshoppes.click",
+          "DOMAIN-SUFFIX,acutessima.com",
+          "DOMAIN-SUFFIX,adlbnbntyyvvti.com"
+        ],
+        "removed": [
+          "DOMAIN-SUFFIX,00c8741ed3.com",
+          "DOMAIN-SUFFIX,0bb8jytek.com",
+          "DOMAIN-SUFFIX,0fae9be8f1.com",
+          "DOMAIN-SUFFIX,0h9yewgei.com",
+          "DOMAIN-SUFFIX,0oi1ej7mo.com",
+          "DOMAIN-SUFFIX,104i5bbzs.com",
+          "DOMAIN-SUFFIX,121xpp689.com",
+          "DOMAIN-SUFFIX,1mb71rr5oo.com",
+          "DOMAIN-SUFFIX,1qkssfop4l.com",
+          "DOMAIN-SUFFIX,202xs.com",
+          "DOMAIN-SUFFIX,21ojgpuwg6.com",
+          "DOMAIN-SUFFIX,2kbmdtlgme.com",
+          "DOMAIN-SUFFIX,2omfz9ygz2.com",
+          "DOMAIN-SUFFIX,2orln75bry.com",
+          "DOMAIN-SUFFIX,2r1jqii2c.com",
+          "DOMAIN-SUFFIX,303marketplace.com",
+          "DOMAIN-SUFFIX,3k2frl8r79.com",
+          "DOMAIN-SUFFIX,49ioqq6kt.com",
+          "DOMAIN-SUFFIX,4h87y9pc59.com",
+          "DOMAIN-SUFFIX,4v9oc84lv4p8lpt.cfd"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3709,77 +4076,291 @@
       "rulesetId": "reject_extra",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 364884,
+      "currentConditionCount": 365141,
       "baselineConditionCount": 364884,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 364884,
+          "semanticChanged": true,
+          "currentConditionCount": 365141,
           "baselineConditionCount": 364884,
-          "added": 0,
-          "removed": 0,
+          "added": 947,
+          "removed": 690,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,00c8741ed3.com",
+              "DOMAIN-SUFFIX,0fae9be8f1.com",
+              "DOMAIN-SUFFIX,1010f-302.forum",
+              "DOMAIN-SUFFIX,198-macros.com",
+              "DOMAIN-SUFFIX,1traderclub.com",
+              "DOMAIN-SUFFIX,2026gouji02.oss-cn-hongkong.aliyuncs.com",
+              "DOMAIN-SUFFIX,22qq-client.com",
+              "DOMAIN-SUFFIX,22qqclient.com",
+              "DOMAIN-SUFFIX,26usdm.oss-cn-beijing.aliyuncs.com",
+              "DOMAIN-SUFFIX,2ac8fe.simgntomatndustroboticor-brantcqur8472910363.org",
+              "DOMAIN-SUFFIX,2orln75bry.com",
+              "DOMAIN-SUFFIX,303marketplace.com",
+              "DOMAIN-SUFFIX,320120g-g409d2.buzz",
+              "DOMAIN-SUFFIX,43998r239.forum",
+              "DOMAIN-SUFFIX,4v9oc84lv4p8lpt.cfd",
+              "DOMAIN-SUFFIX,570657a8d8.com",
+              "DOMAIN-SUFFIX,7cbb97f2a8.com",
+              "DOMAIN-SUFFIX,87lf0f5rezerwacja4vb.shop",
+              "DOMAIN-SUFFIX,8zyw4o9hwxbm8v.cfd",
+              "DOMAIN-SUFFIX,aajha.com"
+            ],
+            "removed": [
+              "DOMAIN-SUFFIX,049bv1hdzn.com",
+              "DOMAIN-SUFFIX,0hqq3dnjf.com",
+              "DOMAIN-SUFFIX,1231823812giri.lol",
+              "DOMAIN-SUFFIX,1239812ht.baby",
+              "DOMAIN-SUFFIX,12937.shop",
+              "DOMAIN-SUFFIX,14-0-204-188.static.pccw-hkt.com",
+              "DOMAIN-SUFFIX,1bm3n8sld.de",
+              "DOMAIN-SUFFIX,2548792.cfd",
+              "DOMAIN-SUFFIX,2gc26yhw.skin",
+              "DOMAIN-SUFFIX,328129goi48.xyz",
+              "DOMAIN-SUFFIX,348239h.lol",
+              "DOMAIN-SUFFIX,43i12984h457.baby",
+              "DOMAIN-SUFFIX,493492300h9.shop",
+              "DOMAIN-SUFFIX,4j7mf4mmx.com",
+              "DOMAIN-SUFFIX,5232g23.shop",
+              "DOMAIN-SUFFIX,544383.sbs",
+              "DOMAIN-SUFFIX,5493834.shop",
+              "DOMAIN-SUFFIX,5o2r6yw.skin",
+              "DOMAIN-SUFFIX,6210warmmist.com",
+              "DOMAIN-SUFFIX,7418541.cfd"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 364884,
+          "semanticChanged": true,
+          "currentConditionCount": 365141,
           "baselineConditionCount": 364884,
-          "added": 0,
-          "removed": 0,
+          "added": 947,
+          "removed": 690,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,00c8741ed3.com",
+              "DOMAIN-SUFFIX,0fae9be8f1.com",
+              "DOMAIN-SUFFIX,1010f-302.forum",
+              "DOMAIN-SUFFIX,198-macros.com",
+              "DOMAIN-SUFFIX,1traderclub.com",
+              "DOMAIN-SUFFIX,2026gouji02.oss-cn-hongkong.aliyuncs.com",
+              "DOMAIN-SUFFIX,22qq-client.com",
+              "DOMAIN-SUFFIX,22qqclient.com",
+              "DOMAIN-SUFFIX,26usdm.oss-cn-beijing.aliyuncs.com",
+              "DOMAIN-SUFFIX,2ac8fe.simgntomatndustroboticor-brantcqur8472910363.org",
+              "DOMAIN-SUFFIX,2orln75bry.com",
+              "DOMAIN-SUFFIX,303marketplace.com",
+              "DOMAIN-SUFFIX,320120g-g409d2.buzz",
+              "DOMAIN-SUFFIX,43998r239.forum",
+              "DOMAIN-SUFFIX,4v9oc84lv4p8lpt.cfd",
+              "DOMAIN-SUFFIX,570657a8d8.com",
+              "DOMAIN-SUFFIX,7cbb97f2a8.com",
+              "DOMAIN-SUFFIX,87lf0f5rezerwacja4vb.shop",
+              "DOMAIN-SUFFIX,8zyw4o9hwxbm8v.cfd",
+              "DOMAIN-SUFFIX,aajha.com"
+            ],
+            "removed": [
+              "DOMAIN-SUFFIX,049bv1hdzn.com",
+              "DOMAIN-SUFFIX,0hqq3dnjf.com",
+              "DOMAIN-SUFFIX,1231823812giri.lol",
+              "DOMAIN-SUFFIX,1239812ht.baby",
+              "DOMAIN-SUFFIX,12937.shop",
+              "DOMAIN-SUFFIX,14-0-204-188.static.pccw-hkt.com",
+              "DOMAIN-SUFFIX,1bm3n8sld.de",
+              "DOMAIN-SUFFIX,2548792.cfd",
+              "DOMAIN-SUFFIX,2gc26yhw.skin",
+              "DOMAIN-SUFFIX,328129goi48.xyz",
+              "DOMAIN-SUFFIX,348239h.lol",
+              "DOMAIN-SUFFIX,43i12984h457.baby",
+              "DOMAIN-SUFFIX,493492300h9.shop",
+              "DOMAIN-SUFFIX,4j7mf4mmx.com",
+              "DOMAIN-SUFFIX,5232g23.shop",
+              "DOMAIN-SUFFIX,544383.sbs",
+              "DOMAIN-SUFFIX,5493834.shop",
+              "DOMAIN-SUFFIX,5o2r6yw.skin",
+              "DOMAIN-SUFFIX,6210warmmist.com",
+              "DOMAIN-SUFFIX,7418541.cfd"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 364884,
+          "semanticChanged": true,
+          "currentConditionCount": 365141,
           "baselineConditionCount": 364884,
-          "added": 0,
-          "removed": 0,
+          "added": 947,
+          "removed": 690,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "domain_suffix:00c8741ed3.com",
+              "domain_suffix:0fae9be8f1.com",
+              "domain_suffix:1010f-302.forum",
+              "domain_suffix:198-macros.com",
+              "domain_suffix:1traderclub.com",
+              "domain_suffix:2026gouji02.oss-cn-hongkong.aliyuncs.com",
+              "domain_suffix:22qq-client.com",
+              "domain_suffix:22qqclient.com",
+              "domain_suffix:26usdm.oss-cn-beijing.aliyuncs.com",
+              "domain_suffix:2ac8fe.simgntomatndustroboticor-brantcqur8472910363.org",
+              "domain_suffix:2orln75bry.com",
+              "domain_suffix:303marketplace.com",
+              "domain_suffix:320120g-g409d2.buzz",
+              "domain_suffix:43998r239.forum",
+              "domain_suffix:4v9oc84lv4p8lpt.cfd",
+              "domain_suffix:570657a8d8.com",
+              "domain_suffix:7cbb97f2a8.com",
+              "domain_suffix:87lf0f5rezerwacja4vb.shop",
+              "domain_suffix:8zyw4o9hwxbm8v.cfd",
+              "domain_suffix:aajha.com"
+            ],
+            "removed": [
+              "domain_suffix:049bv1hdzn.com",
+              "domain_suffix:0hqq3dnjf.com",
+              "domain_suffix:1231823812giri.lol",
+              "domain_suffix:1239812ht.baby",
+              "domain_suffix:12937.shop",
+              "domain_suffix:14-0-204-188.static.pccw-hkt.com",
+              "domain_suffix:1bm3n8sld.de",
+              "domain_suffix:2548792.cfd",
+              "domain_suffix:2gc26yhw.skin",
+              "domain_suffix:328129goi48.xyz",
+              "domain_suffix:348239h.lol",
+              "domain_suffix:43i12984h457.baby",
+              "domain_suffix:493492300h9.shop",
+              "domain_suffix:4j7mf4mmx.com",
+              "domain_suffix:5232g23.shop",
+              "domain_suffix:544383.sbs",
+              "domain_suffix:5493834.shop",
+              "domain_suffix:5o2r6yw.skin",
+              "domain_suffix:6210warmmist.com",
+              "domain_suffix:7418541.cfd"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 364884,
+          "semanticChanged": true,
+          "currentConditionCount": 365141,
           "baselineConditionCount": 364884,
-          "added": 0,
-          "removed": 0,
+          "added": 947,
+          "removed": 690,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,00c8741ed3.com",
+              "DOMAIN-SUFFIX,0fae9be8f1.com",
+              "DOMAIN-SUFFIX,1010f-302.forum",
+              "DOMAIN-SUFFIX,198-macros.com",
+              "DOMAIN-SUFFIX,1traderclub.com",
+              "DOMAIN-SUFFIX,2026gouji02.oss-cn-hongkong.aliyuncs.com",
+              "DOMAIN-SUFFIX,22qq-client.com",
+              "DOMAIN-SUFFIX,22qqclient.com",
+              "DOMAIN-SUFFIX,26usdm.oss-cn-beijing.aliyuncs.com",
+              "DOMAIN-SUFFIX,2ac8fe.simgntomatndustroboticor-brantcqur8472910363.org",
+              "DOMAIN-SUFFIX,2orln75bry.com",
+              "DOMAIN-SUFFIX,303marketplace.com",
+              "DOMAIN-SUFFIX,320120g-g409d2.buzz",
+              "DOMAIN-SUFFIX,43998r239.forum",
+              "DOMAIN-SUFFIX,4v9oc84lv4p8lpt.cfd",
+              "DOMAIN-SUFFIX,570657a8d8.com",
+              "DOMAIN-SUFFIX,7cbb97f2a8.com",
+              "DOMAIN-SUFFIX,87lf0f5rezerwacja4vb.shop",
+              "DOMAIN-SUFFIX,8zyw4o9hwxbm8v.cfd",
+              "DOMAIN-SUFFIX,aajha.com"
+            ],
+            "removed": [
+              "DOMAIN-SUFFIX,049bv1hdzn.com",
+              "DOMAIN-SUFFIX,0hqq3dnjf.com",
+              "DOMAIN-SUFFIX,1231823812giri.lol",
+              "DOMAIN-SUFFIX,1239812ht.baby",
+              "DOMAIN-SUFFIX,12937.shop",
+              "DOMAIN-SUFFIX,14-0-204-188.static.pccw-hkt.com",
+              "DOMAIN-SUFFIX,1bm3n8sld.de",
+              "DOMAIN-SUFFIX,2548792.cfd",
+              "DOMAIN-SUFFIX,2gc26yhw.skin",
+              "DOMAIN-SUFFIX,328129goi48.xyz",
+              "DOMAIN-SUFFIX,348239h.lol",
+              "DOMAIN-SUFFIX,43i12984h457.baby",
+              "DOMAIN-SUFFIX,493492300h9.shop",
+              "DOMAIN-SUFFIX,4j7mf4mmx.com",
+              "DOMAIN-SUFFIX,5232g23.shop",
+              "DOMAIN-SUFFIX,544383.sbs",
+              "DOMAIN-SUFFIX,5493834.shop",
+              "DOMAIN-SUFFIX,5o2r6yw.skin",
+              "DOMAIN-SUFFIX,6210warmmist.com",
+              "DOMAIN-SUFFIX,7418541.cfd"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 947,
+      "removed": 690,
+      "changeRatio": 0.004486,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 947
+      },
+      "removedByType": {
+        "DOMAIN-SUFFIX": 690
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN-SUFFIX,00c8741ed3.com",
+          "DOMAIN-SUFFIX,0fae9be8f1.com",
+          "DOMAIN-SUFFIX,1010f-302.forum",
+          "DOMAIN-SUFFIX,198-macros.com",
+          "DOMAIN-SUFFIX,1traderclub.com",
+          "DOMAIN-SUFFIX,2026gouji02.oss-cn-hongkong.aliyuncs.com",
+          "DOMAIN-SUFFIX,22qq-client.com",
+          "DOMAIN-SUFFIX,22qqclient.com",
+          "DOMAIN-SUFFIX,26usdm.oss-cn-beijing.aliyuncs.com",
+          "DOMAIN-SUFFIX,2ac8fe.simgntomatndustroboticor-brantcqur8472910363.org",
+          "DOMAIN-SUFFIX,2orln75bry.com",
+          "DOMAIN-SUFFIX,303marketplace.com",
+          "DOMAIN-SUFFIX,320120g-g409d2.buzz",
+          "DOMAIN-SUFFIX,43998r239.forum",
+          "DOMAIN-SUFFIX,4v9oc84lv4p8lpt.cfd",
+          "DOMAIN-SUFFIX,570657a8d8.com",
+          "DOMAIN-SUFFIX,7cbb97f2a8.com",
+          "DOMAIN-SUFFIX,87lf0f5rezerwacja4vb.shop",
+          "DOMAIN-SUFFIX,8zyw4o9hwxbm8v.cfd",
+          "DOMAIN-SUFFIX,aajha.com"
+        ],
+        "removed": [
+          "DOMAIN-SUFFIX,049bv1hdzn.com",
+          "DOMAIN-SUFFIX,0hqq3dnjf.com",
+          "DOMAIN-SUFFIX,1231823812giri.lol",
+          "DOMAIN-SUFFIX,1239812ht.baby",
+          "DOMAIN-SUFFIX,12937.shop",
+          "DOMAIN-SUFFIX,14-0-204-188.static.pccw-hkt.com",
+          "DOMAIN-SUFFIX,1bm3n8sld.de",
+          "DOMAIN-SUFFIX,2548792.cfd",
+          "DOMAIN-SUFFIX,2gc26yhw.skin",
+          "DOMAIN-SUFFIX,328129goi48.xyz",
+          "DOMAIN-SUFFIX,348239h.lol",
+          "DOMAIN-SUFFIX,43i12984h457.baby",
+          "DOMAIN-SUFFIX,493492300h9.shop",
+          "DOMAIN-SUFFIX,4j7mf4mmx.com",
+          "DOMAIN-SUFFIX,5232g23.shop",
+          "DOMAIN-SUFFIX,544383.sbs",
+          "DOMAIN-SUFFIX,5493834.shop",
+          "DOMAIN-SUFFIX,5o2r6yw.skin",
+          "DOMAIN-SUFFIX,6210warmmist.com",
+          "DOMAIN-SUFFIX,7418541.cfd"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -3790,77 +4371,291 @@
       "rulesetId": "reject_phishing",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 128177,
+      "currentConditionCount": 128329,
       "baselineConditionCount": 128177,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 128177,
+          "semanticChanged": true,
+          "currentConditionCount": 128329,
           "baselineConditionCount": 128177,
-          "added": 0,
-          "removed": 0,
+          "added": 1293,
+          "removed": 1141,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,0014919061-ozu5sdshs8-h6lbb8zlq8-gxnbgl35.pages.dev",
+              "DOMAIN-SUFFIX,1281368152-cn8xrd4-5159923340-lo343idk4.pages.dev",
+              "DOMAIN-SUFFIX,13054995-46437139-earogdqbee-ryo8ymkxo9.pages.dev",
+              "DOMAIN-SUFFIX,140383458-xuogmlgohs-67szj1bnr-hojaknnds.pages.dev",
+              "DOMAIN-SUFFIX,1778377-n9pd6iz6-tsanwwkss-r5xz9e6.pages.dev",
+              "DOMAIN-SUFFIX,18m0tvn-93afq34-slk2walq-7o6iiowt.pages.dev",
+              "DOMAIN-SUFFIX,1xz8kpd-386354777-9t75bslci-lmhspig.pages.dev",
+              "DOMAIN-SUFFIX,2027-gift-ozurjy41-dpon91bcdnyc.edgeone.dev",
+              "DOMAIN-SUFFIX,206222878094-o48u67j3glm-200489550-6997535.pages.dev",
+              "DOMAIN-SUFFIX,220957804-39196210-5164qp4b-g1mp7opgz.pages.dev",
+              "DOMAIN-SUFFIX,22633353-8v0hrenc-ywicioy-etmp9z5eu.pages.dev",
+              "DOMAIN-SUFFIX,2354534008-251588927455-7xkv9wiy-m1caw87lerot.pages.dev",
+              "DOMAIN-SUFFIX,23893303-386185275-e6f4wpqh64-q3gwh35.pages.dev",
+              "DOMAIN-SUFFIX,2428524-uzhihgnh-trs17x32-75835851.pages.dev",
+              "DOMAIN-SUFFIX,250700565-ctgrmrr-038509031-1737171.pages.dev",
+              "DOMAIN-SUFFIX,282828102.sbs",
+              "DOMAIN-SUFFIX,2r843cutwpwiep6smd-yyjsay78kz17cog-q592ambrygvx2mt8.malouhansencxzd.workers.dev",
+              "DOMAIN-SUFFIX,320120g-g409d2.buzz",
+              "DOMAIN-SUFFIX,336640054-ydckqlzi-lxqamlrzxr-n99fu2wy.pages.dev",
+              "DOMAIN-SUFFIX,357755429-74911662-8l88j6bzlf-shrdvgpdgm.pages.dev"
+            ],
+            "removed": [
+              "DOMAIN-SUFFIX,0064280546-n3gvu2jx-k5fh23q4-agxp96zdc.pages.dev",
+              "DOMAIN-SUFFIX,07dbec-t03c-8emnw-o8ie-3i7.pages.dev",
+              "DOMAIN-SUFFIX,0ff7yw-3ea-jmas-a24-ocvmt8.pages.dev",
+              "DOMAIN-SUFFIX,0w04pbau-wxeskzgmjli-dj51duo7xt-vrqabivpexq.pages.dev",
+              "DOMAIN-SUFFIX,128ddd4.pro",
+              "DOMAIN-SUFFIX,1297701.eu15.myftpupload.com",
+              "DOMAIN-SUFFIX,15h.otakumediaenterprises.bond",
+              "DOMAIN-SUFFIX,1823trtrtttttt.com",
+              "DOMAIN-SUFFIX,19bdm85-a1ntd7z-czb4jlaw-2751134430.pages.dev",
+              "DOMAIN-SUFFIX,1d5f-jkpz8s-f5t3z-1ko7a-bzi.pages.dev",
+              "DOMAIN-SUFFIX,1fr4ecdsdsas.site",
+              "DOMAIN-SUFFIX,1pbrtp-yy.myshopify.com",
+              "DOMAIN-SUFFIX,1z42z41aa.pages.dev",
+              "DOMAIN-SUFFIX,2527621752-rdbl49buh8-2f00ve8xg-ete2v70c.pages.dev",
+              "DOMAIN-SUFFIX,2mofck2-1dcki6h2t-b2128ja8zx3-kz8cg0b9vi.pages.dev",
+              "DOMAIN-SUFFIX,2s33pxg0rgu-77489825902-n033qqi14-iurjpof.pages.dev",
+              "DOMAIN-SUFFIX,2vpk9rw.hair",
+              "DOMAIN-SUFFIX,342380405-saqrxsfkv-510569436-vmjubjzs.pages.dev",
+              "DOMAIN-SUFFIX,34563435.pages.dev",
+              "DOMAIN-SUFFIX,3476419080589785658.allaccess.xyz"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 128177,
+          "semanticChanged": true,
+          "currentConditionCount": 128329,
           "baselineConditionCount": 128177,
-          "added": 0,
-          "removed": 0,
+          "added": 1293,
+          "removed": 1141,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,0014919061-ozu5sdshs8-h6lbb8zlq8-gxnbgl35.pages.dev",
+              "DOMAIN-SUFFIX,1281368152-cn8xrd4-5159923340-lo343idk4.pages.dev",
+              "DOMAIN-SUFFIX,13054995-46437139-earogdqbee-ryo8ymkxo9.pages.dev",
+              "DOMAIN-SUFFIX,140383458-xuogmlgohs-67szj1bnr-hojaknnds.pages.dev",
+              "DOMAIN-SUFFIX,1778377-n9pd6iz6-tsanwwkss-r5xz9e6.pages.dev",
+              "DOMAIN-SUFFIX,18m0tvn-93afq34-slk2walq-7o6iiowt.pages.dev",
+              "DOMAIN-SUFFIX,1xz8kpd-386354777-9t75bslci-lmhspig.pages.dev",
+              "DOMAIN-SUFFIX,2027-gift-ozurjy41-dpon91bcdnyc.edgeone.dev",
+              "DOMAIN-SUFFIX,206222878094-o48u67j3glm-200489550-6997535.pages.dev",
+              "DOMAIN-SUFFIX,220957804-39196210-5164qp4b-g1mp7opgz.pages.dev",
+              "DOMAIN-SUFFIX,22633353-8v0hrenc-ywicioy-etmp9z5eu.pages.dev",
+              "DOMAIN-SUFFIX,2354534008-251588927455-7xkv9wiy-m1caw87lerot.pages.dev",
+              "DOMAIN-SUFFIX,23893303-386185275-e6f4wpqh64-q3gwh35.pages.dev",
+              "DOMAIN-SUFFIX,2428524-uzhihgnh-trs17x32-75835851.pages.dev",
+              "DOMAIN-SUFFIX,250700565-ctgrmrr-038509031-1737171.pages.dev",
+              "DOMAIN-SUFFIX,282828102.sbs",
+              "DOMAIN-SUFFIX,2r843cutwpwiep6smd-yyjsay78kz17cog-q592ambrygvx2mt8.malouhansencxzd.workers.dev",
+              "DOMAIN-SUFFIX,320120g-g409d2.buzz",
+              "DOMAIN-SUFFIX,336640054-ydckqlzi-lxqamlrzxr-n99fu2wy.pages.dev",
+              "DOMAIN-SUFFIX,357755429-74911662-8l88j6bzlf-shrdvgpdgm.pages.dev"
+            ],
+            "removed": [
+              "DOMAIN-SUFFIX,0064280546-n3gvu2jx-k5fh23q4-agxp96zdc.pages.dev",
+              "DOMAIN-SUFFIX,07dbec-t03c-8emnw-o8ie-3i7.pages.dev",
+              "DOMAIN-SUFFIX,0ff7yw-3ea-jmas-a24-ocvmt8.pages.dev",
+              "DOMAIN-SUFFIX,0w04pbau-wxeskzgmjli-dj51duo7xt-vrqabivpexq.pages.dev",
+              "DOMAIN-SUFFIX,128ddd4.pro",
+              "DOMAIN-SUFFIX,1297701.eu15.myftpupload.com",
+              "DOMAIN-SUFFIX,15h.otakumediaenterprises.bond",
+              "DOMAIN-SUFFIX,1823trtrtttttt.com",
+              "DOMAIN-SUFFIX,19bdm85-a1ntd7z-czb4jlaw-2751134430.pages.dev",
+              "DOMAIN-SUFFIX,1d5f-jkpz8s-f5t3z-1ko7a-bzi.pages.dev",
+              "DOMAIN-SUFFIX,1fr4ecdsdsas.site",
+              "DOMAIN-SUFFIX,1pbrtp-yy.myshopify.com",
+              "DOMAIN-SUFFIX,1z42z41aa.pages.dev",
+              "DOMAIN-SUFFIX,2527621752-rdbl49buh8-2f00ve8xg-ete2v70c.pages.dev",
+              "DOMAIN-SUFFIX,2mofck2-1dcki6h2t-b2128ja8zx3-kz8cg0b9vi.pages.dev",
+              "DOMAIN-SUFFIX,2s33pxg0rgu-77489825902-n033qqi14-iurjpof.pages.dev",
+              "DOMAIN-SUFFIX,2vpk9rw.hair",
+              "DOMAIN-SUFFIX,342380405-saqrxsfkv-510569436-vmjubjzs.pages.dev",
+              "DOMAIN-SUFFIX,34563435.pages.dev",
+              "DOMAIN-SUFFIX,3476419080589785658.allaccess.xyz"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 128177,
+          "semanticChanged": true,
+          "currentConditionCount": 128329,
           "baselineConditionCount": 128177,
-          "added": 0,
-          "removed": 0,
+          "added": 1293,
+          "removed": 1141,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "domain_suffix:0014919061-ozu5sdshs8-h6lbb8zlq8-gxnbgl35.pages.dev",
+              "domain_suffix:1281368152-cn8xrd4-5159923340-lo343idk4.pages.dev",
+              "domain_suffix:13054995-46437139-earogdqbee-ryo8ymkxo9.pages.dev",
+              "domain_suffix:140383458-xuogmlgohs-67szj1bnr-hojaknnds.pages.dev",
+              "domain_suffix:1778377-n9pd6iz6-tsanwwkss-r5xz9e6.pages.dev",
+              "domain_suffix:18m0tvn-93afq34-slk2walq-7o6iiowt.pages.dev",
+              "domain_suffix:1xz8kpd-386354777-9t75bslci-lmhspig.pages.dev",
+              "domain_suffix:2027-gift-ozurjy41-dpon91bcdnyc.edgeone.dev",
+              "domain_suffix:206222878094-o48u67j3glm-200489550-6997535.pages.dev",
+              "domain_suffix:220957804-39196210-5164qp4b-g1mp7opgz.pages.dev",
+              "domain_suffix:22633353-8v0hrenc-ywicioy-etmp9z5eu.pages.dev",
+              "domain_suffix:2354534008-251588927455-7xkv9wiy-m1caw87lerot.pages.dev",
+              "domain_suffix:23893303-386185275-e6f4wpqh64-q3gwh35.pages.dev",
+              "domain_suffix:2428524-uzhihgnh-trs17x32-75835851.pages.dev",
+              "domain_suffix:250700565-ctgrmrr-038509031-1737171.pages.dev",
+              "domain_suffix:282828102.sbs",
+              "domain_suffix:2r843cutwpwiep6smd-yyjsay78kz17cog-q592ambrygvx2mt8.malouhansencxzd.workers.dev",
+              "domain_suffix:320120g-g409d2.buzz",
+              "domain_suffix:336640054-ydckqlzi-lxqamlrzxr-n99fu2wy.pages.dev",
+              "domain_suffix:357755429-74911662-8l88j6bzlf-shrdvgpdgm.pages.dev"
+            ],
+            "removed": [
+              "domain_suffix:0064280546-n3gvu2jx-k5fh23q4-agxp96zdc.pages.dev",
+              "domain_suffix:07dbec-t03c-8emnw-o8ie-3i7.pages.dev",
+              "domain_suffix:0ff7yw-3ea-jmas-a24-ocvmt8.pages.dev",
+              "domain_suffix:0w04pbau-wxeskzgmjli-dj51duo7xt-vrqabivpexq.pages.dev",
+              "domain_suffix:128ddd4.pro",
+              "domain_suffix:1297701.eu15.myftpupload.com",
+              "domain_suffix:15h.otakumediaenterprises.bond",
+              "domain_suffix:1823trtrtttttt.com",
+              "domain_suffix:19bdm85-a1ntd7z-czb4jlaw-2751134430.pages.dev",
+              "domain_suffix:1d5f-jkpz8s-f5t3z-1ko7a-bzi.pages.dev",
+              "domain_suffix:1fr4ecdsdsas.site",
+              "domain_suffix:1pbrtp-yy.myshopify.com",
+              "domain_suffix:1z42z41aa.pages.dev",
+              "domain_suffix:2527621752-rdbl49buh8-2f00ve8xg-ete2v70c.pages.dev",
+              "domain_suffix:2mofck2-1dcki6h2t-b2128ja8zx3-kz8cg0b9vi.pages.dev",
+              "domain_suffix:2s33pxg0rgu-77489825902-n033qqi14-iurjpof.pages.dev",
+              "domain_suffix:2vpk9rw.hair",
+              "domain_suffix:342380405-saqrxsfkv-510569436-vmjubjzs.pages.dev",
+              "domain_suffix:34563435.pages.dev",
+              "domain_suffix:3476419080589785658.allaccess.xyz"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 128177,
+          "semanticChanged": true,
+          "currentConditionCount": 128329,
           "baselineConditionCount": 128177,
-          "added": 0,
-          "removed": 0,
+          "added": 1293,
+          "removed": 1141,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN-SUFFIX,0014919061-ozu5sdshs8-h6lbb8zlq8-gxnbgl35.pages.dev",
+              "DOMAIN-SUFFIX,1281368152-cn8xrd4-5159923340-lo343idk4.pages.dev",
+              "DOMAIN-SUFFIX,13054995-46437139-earogdqbee-ryo8ymkxo9.pages.dev",
+              "DOMAIN-SUFFIX,140383458-xuogmlgohs-67szj1bnr-hojaknnds.pages.dev",
+              "DOMAIN-SUFFIX,1778377-n9pd6iz6-tsanwwkss-r5xz9e6.pages.dev",
+              "DOMAIN-SUFFIX,18m0tvn-93afq34-slk2walq-7o6iiowt.pages.dev",
+              "DOMAIN-SUFFIX,1xz8kpd-386354777-9t75bslci-lmhspig.pages.dev",
+              "DOMAIN-SUFFIX,2027-gift-ozurjy41-dpon91bcdnyc.edgeone.dev",
+              "DOMAIN-SUFFIX,206222878094-o48u67j3glm-200489550-6997535.pages.dev",
+              "DOMAIN-SUFFIX,220957804-39196210-5164qp4b-g1mp7opgz.pages.dev",
+              "DOMAIN-SUFFIX,22633353-8v0hrenc-ywicioy-etmp9z5eu.pages.dev",
+              "DOMAIN-SUFFIX,2354534008-251588927455-7xkv9wiy-m1caw87lerot.pages.dev",
+              "DOMAIN-SUFFIX,23893303-386185275-e6f4wpqh64-q3gwh35.pages.dev",
+              "DOMAIN-SUFFIX,2428524-uzhihgnh-trs17x32-75835851.pages.dev",
+              "DOMAIN-SUFFIX,250700565-ctgrmrr-038509031-1737171.pages.dev",
+              "DOMAIN-SUFFIX,282828102.sbs",
+              "DOMAIN-SUFFIX,2r843cutwpwiep6smd-yyjsay78kz17cog-q592ambrygvx2mt8.malouhansencxzd.workers.dev",
+              "DOMAIN-SUFFIX,320120g-g409d2.buzz",
+              "DOMAIN-SUFFIX,336640054-ydckqlzi-lxqamlrzxr-n99fu2wy.pages.dev",
+              "DOMAIN-SUFFIX,357755429-74911662-8l88j6bzlf-shrdvgpdgm.pages.dev"
+            ],
+            "removed": [
+              "DOMAIN-SUFFIX,0064280546-n3gvu2jx-k5fh23q4-agxp96zdc.pages.dev",
+              "DOMAIN-SUFFIX,07dbec-t03c-8emnw-o8ie-3i7.pages.dev",
+              "DOMAIN-SUFFIX,0ff7yw-3ea-jmas-a24-ocvmt8.pages.dev",
+              "DOMAIN-SUFFIX,0w04pbau-wxeskzgmjli-dj51duo7xt-vrqabivpexq.pages.dev",
+              "DOMAIN-SUFFIX,128ddd4.pro",
+              "DOMAIN-SUFFIX,1297701.eu15.myftpupload.com",
+              "DOMAIN-SUFFIX,15h.otakumediaenterprises.bond",
+              "DOMAIN-SUFFIX,1823trtrtttttt.com",
+              "DOMAIN-SUFFIX,19bdm85-a1ntd7z-czb4jlaw-2751134430.pages.dev",
+              "DOMAIN-SUFFIX,1d5f-jkpz8s-f5t3z-1ko7a-bzi.pages.dev",
+              "DOMAIN-SUFFIX,1fr4ecdsdsas.site",
+              "DOMAIN-SUFFIX,1pbrtp-yy.myshopify.com",
+              "DOMAIN-SUFFIX,1z42z41aa.pages.dev",
+              "DOMAIN-SUFFIX,2527621752-rdbl49buh8-2f00ve8xg-ete2v70c.pages.dev",
+              "DOMAIN-SUFFIX,2mofck2-1dcki6h2t-b2128ja8zx3-kz8cg0b9vi.pages.dev",
+              "DOMAIN-SUFFIX,2s33pxg0rgu-77489825902-n033qqi14-iurjpof.pages.dev",
+              "DOMAIN-SUFFIX,2vpk9rw.hair",
+              "DOMAIN-SUFFIX,342380405-saqrxsfkv-510569436-vmjubjzs.pages.dev",
+              "DOMAIN-SUFFIX,34563435.pages.dev",
+              "DOMAIN-SUFFIX,3476419080589785658.allaccess.xyz"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 1293,
+      "removed": 1141,
+      "changeRatio": 0.018989,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 1293
+      },
+      "removedByType": {
+        "DOMAIN-SUFFIX": 1141
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN-SUFFIX,0014919061-ozu5sdshs8-h6lbb8zlq8-gxnbgl35.pages.dev",
+          "DOMAIN-SUFFIX,1281368152-cn8xrd4-5159923340-lo343idk4.pages.dev",
+          "DOMAIN-SUFFIX,13054995-46437139-earogdqbee-ryo8ymkxo9.pages.dev",
+          "DOMAIN-SUFFIX,140383458-xuogmlgohs-67szj1bnr-hojaknnds.pages.dev",
+          "DOMAIN-SUFFIX,1778377-n9pd6iz6-tsanwwkss-r5xz9e6.pages.dev",
+          "DOMAIN-SUFFIX,18m0tvn-93afq34-slk2walq-7o6iiowt.pages.dev",
+          "DOMAIN-SUFFIX,1xz8kpd-386354777-9t75bslci-lmhspig.pages.dev",
+          "DOMAIN-SUFFIX,2027-gift-ozurjy41-dpon91bcdnyc.edgeone.dev",
+          "DOMAIN-SUFFIX,206222878094-o48u67j3glm-200489550-6997535.pages.dev",
+          "DOMAIN-SUFFIX,220957804-39196210-5164qp4b-g1mp7opgz.pages.dev",
+          "DOMAIN-SUFFIX,22633353-8v0hrenc-ywicioy-etmp9z5eu.pages.dev",
+          "DOMAIN-SUFFIX,2354534008-251588927455-7xkv9wiy-m1caw87lerot.pages.dev",
+          "DOMAIN-SUFFIX,23893303-386185275-e6f4wpqh64-q3gwh35.pages.dev",
+          "DOMAIN-SUFFIX,2428524-uzhihgnh-trs17x32-75835851.pages.dev",
+          "DOMAIN-SUFFIX,250700565-ctgrmrr-038509031-1737171.pages.dev",
+          "DOMAIN-SUFFIX,282828102.sbs",
+          "DOMAIN-SUFFIX,2r843cutwpwiep6smd-yyjsay78kz17cog-q592ambrygvx2mt8.malouhansencxzd.workers.dev",
+          "DOMAIN-SUFFIX,320120g-g409d2.buzz",
+          "DOMAIN-SUFFIX,336640054-ydckqlzi-lxqamlrzxr-n99fu2wy.pages.dev",
+          "DOMAIN-SUFFIX,357755429-74911662-8l88j6bzlf-shrdvgpdgm.pages.dev"
+        ],
+        "removed": [
+          "DOMAIN-SUFFIX,0064280546-n3gvu2jx-k5fh23q4-agxp96zdc.pages.dev",
+          "DOMAIN-SUFFIX,07dbec-t03c-8emnw-o8ie-3i7.pages.dev",
+          "DOMAIN-SUFFIX,0ff7yw-3ea-jmas-a24-ocvmt8.pages.dev",
+          "DOMAIN-SUFFIX,0w04pbau-wxeskzgmjli-dj51duo7xt-vrqabivpexq.pages.dev",
+          "DOMAIN-SUFFIX,128ddd4.pro",
+          "DOMAIN-SUFFIX,1297701.eu15.myftpupload.com",
+          "DOMAIN-SUFFIX,15h.otakumediaenterprises.bond",
+          "DOMAIN-SUFFIX,1823trtrtttttt.com",
+          "DOMAIN-SUFFIX,19bdm85-a1ntd7z-czb4jlaw-2751134430.pages.dev",
+          "DOMAIN-SUFFIX,1d5f-jkpz8s-f5t3z-1ko7a-bzi.pages.dev",
+          "DOMAIN-SUFFIX,1fr4ecdsdsas.site",
+          "DOMAIN-SUFFIX,1pbrtp-yy.myshopify.com",
+          "DOMAIN-SUFFIX,1z42z41aa.pages.dev",
+          "DOMAIN-SUFFIX,2527621752-rdbl49buh8-2f00ve8xg-ete2v70c.pages.dev",
+          "DOMAIN-SUFFIX,2mofck2-1dcki6h2t-b2128ja8zx3-kz8cg0b9vi.pages.dev",
+          "DOMAIN-SUFFIX,2s33pxg0rgu-77489825902-n033qqi14-iurjpof.pages.dev",
+          "DOMAIN-SUFFIX,2vpk9rw.hair",
+          "DOMAIN-SUFFIX,342380405-saqrxsfkv-510569436-vmjubjzs.pages.dev",
+          "DOMAIN-SUFFIX,34563435.pages.dev",
+          "DOMAIN-SUFFIX,3476419080589785658.allaccess.xyz"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
