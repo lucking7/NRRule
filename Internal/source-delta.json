@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-25T02:28:06.233Z",
+  "generatedAt": "2026-12-25T04:36:53.766Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8832642744"
+    "receiptId": "8834837467"
   },
   "policy": {
     "sampleLimit": 20,
@@ -108,77 +108,148 @@
       "rulesetId": "ai",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 1196,
+      "currentConditionCount": 1199,
       "baselineConditionCount": 1196,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1181,
+          "semanticChanged": true,
+          "currentConditionCount": 1184,
           "baselineConditionCount": 1181,
-          "added": 0,
-          "removed": 0,
+          "added": 7,
+          "removed": 4,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN,aicode.googleapis.com",
+              "DOMAIN,aida.googleapis.com",
+              "DOMAIN,alkalimakersuiteapplets.pa.clients.google.com",
+              "DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com",
+              "DOMAIN,labstailwind.pa.googleapis.com",
+              "DOMAIN-SUFFIX,ai.dev",
+              "DOMAIN-SUFFIX,ai.google.dev"
+            ],
+            "removed": [
+              "DOMAIN,ai.google.dev",
+              "DOMAIN-SUFFIX,aicode.googleapis.com",
+              "DOMAIN-SUFFIX,aida.googleapis.com",
+              "DOMAIN-SUFFIX,labstailwind.pa.googleapis.com"
+            ]
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1182,
+          "semanticChanged": true,
+          "currentConditionCount": 1185,
           "baselineConditionCount": 1182,
-          "added": 0,
-          "removed": 0,
+          "added": 7,
+          "removed": 4,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN,aicode.googleapis.com",
+              "DOMAIN,aida.googleapis.com",
+              "DOMAIN,alkalimakersuiteapplets.pa.clients.google.com",
+              "DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com",
+              "DOMAIN,labstailwind.pa.googleapis.com",
+              "DOMAIN-SUFFIX,ai.dev",
+              "DOMAIN-SUFFIX,ai.google.dev"
+            ],
+            "removed": [
+              "DOMAIN,ai.google.dev",
+              "DOMAIN-SUFFIX,aicode.googleapis.com",
+              "DOMAIN-SUFFIX,aida.googleapis.com",
+              "DOMAIN-SUFFIX,labstailwind.pa.googleapis.com"
+            ]
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1180,
+          "semanticChanged": true,
+          "currentConditionCount": 1183,
           "baselineConditionCount": 1180,
-          "added": 0,
-          "removed": 0,
+          "added": 7,
+          "removed": 4,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "domain:aicode.googleapis.com",
+              "domain:aida.googleapis.com",
+              "domain:alkalimakersuiteapplets.pa.clients.google.com",
+              "domain:alkalimakersuiteapplets.pa.clients6.google.com",
+              "domain:labstailwind.pa.googleapis.com",
+              "domain_suffix:ai.dev",
+              "domain_suffix:ai.google.dev"
+            ],
+            "removed": [
+              "domain:ai.google.dev",
+              "domain_suffix:aicode.googleapis.com",
+              "domain_suffix:aida.googleapis.com",
+              "domain_suffix:labstailwind.pa.googleapis.com"
+            ]
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1182,
+          "semanticChanged": true,
+          "currentConditionCount": 1185,
           "baselineConditionCount": 1182,
-          "added": 0,
-          "removed": 0,
+          "added": 7,
+          "removed": 4,
           "samples": {
-            "added": [],
-            "removed": []
+            "added": [
+              "DOMAIN,aicode.googleapis.com",
+              "DOMAIN,aida.googleapis.com",
+              "DOMAIN,alkalimakersuiteapplets.pa.clients.google.com",
+              "DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com",
+              "DOMAIN,labstailwind.pa.googleapis.com",
+              "DOMAIN-SUFFIX,ai.dev",
+              "DOMAIN-SUFFIX,ai.google.dev"
+            ],
+            "removed": [
+              "DOMAIN,ai.google.dev",
+              "DOMAIN-SUFFIX,aicode.googleapis.com",
+              "DOMAIN-SUFFIX,aida.googleapis.com",
+              "DOMAIN-SUFFIX,labstailwind.pa.googleapis.com"
+            ]
           }
         }
       ],
-      "added": 0,
-      "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
-      "removedByType": {},
+      "added": 7,
+      "removed": 4,
+      "changeRatio": 0.009197,
+      "addedByType": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 2
+      },
+      "removedByType": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 3
+      },
       "samples": {
-        "added": [],
-        "removed": []
+        "added": [
+          "DOMAIN,aicode.googleapis.com",
+          "DOMAIN,aida.googleapis.com",
+          "DOMAIN,alkalimakersuiteapplets.pa.clients.google.com",
+          "DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com",
+          "DOMAIN,labstailwind.pa.googleapis.com",
+          "DOMAIN-SUFFIX,ai.dev",
+          "DOMAIN-SUFFIX,ai.google.dev"
+        ],
+        "removed": [
+          "DOMAIN,ai.google.dev",
+          "DOMAIN-SUFFIX,aicode.googleapis.com",
+          "DOMAIN-SUFFIX,aida.googleapis.com",
+          "DOMAIN-SUFFIX,labstailwind.pa.googleapis.com"
+        ]
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2401,23 +2472,25 @@
       "rulesetId": "google",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 1248,
+      "currentConditionCount": 1249,
       "baselineConditionCount": 1248,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1248,
+          "semanticChanged": true,
+          "currentConditionCount": 1249,
           "baselineConditionCount": 1248,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,ai.dev"
+            ],
             "removed": []
           }
         },
@@ -2425,13 +2498,15 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1248,
+          "semanticChanged": true,
+          "currentConditionCount": 1249,
           "baselineConditionCount": 1248,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,ai.dev"
+            ],
             "removed": []
           }
         },
@@ -2439,13 +2514,15 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1248,
+          "semanticChanged": true,
+          "currentConditionCount": 1249,
           "baselineConditionCount": 1248,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "domain_suffix:ai.dev"
+            ],
             "removed": []
           }
         },
@@ -2453,24 +2530,30 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1248,
+          "semanticChanged": true,
+          "currentConditionCount": 1249,
           "baselineConditionCount": 1248,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,ai.dev"
+            ],
             "removed": []
           }
         }
       ],
-      "added": 0,
+      "added": 1,
       "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
+      "changeRatio": 0.000801,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 1
+      },
       "removedByType": {},
       "samples": {
-        "added": [],
+        "added": [
+          "DOMAIN-SUFFIX,ai.dev"
+        ],
         "removed": []
       },
       "sourcesAdded": [],
