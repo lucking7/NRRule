@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-25T19:49:42.568Z",
+  "generatedAt": "2026-12-25T21:11:48.397Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8845842040"
+    "receiptId": "8849405945"
   },
   "policy": {
     "sampleLimit": 20,
@@ -110,7 +110,7 @@
       "status": "compared",
       "currentConditionCount": 1199,
       "baselineConditionCount": 1199,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -272,7 +272,7 @@
       "status": "compared",
       "currentConditionCount": 25,
       "baselineConditionCount": 25,
-      "rawInputChanged": true,
+      "rawInputChanged": false,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -1997,219 +1997,76 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 222,
-      "baselineConditionCount": 265,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 222,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 222,
-          "baselineConditionCount": 265,
-          "added": 5,
-          "removed": 48,
+          "baselineConditionCount": 222,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,cc.coemn.com",
-              "DOMAIN,goemby.etflix.lol",
-              "DOMAIN-SUFFIX,5671234.xyz",
-              "DOMAIN-SUFFIX,ntrrr.am.sb",
-              "DOMAIN-SUFFIX,stream.ntrrr.top"
-            ],
-            "removed": [
-              "DOMAIN,114514.fuckme.pushgoodcloud.com",
-              "DOMAIN,18nsqx-my.sharepoint.com",
-              "DOMAIN,8kq33oxvkher.niubi.us.kg",
-              "DOMAIN,ccdv.cc.cd",
-              "DOMAIN,chi.us.ci",
-              "DOMAIN,cu.cdn.bgp.yt",
-              "DOMAIN,emby.fastcdn.dpdns.org",
-              "DOMAIN,emby.ichinosekotomi.com",
-              "DOMAIN,emby.teawaya.com",
-              "DOMAIN,emby.vincent253.us.ci",
-              "DOMAIN,emby666.alien666.de5.net",
-              "DOMAIN,emusica.91bp.us.kg",
-              "DOMAIN,faemby.vip",
-              "DOMAIN,fmao.eu.org",
-              "DOMAIN,fyms.alien666.de5.net",
-              "DOMAIN,genshen.mihoyo.bbroot.com",
-              "DOMAIN,mini.jmsuper.com",
-              "DOMAIN,my.microsoftpersonalcontent.com",
-              "DOMAIN,playz.mjji.de",
-              "DOMAIN,stjps.sttss.de"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 222,
-          "baselineConditionCount": 265,
-          "added": 5,
-          "removed": 48,
+          "baselineConditionCount": 222,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,cc.coemn.com",
-              "DOMAIN,goemby.etflix.lol",
-              "DOMAIN-SUFFIX,5671234.xyz",
-              "DOMAIN-SUFFIX,ntrrr.am.sb",
-              "DOMAIN-SUFFIX,stream.ntrrr.top"
-            ],
-            "removed": [
-              "DOMAIN,114514.fuckme.pushgoodcloud.com",
-              "DOMAIN,18nsqx-my.sharepoint.com",
-              "DOMAIN,8kq33oxvkher.niubi.us.kg",
-              "DOMAIN,ccdv.cc.cd",
-              "DOMAIN,chi.us.ci",
-              "DOMAIN,cu.cdn.bgp.yt",
-              "DOMAIN,emby.fastcdn.dpdns.org",
-              "DOMAIN,emby.ichinosekotomi.com",
-              "DOMAIN,emby.teawaya.com",
-              "DOMAIN,emby.vincent253.us.ci",
-              "DOMAIN,emby666.alien666.de5.net",
-              "DOMAIN,emusica.91bp.us.kg",
-              "DOMAIN,faemby.vip",
-              "DOMAIN,fmao.eu.org",
-              "DOMAIN,fyms.alien666.de5.net",
-              "DOMAIN,genshen.mihoyo.bbroot.com",
-              "DOMAIN,mini.jmsuper.com",
-              "DOMAIN,my.microsoftpersonalcontent.com",
-              "DOMAIN,playz.mjji.de",
-              "DOMAIN,stjps.sttss.de"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 222,
-          "baselineConditionCount": 265,
-          "added": 5,
-          "removed": 48,
+          "baselineConditionCount": 222,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "domain:cc.coemn.com",
-              "domain:goemby.etflix.lol",
-              "domain_suffix:5671234.xyz",
-              "domain_suffix:ntrrr.am.sb",
-              "domain_suffix:stream.ntrrr.top"
-            ],
-            "removed": [
-              "domain:114514.fuckme.pushgoodcloud.com",
-              "domain:18nsqx-my.sharepoint.com",
-              "domain:8kq33oxvkher.niubi.us.kg",
-              "domain:ccdv.cc.cd",
-              "domain:chi.us.ci",
-              "domain:cu.cdn.bgp.yt",
-              "domain:emby.fastcdn.dpdns.org",
-              "domain:emby.ichinosekotomi.com",
-              "domain:emby.teawaya.com",
-              "domain:emby.vincent253.us.ci",
-              "domain:emby666.alien666.de5.net",
-              "domain:emusica.91bp.us.kg",
-              "domain:faemby.vip",
-              "domain:fmao.eu.org",
-              "domain:fyms.alien666.de5.net",
-              "domain:genshen.mihoyo.bbroot.com",
-              "domain:mini.jmsuper.com",
-              "domain:my.microsoftpersonalcontent.com",
-              "domain:playz.mjji.de",
-              "domain:stjps.sttss.de"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 222,
-          "baselineConditionCount": 265,
-          "added": 5,
-          "removed": 48,
+          "baselineConditionCount": 222,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,cc.coemn.com",
-              "DOMAIN,goemby.etflix.lol",
-              "DOMAIN-SUFFIX,5671234.xyz",
-              "DOMAIN-SUFFIX,ntrrr.am.sb",
-              "DOMAIN-SUFFIX,stream.ntrrr.top"
-            ],
-            "removed": [
-              "DOMAIN,114514.fuckme.pushgoodcloud.com",
-              "DOMAIN,18nsqx-my.sharepoint.com",
-              "DOMAIN,8kq33oxvkher.niubi.us.kg",
-              "DOMAIN,ccdv.cc.cd",
-              "DOMAIN,chi.us.ci",
-              "DOMAIN,cu.cdn.bgp.yt",
-              "DOMAIN,emby.fastcdn.dpdns.org",
-              "DOMAIN,emby.ichinosekotomi.com",
-              "DOMAIN,emby.teawaya.com",
-              "DOMAIN,emby.vincent253.us.ci",
-              "DOMAIN,emby666.alien666.de5.net",
-              "DOMAIN,emusica.91bp.us.kg",
-              "DOMAIN,faemby.vip",
-              "DOMAIN,fmao.eu.org",
-              "DOMAIN,fyms.alien666.de5.net",
-              "DOMAIN,genshen.mihoyo.bbroot.com",
-              "DOMAIN,mini.jmsuper.com",
-              "DOMAIN,my.microsoftpersonalcontent.com",
-              "DOMAIN,playz.mjji.de",
-              "DOMAIN,stjps.sttss.de"
-            ]
+            "added": [],
+            "removed": []
           }
         }
       ],
-      "added": 5,
-      "removed": 48,
-      "changeRatio": 0.2,
-      "addedByType": {
-        "DOMAIN": 2,
-        "DOMAIN-SUFFIX": 3
-      },
-      "removedByType": {
-        "DOMAIN": 20,
-        "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 23,
-        "IP-CIDR": 4
-      },
+      "added": 0,
+      "removed": 0,
+      "changeRatio": 0,
+      "addedByType": {},
+      "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN,cc.coemn.com",
-          "DOMAIN,goemby.etflix.lol",
-          "DOMAIN-SUFFIX,5671234.xyz",
-          "DOMAIN-SUFFIX,ntrrr.am.sb",
-          "DOMAIN-SUFFIX,stream.ntrrr.top"
-        ],
-        "removed": [
-          "DOMAIN,114514.fuckme.pushgoodcloud.com",
-          "DOMAIN,18nsqx-my.sharepoint.com",
-          "DOMAIN,8kq33oxvkher.niubi.us.kg",
-          "DOMAIN,ccdv.cc.cd",
-          "DOMAIN,chi.us.ci",
-          "DOMAIN,cu.cdn.bgp.yt",
-          "DOMAIN,emby.fastcdn.dpdns.org",
-          "DOMAIN,emby.ichinosekotomi.com",
-          "DOMAIN,emby.teawaya.com",
-          "DOMAIN,emby.vincent253.us.ci",
-          "DOMAIN,emby666.alien666.de5.net",
-          "DOMAIN,emusica.91bp.us.kg",
-          "DOMAIN,faemby.vip",
-          "DOMAIN,fmao.eu.org",
-          "DOMAIN,fyms.alien666.de5.net",
-          "DOMAIN,genshen.mihoyo.bbroot.com",
-          "DOMAIN,mini.jmsuper.com",
-          "DOMAIN,my.microsoftpersonalcontent.com",
-          "DOMAIN,playz.mjji.de",
-          "DOMAIN,stjps.sttss.de"
-        ]
+        "added": [],
+        "removed": []
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
