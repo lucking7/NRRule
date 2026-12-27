@@ -1,0 +1,41 @@
+#!name=Tinder AdBlock
+#!desc=Hides the ads in the card stack and the Gold/Platinum upsells of the Tinder app. Premium features are not unlocked: they are enforced by the server.
+#!author=devchristian1337
+#!icon=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/App-Icons/tinder.png
+#!category=🚫 AD Block
+#!openUrl=https://loon-plugins.vercel.app
+#!category=Tinder, AdBlock
+#!loon_version=3.3.4(898)
+#!homepage=https://github.com/devchristian1337/loon-plugins/blob/main/README.md
+#!date=2026-11-01
+
+[Script]
+Tinder meta = type=http-response, pattern=^https:\/\/api\.gotinder\.com\/v2\/meta(\?.*)?$, script-path=https://nrrule.pages.dev/Scripts/f7c45716109d-tinder-adblock.js, requires-body=true, timeout=10
+
+Tinder profile = type=http-response, pattern=^https:\/\/api\.gotinder\.com\/v2\/profile\?include=.*(feature_access|paywalls|purchase), script-path=https://nrrule.pages.dev/Scripts/f7c45716109d-tinder-adblock.js, requires-body=true, timeout=10
+
+[MITM]
+hostname = %APPEND% api.gotinder.com
+
+
+# MIT License
+# 
+# Copyright (c) 2025-2026 devchristian1337
+# 
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+# 
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+# 
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.

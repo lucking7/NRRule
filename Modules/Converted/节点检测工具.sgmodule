@@ -1,7 +1,7 @@
 #!name=节点检测工具
 #!desc=适用于Loon的节点检测工具，可进行地理位置、节点解锁、入口落地等查询。请在所有节点页面选择一个节点长按，出现菜单后进行测试。
 #!author=xream[https://github.com/xream], Keywos[https://github.com/Keywos], KOP-XIAO[https://github.com/KOP-XIAO], dcpengx[https://github.com/dcpengx]
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/Other_icon/120px/Node_detection_tool.png
+#!icon=https://hub.kelee.one/icons/other/Node_detection_tool.png
 #!category=🚫 AD Block
 #!category=节点检测
 #!loon_version=3.5.1(998)
@@ -9,9 +9,9 @@
 #!date=2026-10-02 13:57:49
 
 [Script]
-入口落地查询 = type=generic, script-path=https://nrrule.pages.dev/Scripts/1f5f5d31e957-NetworkEntryAndExitQueries.js, timeout=10
+入口落地查询 = type=generic, script-path=https://nrrule.pages.dev/Scripts/2f338ecb3757-NetworkEntryAndExitQueries.js, timeout=10
 
-地理位置查询 = type=generic, script-path=https://nrrule.pages.dev/Scripts/c571f95b7d43-LocationDetection.js, timeout=10
+地理位置查询 = type=generic, script-path=https://nrrule.pages.dev/Scripts/a67534e8b19d-LocationDetection.js, timeout=10
 
-节点解锁查询 = type=generic, script-path=https://nrrule.pages.dev/Scripts/ab9007d4c508-NodeUnlockDetection.js, timeout=20
+节点解锁查询 = type=generic, script-path=https://nrrule.pages.dev/Scripts/96db9107849a-NodeUnlockDetection.js, timeout=20
 
