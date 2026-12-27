@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-27T14:53:00.678Z",
+  "generatedAt": "2026-12-27T15:10:25.968Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8881642772"
+    "receiptId": "8882991833"
   },
   "policy": {
     "sampleLimit": 20,
@@ -839,7 +839,7 @@
       "status": "compared",
       "currentConditionCount": 57,
       "baselineConditionCount": 57,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -1835,135 +1835,76 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 17,
-      "baselineConditionCount": 24,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 17,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 17,
-          "baselineConditionCount": 24,
-          "added": 1,
-          "removed": 8,
+          "baselineConditionCount": 17,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,steampipe.steamcontent.tnkjmec.com"
-            ],
-            "removed": [
-              "DOMAIN,blzdist-d3.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-di.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-hs.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-ow.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-phx.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-wow.necdn.leihuo.netease.com",
-              "DOMAIN,st-bak.viv.wanwang.space",
-              "DOMAIN,ubisoftconnect.eo-edgefunctions7.com"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 17,
-          "baselineConditionCount": 24,
-          "added": 1,
-          "removed": 8,
+          "baselineConditionCount": 17,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,steampipe.steamcontent.tnkjmec.com"
-            ],
-            "removed": [
-              "DOMAIN,blzdist-d3.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-di.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-hs.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-ow.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-phx.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-wow.necdn.leihuo.netease.com",
-              "DOMAIN,st-bak.viv.wanwang.space",
-              "DOMAIN,ubisoftconnect.eo-edgefunctions7.com"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 17,
-          "baselineConditionCount": 24,
-          "added": 1,
-          "removed": 8,
+          "baselineConditionCount": 17,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "domain:steampipe.steamcontent.tnkjmec.com"
-            ],
-            "removed": [
-              "domain:blzdist-d3.necdn.leihuo.netease.com",
-              "domain:blzdist-di.necdn.leihuo.netease.com",
-              "domain:blzdist-hs.necdn.leihuo.netease.com",
-              "domain:blzdist-ow.necdn.leihuo.netease.com",
-              "domain:blzdist-phx.necdn.leihuo.netease.com",
-              "domain:blzdist-wow.necdn.leihuo.netease.com",
-              "domain:st-bak.viv.wanwang.space",
-              "domain:ubisoftconnect.eo-edgefunctions7.com"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 17,
-          "baselineConditionCount": 24,
-          "added": 1,
-          "removed": 8,
+          "baselineConditionCount": 17,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,steampipe.steamcontent.tnkjmec.com"
-            ],
-            "removed": [
-              "DOMAIN,blzdist-d3.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-di.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-hs.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-ow.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-phx.necdn.leihuo.netease.com",
-              "DOMAIN,blzdist-wow.necdn.leihuo.netease.com",
-              "DOMAIN,st-bak.viv.wanwang.space",
-              "DOMAIN,ubisoftconnect.eo-edgefunctions7.com"
-            ]
+            "added": [],
+            "removed": []
           }
         }
       ],
-      "added": 1,
-      "removed": 8,
-      "changeRatio": 0.375,
-      "addedByType": {
-        "DOMAIN": 1
-      },
-      "removedByType": {
-        "DOMAIN": 8
-      },
+      "added": 0,
+      "removed": 0,
+      "changeRatio": 0,
+      "addedByType": {},
+      "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN,steampipe.steamcontent.tnkjmec.com"
-        ],
-        "removed": [
-          "DOMAIN,blzdist-d3.necdn.leihuo.netease.com",
-          "DOMAIN,blzdist-di.necdn.leihuo.netease.com",
-          "DOMAIN,blzdist-hs.necdn.leihuo.netease.com",
-          "DOMAIN,blzdist-ow.necdn.leihuo.netease.com",
-          "DOMAIN,blzdist-phx.necdn.leihuo.netease.com",
-          "DOMAIN,blzdist-wow.necdn.leihuo.netease.com",
-          "DOMAIN,st-bak.viv.wanwang.space",
-          "DOMAIN,ubisoftconnect.eo-edgefunctions7.com"
-        ]
+        "added": [],
+        "removed": []
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
