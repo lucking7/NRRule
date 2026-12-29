@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-28T18:34:35.855Z",
+  "generatedAt": "2026-12-29T00:58:46.000Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8910665375"
+    "receiptId": "8911157524"
   },
   "policy": {
     "sampleLimit": 20,
@@ -27,8 +27,8 @@
       "rulesetId": "ads",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 942,
-      "baselineConditionCount": 926,
+      "currentConditionCount": 946,
+      "baselineConditionCount": 942,
       "rawInputChanged": true,
       "semanticChanged": true,
       "semanticScope": "normalized-source",
@@ -38,33 +38,18 @@
           "format": "clash-classical",
           "status": "compared",
           "semanticChanged": true,
-          "currentConditionCount": 942,
-          "baselineConditionCount": 926,
-          "added": 17,
-          "removed": 1,
+          "currentConditionCount": 946,
+          "baselineConditionCount": 942,
+          "added": 4,
+          "removed": 0,
           "samples": {
             "added": [
-              "DOMAIN-SUFFIX,adstrategy.biz.weibo.com",
-              "DOMAIN-SUFFIX,bootrealtime.uve.weibo.com",
-              "DOMAIN-SUFFIX,brandvideo.biz.weibo.com",
-              "DOMAIN-SUFFIX,cheka.biz.weibo.com",
-              "DOMAIN-SUFFIX,im-x.jd.com",
-              "DOMAIN-SUFFIX,kadmimage.biz.weibo.com",
-              "DOMAIN-SUFFIX,preload-click.uve.weibo.com",
-              "DOMAIN-SUFFIX,preload-impression.uve.weibo.com",
-              "DOMAIN-SUFFIX,sdkaction.biz.weibo.com",
-              "DOMAIN-SUFFIX,sdkclick.biz.weibo.com",
-              "DOMAIN-SUFFIX,sdkclick.uve.weibo.com",
-              "DOMAIN-SUFFIX,sdkmonitor.biz.weibo.com",
-              "DOMAIN-SUFFIX,sugar.zhihu.com",
-              "DOMAIN-SUFFIX,toblog.volceapplog.com",
-              "DOMAIN-SUFFIX,vs.biz.weibo.com",
-              "DOMAIN-SUFFIX,wbapp.mobile.sina.cn",
-              "DOMAIN-SUFFIX,wbapp.uve.weibo.com"
+              "DOMAIN-SUFFIX,analytics.map.qq.com",
+              "DOMAIN-SUFFIX,bdlog.tanx.com",
+              "DOMAIN-SUFFIX,ex.m.jd.com",
+              "DOMAIN-SUFFIX,sh.jd.com"
             ],
-            "removed": [
-              "DOMAIN-SUFFIX,biz.weibo.com"
-            ]
+            "removed": []
           }
         },
         {
@@ -72,33 +57,18 @@
           "format": "loon-classical",
           "status": "compared",
           "semanticChanged": true,
-          "currentConditionCount": 942,
-          "baselineConditionCount": 926,
-          "added": 17,
-          "removed": 1,
+          "currentConditionCount": 946,
+          "baselineConditionCount": 942,
+          "added": 4,
+          "removed": 0,
           "samples": {
             "added": [
-              "DOMAIN-SUFFIX,adstrategy.biz.weibo.com",
-              "DOMAIN-SUFFIX,bootrealtime.uve.weibo.com",
-              "DOMAIN-SUFFIX,brandvideo.biz.weibo.com",
-              "DOMAIN-SUFFIX,cheka.biz.weibo.com",
-              "DOMAIN-SUFFIX,im-x.jd.com",
-              "DOMAIN-SUFFIX,kadmimage.biz.weibo.com",
-              "DOMAIN-SUFFIX,preload-click.uve.weibo.com",
-              "DOMAIN-SUFFIX,preload-impression.uve.weibo.com",
-              "DOMAIN-SUFFIX,sdkaction.biz.weibo.com",
-              "DOMAIN-SUFFIX,sdkclick.biz.weibo.com",
-              "DOMAIN-SUFFIX,sdkclick.uve.weibo.com",
-              "DOMAIN-SUFFIX,sdkmonitor.biz.weibo.com",
-              "DOMAIN-SUFFIX,sugar.zhihu.com",
-              "DOMAIN-SUFFIX,toblog.volceapplog.com",
-              "DOMAIN-SUFFIX,vs.biz.weibo.com",
-              "DOMAIN-SUFFIX,wbapp.mobile.sina.cn",
-              "DOMAIN-SUFFIX,wbapp.uve.weibo.com"
+              "DOMAIN-SUFFIX,analytics.map.qq.com",
+              "DOMAIN-SUFFIX,bdlog.tanx.com",
+              "DOMAIN-SUFFIX,ex.m.jd.com",
+              "DOMAIN-SUFFIX,sh.jd.com"
             ],
-            "removed": [
-              "DOMAIN-SUFFIX,biz.weibo.com"
-            ]
+            "removed": []
           }
         },
         {
@@ -106,33 +76,18 @@
           "format": "singbox-json-v2",
           "status": "compared",
           "semanticChanged": true,
-          "currentConditionCount": 942,
-          "baselineConditionCount": 926,
-          "added": 17,
-          "removed": 1,
+          "currentConditionCount": 946,
+          "baselineConditionCount": 942,
+          "added": 4,
+          "removed": 0,
           "samples": {
             "added": [
-              "domain_suffix:adstrategy.biz.weibo.com",
-              "domain_suffix:bootrealtime.uve.weibo.com",
-              "domain_suffix:brandvideo.biz.weibo.com",
-              "domain_suffix:cheka.biz.weibo.com",
-              "domain_suffix:im-x.jd.com",
-              "domain_suffix:kadmimage.biz.weibo.com",
-              "domain_suffix:preload-click.uve.weibo.com",
-              "domain_suffix:preload-impression.uve.weibo.com",
-              "domain_suffix:sdkaction.biz.weibo.com",
-              "domain_suffix:sdkclick.biz.weibo.com",
-              "domain_suffix:sdkclick.uve.weibo.com",
-              "domain_suffix:sdkmonitor.biz.weibo.com",
-              "domain_suffix:sugar.zhihu.com",
-              "domain_suffix:toblog.volceapplog.com",
-              "domain_suffix:vs.biz.weibo.com",
-              "domain_suffix:wbapp.mobile.sina.cn",
-              "domain_suffix:wbapp.uve.weibo.com"
+              "domain_suffix:analytics.map.qq.com",
+              "domain_suffix:bdlog.tanx.com",
+              "domain_suffix:ex.m.jd.com",
+              "domain_suffix:sh.jd.com"
             ],
-            "removed": [
-              "domain_suffix:biz.weibo.com"
-            ]
+            "removed": []
           }
         },
         {
@@ -140,68 +95,36 @@
           "format": "surge-classical",
           "status": "compared",
           "semanticChanged": true,
-          "currentConditionCount": 942,
-          "baselineConditionCount": 926,
-          "added": 17,
-          "removed": 1,
+          "currentConditionCount": 946,
+          "baselineConditionCount": 942,
+          "added": 4,
+          "removed": 0,
           "samples": {
             "added": [
-              "DOMAIN-SUFFIX,adstrategy.biz.weibo.com",
-              "DOMAIN-SUFFIX,bootrealtime.uve.weibo.com",
-              "DOMAIN-SUFFIX,brandvideo.biz.weibo.com",
-              "DOMAIN-SUFFIX,cheka.biz.weibo.com",
-              "DOMAIN-SUFFIX,im-x.jd.com",
-              "DOMAIN-SUFFIX,kadmimage.biz.weibo.com",
-              "DOMAIN-SUFFIX,preload-click.uve.weibo.com",
-              "DOMAIN-SUFFIX,preload-impression.uve.weibo.com",
-              "DOMAIN-SUFFIX,sdkaction.biz.weibo.com",
-              "DOMAIN-SUFFIX,sdkclick.biz.weibo.com",
-              "DOMAIN-SUFFIX,sdkclick.uve.weibo.com",
-              "DOMAIN-SUFFIX,sdkmonitor.biz.weibo.com",
-              "DOMAIN-SUFFIX,sugar.zhihu.com",
-              "DOMAIN-SUFFIX,toblog.volceapplog.com",
-              "DOMAIN-SUFFIX,vs.biz.weibo.com",
-              "DOMAIN-SUFFIX,wbapp.mobile.sina.cn",
-              "DOMAIN-SUFFIX,wbapp.uve.weibo.com"
+              "DOMAIN-SUFFIX,analytics.map.qq.com",
+              "DOMAIN-SUFFIX,bdlog.tanx.com",
+              "DOMAIN-SUFFIX,ex.m.jd.com",
+              "DOMAIN-SUFFIX,sh.jd.com"
             ],
-            "removed": [
-              "DOMAIN-SUFFIX,biz.weibo.com"
-            ]
+            "removed": []
           }
         }
       ],
-      "added": 17,
-      "removed": 1,
-      "changeRatio": 0.019438,
+      "added": 4,
+      "removed": 0,
+      "changeRatio": 0.004246,
       "addedByType": {
-        "DOMAIN-SUFFIX": 17
+        "DOMAIN-SUFFIX": 4
       },
-      "removedByType": {
-        "DOMAIN-SUFFIX": 1
-      },
+      "removedByType": {},
       "samples": {
         "added": [
-          "DOMAIN-SUFFIX,adstrategy.biz.weibo.com",
-          "DOMAIN-SUFFIX,bootrealtime.uve.weibo.com",
-          "DOMAIN-SUFFIX,brandvideo.biz.weibo.com",
-          "DOMAIN-SUFFIX,cheka.biz.weibo.com",
-          "DOMAIN-SUFFIX,im-x.jd.com",
-          "DOMAIN-SUFFIX,kadmimage.biz.weibo.com",
-          "DOMAIN-SUFFIX,preload-click.uve.weibo.com",
-          "DOMAIN-SUFFIX,preload-impression.uve.weibo.com",
-          "DOMAIN-SUFFIX,sdkaction.biz.weibo.com",
-          "DOMAIN-SUFFIX,sdkclick.biz.weibo.com",
-          "DOMAIN-SUFFIX,sdkclick.uve.weibo.com",
-          "DOMAIN-SUFFIX,sdkmonitor.biz.weibo.com",
-          "DOMAIN-SUFFIX,sugar.zhihu.com",
-          "DOMAIN-SUFFIX,toblog.volceapplog.com",
-          "DOMAIN-SUFFIX,vs.biz.weibo.com",
-          "DOMAIN-SUFFIX,wbapp.mobile.sina.cn",
-          "DOMAIN-SUFFIX,wbapp.uve.weibo.com"
+          "DOMAIN-SUFFIX,analytics.map.qq.com",
+          "DOMAIN-SUFFIX,bdlog.tanx.com",
+          "DOMAIN-SUFFIX,ex.m.jd.com",
+          "DOMAIN-SUFFIX,sh.jd.com"
         ],
-        "removed": [
-          "DOMAIN-SUFFIX,biz.weibo.com"
-        ]
+        "removed": []
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
