@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-29T12:04:33.848Z",
+  "generatedAt": "2026-12-29T13:22:40.220Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8921688183"
+    "receiptId": "8930123476"
   },
   "policy": {
     "sampleLimit": 20,
@@ -109,25 +109,22 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 1201,
-      "baselineConditionCount": 1199,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 1201,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1186,
-          "baselineConditionCount": 1184,
-          "added": 2,
+          "baselineConditionCount": 1186,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,stitch.googleapis.com",
-              "DOMAIN-SUFFIX,stitch.google.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -135,16 +132,13 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1187,
-          "baselineConditionCount": 1185,
-          "added": 2,
+          "baselineConditionCount": 1187,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,stitch.googleapis.com",
-              "DOMAIN-SUFFIX,stitch.google.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -152,16 +146,13 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1185,
-          "baselineConditionCount": 1183,
-          "added": 2,
+          "baselineConditionCount": 1185,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "domain:stitch.googleapis.com",
-              "domain_suffix:stitch.google.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -169,33 +160,24 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1187,
-          "baselineConditionCount": 1185,
-          "added": 2,
+          "baselineConditionCount": 1187,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,stitch.googleapis.com",
-              "DOMAIN-SUFFIX,stitch.google.com"
-            ],
+            "added": [],
             "removed": []
           }
         }
       ],
-      "added": 2,
+      "added": 0,
       "removed": 0,
-      "changeRatio": 0.001668,
-      "addedByType": {
-        "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 1
-      },
+      "changeRatio": 0,
+      "addedByType": {},
       "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN,stitch.googleapis.com",
-          "DOMAIN-SUFFIX,stitch.google.com"
-        ],
+        "added": [],
         "removed": []
       },
       "sourcesAdded": [],
@@ -2177,183 +2159,76 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 40,
-      "baselineConditionCount": 60,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 40,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 40,
-          "baselineConditionCount": 60,
+          "baselineConditionCount": 40,
           "added": 0,
-          "removed": 20,
+          "removed": 0,
           "samples": {
             "added": [],
-            "removed": [
-              "DOMAIN,productionresultssa0.blob.core.windows.net",
-              "DOMAIN,productionresultssa1.blob.core.windows.net",
-              "DOMAIN,productionresultssa10.blob.core.windows.net",
-              "DOMAIN,productionresultssa11.blob.core.windows.net",
-              "DOMAIN,productionresultssa12.blob.core.windows.net",
-              "DOMAIN,productionresultssa13.blob.core.windows.net",
-              "DOMAIN,productionresultssa14.blob.core.windows.net",
-              "DOMAIN,productionresultssa15.blob.core.windows.net",
-              "DOMAIN,productionresultssa16.blob.core.windows.net",
-              "DOMAIN,productionresultssa17.blob.core.windows.net",
-              "DOMAIN,productionresultssa18.blob.core.windows.net",
-              "DOMAIN,productionresultssa19.blob.core.windows.net",
-              "DOMAIN,productionresultssa2.blob.core.windows.net",
-              "DOMAIN,productionresultssa3.blob.core.windows.net",
-              "DOMAIN,productionresultssa4.blob.core.windows.net",
-              "DOMAIN,productionresultssa5.blob.core.windows.net",
-              "DOMAIN,productionresultssa6.blob.core.windows.net",
-              "DOMAIN,productionresultssa7.blob.core.windows.net",
-              "DOMAIN,productionresultssa8.blob.core.windows.net",
-              "DOMAIN,productionresultssa9.blob.core.windows.net"
-            ]
+            "removed": []
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 40,
-          "baselineConditionCount": 60,
+          "baselineConditionCount": 40,
           "added": 0,
-          "removed": 20,
+          "removed": 0,
           "samples": {
             "added": [],
-            "removed": [
-              "DOMAIN,productionresultssa0.blob.core.windows.net",
-              "DOMAIN,productionresultssa1.blob.core.windows.net",
-              "DOMAIN,productionresultssa10.blob.core.windows.net",
-              "DOMAIN,productionresultssa11.blob.core.windows.net",
-              "DOMAIN,productionresultssa12.blob.core.windows.net",
-              "DOMAIN,productionresultssa13.blob.core.windows.net",
-              "DOMAIN,productionresultssa14.blob.core.windows.net",
-              "DOMAIN,productionresultssa15.blob.core.windows.net",
-              "DOMAIN,productionresultssa16.blob.core.windows.net",
-              "DOMAIN,productionresultssa17.blob.core.windows.net",
-              "DOMAIN,productionresultssa18.blob.core.windows.net",
-              "DOMAIN,productionresultssa19.blob.core.windows.net",
-              "DOMAIN,productionresultssa2.blob.core.windows.net",
-              "DOMAIN,productionresultssa3.blob.core.windows.net",
-              "DOMAIN,productionresultssa4.blob.core.windows.net",
-              "DOMAIN,productionresultssa5.blob.core.windows.net",
-              "DOMAIN,productionresultssa6.blob.core.windows.net",
-              "DOMAIN,productionresultssa7.blob.core.windows.net",
-              "DOMAIN,productionresultssa8.blob.core.windows.net",
-              "DOMAIN,productionresultssa9.blob.core.windows.net"
-            ]
+            "removed": []
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 40,
-          "baselineConditionCount": 60,
+          "baselineConditionCount": 40,
           "added": 0,
-          "removed": 20,
+          "removed": 0,
           "samples": {
             "added": [],
-            "removed": [
-              "domain:productionresultssa0.blob.core.windows.net",
-              "domain:productionresultssa1.blob.core.windows.net",
-              "domain:productionresultssa10.blob.core.windows.net",
-              "domain:productionresultssa11.blob.core.windows.net",
-              "domain:productionresultssa12.blob.core.windows.net",
-              "domain:productionresultssa13.blob.core.windows.net",
-              "domain:productionresultssa14.blob.core.windows.net",
-              "domain:productionresultssa15.blob.core.windows.net",
-              "domain:productionresultssa16.blob.core.windows.net",
-              "domain:productionresultssa17.blob.core.windows.net",
-              "domain:productionresultssa18.blob.core.windows.net",
-              "domain:productionresultssa19.blob.core.windows.net",
-              "domain:productionresultssa2.blob.core.windows.net",
-              "domain:productionresultssa3.blob.core.windows.net",
-              "domain:productionresultssa4.blob.core.windows.net",
-              "domain:productionresultssa5.blob.core.windows.net",
-              "domain:productionresultssa6.blob.core.windows.net",
-              "domain:productionresultssa7.blob.core.windows.net",
-              "domain:productionresultssa8.blob.core.windows.net",
-              "domain:productionresultssa9.blob.core.windows.net"
-            ]
+            "removed": []
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 40,
-          "baselineConditionCount": 60,
+          "baselineConditionCount": 40,
           "added": 0,
-          "removed": 20,
+          "removed": 0,
           "samples": {
             "added": [],
-            "removed": [
-              "DOMAIN,productionresultssa0.blob.core.windows.net",
-              "DOMAIN,productionresultssa1.blob.core.windows.net",
-              "DOMAIN,productionresultssa10.blob.core.windows.net",
-              "DOMAIN,productionresultssa11.blob.core.windows.net",
-              "DOMAIN,productionresultssa12.blob.core.windows.net",
-              "DOMAIN,productionresultssa13.blob.core.windows.net",
-              "DOMAIN,productionresultssa14.blob.core.windows.net",
-              "DOMAIN,productionresultssa15.blob.core.windows.net",
-              "DOMAIN,productionresultssa16.blob.core.windows.net",
-              "DOMAIN,productionresultssa17.blob.core.windows.net",
-              "DOMAIN,productionresultssa18.blob.core.windows.net",
-              "DOMAIN,productionresultssa19.blob.core.windows.net",
-              "DOMAIN,productionresultssa2.blob.core.windows.net",
-              "DOMAIN,productionresultssa3.blob.core.windows.net",
-              "DOMAIN,productionresultssa4.blob.core.windows.net",
-              "DOMAIN,productionresultssa5.blob.core.windows.net",
-              "DOMAIN,productionresultssa6.blob.core.windows.net",
-              "DOMAIN,productionresultssa7.blob.core.windows.net",
-              "DOMAIN,productionresultssa8.blob.core.windows.net",
-              "DOMAIN,productionresultssa9.blob.core.windows.net"
-            ]
+            "removed": []
           }
         }
       ],
       "added": 0,
-      "removed": 20,
-      "changeRatio": 0.333333,
+      "removed": 0,
+      "changeRatio": 0,
       "addedByType": {},
-      "removedByType": {
-        "DOMAIN": 20
-      },
+      "removedByType": {},
       "samples": {
         "added": [],
-        "removed": [
-          "DOMAIN,productionresultssa0.blob.core.windows.net",
-          "DOMAIN,productionresultssa1.blob.core.windows.net",
-          "DOMAIN,productionresultssa10.blob.core.windows.net",
-          "DOMAIN,productionresultssa11.blob.core.windows.net",
-          "DOMAIN,productionresultssa12.blob.core.windows.net",
-          "DOMAIN,productionresultssa13.blob.core.windows.net",
-          "DOMAIN,productionresultssa14.blob.core.windows.net",
-          "DOMAIN,productionresultssa15.blob.core.windows.net",
-          "DOMAIN,productionresultssa16.blob.core.windows.net",
-          "DOMAIN,productionresultssa17.blob.core.windows.net",
-          "DOMAIN,productionresultssa18.blob.core.windows.net",
-          "DOMAIN,productionresultssa19.blob.core.windows.net",
-          "DOMAIN,productionresultssa2.blob.core.windows.net",
-          "DOMAIN,productionresultssa3.blob.core.windows.net",
-          "DOMAIN,productionresultssa4.blob.core.windows.net",
-          "DOMAIN,productionresultssa5.blob.core.windows.net",
-          "DOMAIN,productionresultssa6.blob.core.windows.net",
-          "DOMAIN,productionresultssa7.blob.core.windows.net",
-          "DOMAIN,productionresultssa8.blob.core.windows.net",
-          "DOMAIN,productionresultssa9.blob.core.windows.net"
-        ]
+        "removed": []
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
@@ -2527,37 +2402,22 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 1263,
-      "baselineConditionCount": 1249,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 1263,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1263,
-          "baselineConditionCount": 1249,
-          "added": 14,
+          "baselineConditionCount": 1263,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,youtube.co.it",
-              "DOMAIN-SUFFIX,youtube.co.me",
-              "DOMAIN-SUFFIX,youtube.co.ni",
-              "DOMAIN-SUFFIX,youtube.co.nl",
-              "DOMAIN-SUFFIX,youtube.co.rs",
-              "DOMAIN-SUFFIX,youtube.com.cy",
-              "DOMAIN-SUFFIX,youtube.com.kh",
-              "DOMAIN-SUFFIX,youtube.ec",
-              "DOMAIN-SUFFIX,youtube.hn",
-              "DOMAIN-SUFFIX,youtube.id",
-              "DOMAIN-SUFFIX,youtube.li",
-              "DOMAIN-SUFFIX,youtubebrandcast.com",
-              "DOMAIN-SUFFIX,youtubemusic.com",
-              "DOMAIN-SUFFIX,youtubetv.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -2565,28 +2425,13 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1263,
-          "baselineConditionCount": 1249,
-          "added": 14,
+          "baselineConditionCount": 1263,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,youtube.co.it",
-              "DOMAIN-SUFFIX,youtube.co.me",
-              "DOMAIN-SUFFIX,youtube.co.ni",
-              "DOMAIN-SUFFIX,youtube.co.nl",
-              "DOMAIN-SUFFIX,youtube.co.rs",
-              "DOMAIN-SUFFIX,youtube.com.cy",
-              "DOMAIN-SUFFIX,youtube.com.kh",
-              "DOMAIN-SUFFIX,youtube.ec",
-              "DOMAIN-SUFFIX,youtube.hn",
-              "DOMAIN-SUFFIX,youtube.id",
-              "DOMAIN-SUFFIX,youtube.li",
-              "DOMAIN-SUFFIX,youtubebrandcast.com",
-              "DOMAIN-SUFFIX,youtubemusic.com",
-              "DOMAIN-SUFFIX,youtubetv.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -2594,28 +2439,13 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1263,
-          "baselineConditionCount": 1249,
-          "added": 14,
+          "baselineConditionCount": 1263,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "domain_suffix:youtube.co.it",
-              "domain_suffix:youtube.co.me",
-              "domain_suffix:youtube.co.ni",
-              "domain_suffix:youtube.co.nl",
-              "domain_suffix:youtube.co.rs",
-              "domain_suffix:youtube.com.cy",
-              "domain_suffix:youtube.com.kh",
-              "domain_suffix:youtube.ec",
-              "domain_suffix:youtube.hn",
-              "domain_suffix:youtube.id",
-              "domain_suffix:youtube.li",
-              "domain_suffix:youtubebrandcast.com",
-              "domain_suffix:youtubemusic.com",
-              "domain_suffix:youtubetv.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -2623,56 +2453,24 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 1263,
-          "baselineConditionCount": 1249,
-          "added": 14,
+          "baselineConditionCount": 1263,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN-SUFFIX,youtube.co.it",
-              "DOMAIN-SUFFIX,youtube.co.me",
-              "DOMAIN-SUFFIX,youtube.co.ni",
-              "DOMAIN-SUFFIX,youtube.co.nl",
-              "DOMAIN-SUFFIX,youtube.co.rs",
-              "DOMAIN-SUFFIX,youtube.com.cy",
-              "DOMAIN-SUFFIX,youtube.com.kh",
-              "DOMAIN-SUFFIX,youtube.ec",
-              "DOMAIN-SUFFIX,youtube.hn",
-              "DOMAIN-SUFFIX,youtube.id",
-              "DOMAIN-SUFFIX,youtube.li",
-              "DOMAIN-SUFFIX,youtubebrandcast.com",
-              "DOMAIN-SUFFIX,youtubemusic.com",
-              "DOMAIN-SUFFIX,youtubetv.com"
-            ],
+            "added": [],
             "removed": []
           }
         }
       ],
-      "added": 14,
+      "added": 0,
       "removed": 0,
-      "changeRatio": 0.011209,
-      "addedByType": {
-        "DOMAIN-SUFFIX": 14
-      },
+      "changeRatio": 0,
+      "addedByType": {},
       "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN-SUFFIX,youtube.co.it",
-          "DOMAIN-SUFFIX,youtube.co.me",
-          "DOMAIN-SUFFIX,youtube.co.ni",
-          "DOMAIN-SUFFIX,youtube.co.nl",
-          "DOMAIN-SUFFIX,youtube.co.rs",
-          "DOMAIN-SUFFIX,youtube.com.cy",
-          "DOMAIN-SUFFIX,youtube.com.kh",
-          "DOMAIN-SUFFIX,youtube.ec",
-          "DOMAIN-SUFFIX,youtube.hn",
-          "DOMAIN-SUFFIX,youtube.id",
-          "DOMAIN-SUFFIX,youtube.li",
-          "DOMAIN-SUFFIX,youtubebrandcast.com",
-          "DOMAIN-SUFFIX,youtubemusic.com",
-          "DOMAIN-SUFFIX,youtubetv.com"
-        ],
+        "added": [],
         "removed": []
       },
       "sourcesAdded": [],
@@ -5559,216 +5357,76 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 193,
-      "baselineConditionCount": 178,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 193,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 193,
-          "baselineConditionCount": 178,
-          "added": 20,
-          "removed": 5,
+          "baselineConditionCount": 193,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,jnn-pa.googleapis.com",
-              "DOMAIN,wide-youtube.l.google.com",
-              "DOMAIN,youtube-ui.l.google.com",
-              "DOMAIN,youtube.googleapis.com",
-              "DOMAIN,youtubeembeddedplayer.googleapis.com",
-              "DOMAIN,youtubei.googleapis.com",
-              "DOMAIN-SUFFIX,youtube.co.it",
-              "DOMAIN-SUFFIX,youtube.co.me",
-              "DOMAIN-SUFFIX,youtube.co.ni",
-              "DOMAIN-SUFFIX,youtube.co.nl",
-              "DOMAIN-SUFFIX,youtube.co.rs",
-              "DOMAIN-SUFFIX,youtube.com.cy",
-              "DOMAIN-SUFFIX,youtube.com.kh",
-              "DOMAIN-SUFFIX,youtube.ec",
-              "DOMAIN-SUFFIX,youtube.hn",
-              "DOMAIN-SUFFIX,youtube.id",
-              "DOMAIN-SUFFIX,youtube.li",
-              "DOMAIN-SUFFIX,youtubebrandcast.com",
-              "DOMAIN-SUFFIX,youtubemusic.com",
-              "DOMAIN-SUFFIX,youtubetv.com"
-            ],
-            "removed": [
-              "DOMAIN-SUFFIX,wide-youtube.l.google.com",
-              "DOMAIN-SUFFIX,youtube-ui.l.google.com",
-              "DOMAIN-SUFFIX,youtube.googleapis.com",
-              "DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com",
-              "DOMAIN-SUFFIX,youtubei.googleapis.com"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 193,
-          "baselineConditionCount": 178,
-          "added": 20,
-          "removed": 5,
+          "baselineConditionCount": 193,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,jnn-pa.googleapis.com",
-              "DOMAIN,wide-youtube.l.google.com",
-              "DOMAIN,youtube-ui.l.google.com",
-              "DOMAIN,youtube.googleapis.com",
-              "DOMAIN,youtubeembeddedplayer.googleapis.com",
-              "DOMAIN,youtubei.googleapis.com",
-              "DOMAIN-SUFFIX,youtube.co.it",
-              "DOMAIN-SUFFIX,youtube.co.me",
-              "DOMAIN-SUFFIX,youtube.co.ni",
-              "DOMAIN-SUFFIX,youtube.co.nl",
-              "DOMAIN-SUFFIX,youtube.co.rs",
-              "DOMAIN-SUFFIX,youtube.com.cy",
-              "DOMAIN-SUFFIX,youtube.com.kh",
-              "DOMAIN-SUFFIX,youtube.ec",
-              "DOMAIN-SUFFIX,youtube.hn",
-              "DOMAIN-SUFFIX,youtube.id",
-              "DOMAIN-SUFFIX,youtube.li",
-              "DOMAIN-SUFFIX,youtubebrandcast.com",
-              "DOMAIN-SUFFIX,youtubemusic.com",
-              "DOMAIN-SUFFIX,youtubetv.com"
-            ],
-            "removed": [
-              "DOMAIN-SUFFIX,wide-youtube.l.google.com",
-              "DOMAIN-SUFFIX,youtube-ui.l.google.com",
-              "DOMAIN-SUFFIX,youtube.googleapis.com",
-              "DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com",
-              "DOMAIN-SUFFIX,youtubei.googleapis.com"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 193,
-          "baselineConditionCount": 178,
-          "added": 20,
-          "removed": 5,
+          "baselineConditionCount": 193,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "domain:jnn-pa.googleapis.com",
-              "domain:wide-youtube.l.google.com",
-              "domain:youtube-ui.l.google.com",
-              "domain:youtube.googleapis.com",
-              "domain:youtubeembeddedplayer.googleapis.com",
-              "domain:youtubei.googleapis.com",
-              "domain_suffix:youtube.co.it",
-              "domain_suffix:youtube.co.me",
-              "domain_suffix:youtube.co.ni",
-              "domain_suffix:youtube.co.nl",
-              "domain_suffix:youtube.co.rs",
-              "domain_suffix:youtube.com.cy",
-              "domain_suffix:youtube.com.kh",
-              "domain_suffix:youtube.ec",
-              "domain_suffix:youtube.hn",
-              "domain_suffix:youtube.id",
-              "domain_suffix:youtube.li",
-              "domain_suffix:youtubebrandcast.com",
-              "domain_suffix:youtubemusic.com",
-              "domain_suffix:youtubetv.com"
-            ],
-            "removed": [
-              "domain_suffix:wide-youtube.l.google.com",
-              "domain_suffix:youtube-ui.l.google.com",
-              "domain_suffix:youtube.googleapis.com",
-              "domain_suffix:youtubeembeddedplayer.googleapis.com",
-              "domain_suffix:youtubei.googleapis.com"
-            ]
+            "added": [],
+            "removed": []
           }
         },
         {
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 193,
-          "baselineConditionCount": 178,
-          "added": 20,
-          "removed": 5,
+          "baselineConditionCount": 193,
+          "added": 0,
+          "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,jnn-pa.googleapis.com",
-              "DOMAIN,wide-youtube.l.google.com",
-              "DOMAIN,youtube-ui.l.google.com",
-              "DOMAIN,youtube.googleapis.com",
-              "DOMAIN,youtubeembeddedplayer.googleapis.com",
-              "DOMAIN,youtubei.googleapis.com",
-              "DOMAIN-SUFFIX,youtube.co.it",
-              "DOMAIN-SUFFIX,youtube.co.me",
-              "DOMAIN-SUFFIX,youtube.co.ni",
-              "DOMAIN-SUFFIX,youtube.co.nl",
-              "DOMAIN-SUFFIX,youtube.co.rs",
-              "DOMAIN-SUFFIX,youtube.com.cy",
-              "DOMAIN-SUFFIX,youtube.com.kh",
-              "DOMAIN-SUFFIX,youtube.ec",
-              "DOMAIN-SUFFIX,youtube.hn",
-              "DOMAIN-SUFFIX,youtube.id",
-              "DOMAIN-SUFFIX,youtube.li",
-              "DOMAIN-SUFFIX,youtubebrandcast.com",
-              "DOMAIN-SUFFIX,youtubemusic.com",
-              "DOMAIN-SUFFIX,youtubetv.com"
-            ],
-            "removed": [
-              "DOMAIN-SUFFIX,wide-youtube.l.google.com",
-              "DOMAIN-SUFFIX,youtube-ui.l.google.com",
-              "DOMAIN-SUFFIX,youtube.googleapis.com",
-              "DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com",
-              "DOMAIN-SUFFIX,youtubei.googleapis.com"
-            ]
+            "added": [],
+            "removed": []
           }
         }
       ],
-      "added": 20,
-      "removed": 5,
-      "changeRatio": 0.140449,
-      "addedByType": {
-        "DOMAIN": 6,
-        "DOMAIN-SUFFIX": 14
-      },
-      "removedByType": {
-        "DOMAIN-SUFFIX": 5
-      },
+      "added": 0,
+      "removed": 0,
+      "changeRatio": 0,
+      "addedByType": {},
+      "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN,jnn-pa.googleapis.com",
-          "DOMAIN,wide-youtube.l.google.com",
-          "DOMAIN,youtube-ui.l.google.com",
-          "DOMAIN,youtube.googleapis.com",
-          "DOMAIN,youtubeembeddedplayer.googleapis.com",
-          "DOMAIN,youtubei.googleapis.com",
-          "DOMAIN-SUFFIX,youtube.co.it",
-          "DOMAIN-SUFFIX,youtube.co.me",
-          "DOMAIN-SUFFIX,youtube.co.ni",
-          "DOMAIN-SUFFIX,youtube.co.nl",
-          "DOMAIN-SUFFIX,youtube.co.rs",
-          "DOMAIN-SUFFIX,youtube.com.cy",
-          "DOMAIN-SUFFIX,youtube.com.kh",
-          "DOMAIN-SUFFIX,youtube.ec",
-          "DOMAIN-SUFFIX,youtube.hn",
-          "DOMAIN-SUFFIX,youtube.id",
-          "DOMAIN-SUFFIX,youtube.li",
-          "DOMAIN-SUFFIX,youtubebrandcast.com",
-          "DOMAIN-SUFFIX,youtubemusic.com",
-          "DOMAIN-SUFFIX,youtubetv.com"
-        ],
-        "removed": [
-          "DOMAIN-SUFFIX,wide-youtube.l.google.com",
-          "DOMAIN-SUFFIX,youtube-ui.l.google.com",
-          "DOMAIN-SUFFIX,youtube.googleapis.com",
-          "DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com",
-          "DOMAIN-SUFFIX,youtubei.googleapis.com"
-        ]
+        "added": [],
+        "removed": []
       },
       "sourcesAdded": [],
       "sourcesRemoved": [],
