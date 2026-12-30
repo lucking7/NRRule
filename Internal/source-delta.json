@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-30T19:05:32.746Z",
+  "generatedAt": "2026-12-30T20:47:15.561Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8962773358"
+    "receiptId": "8967217974"
   },
   "policy": {
     "sampleLimit": 20,
@@ -110,7 +110,7 @@
       "status": "compared",
       "currentConditionCount": 1202,
       "baselineConditionCount": 1202,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -272,7 +272,7 @@
       "status": "compared",
       "currentConditionCount": 25,
       "baselineConditionCount": 25,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
@@ -1592,28 +1592,22 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 935,
-      "baselineConditionCount": 930,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 935,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 932,
-          "baselineConditionCount": 927,
-          "added": 5,
+          "baselineConditionCount": 932,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,api.deepseek.com",
-              "DOMAIN-SUFFIX,huazhu.com",
-              "DOMAIN-SUFFIX,hworld.com",
-              "DOMAIN-SUFFIX,hypergryph.com",
-              "DOMAIN-SUFFIX,servicewechat.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -1621,19 +1615,13 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 934,
-          "baselineConditionCount": 929,
-          "added": 5,
+          "baselineConditionCount": 934,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,api.deepseek.com",
-              "DOMAIN-SUFFIX,huazhu.com",
-              "DOMAIN-SUFFIX,hworld.com",
-              "DOMAIN-SUFFIX,hypergryph.com",
-              "DOMAIN-SUFFIX,servicewechat.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -1641,19 +1629,13 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 932,
-          "baselineConditionCount": 927,
-          "added": 5,
+          "baselineConditionCount": 932,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "domain:api.deepseek.com",
-              "domain_suffix:huazhu.com",
-              "domain_suffix:hworld.com",
-              "domain_suffix:hypergryph.com",
-              "domain_suffix:servicewechat.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -1661,39 +1643,24 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 935,
-          "baselineConditionCount": 930,
-          "added": 5,
+          "baselineConditionCount": 935,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,api.deepseek.com",
-              "DOMAIN-SUFFIX,huazhu.com",
-              "DOMAIN-SUFFIX,hworld.com",
-              "DOMAIN-SUFFIX,hypergryph.com",
-              "DOMAIN-SUFFIX,servicewechat.com"
-            ],
+            "added": [],
             "removed": []
           }
         }
       ],
-      "added": 5,
+      "added": 0,
       "removed": 0,
-      "changeRatio": 0.005376,
-      "addedByType": {
-        "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 4
-      },
+      "changeRatio": 0,
+      "addedByType": {},
       "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN,api.deepseek.com",
-          "DOMAIN-SUFFIX,huazhu.com",
-          "DOMAIN-SUFFIX,hworld.com",
-          "DOMAIN-SUFFIX,hypergryph.com",
-          "DOMAIN-SUFFIX,servicewechat.com"
-        ],
+        "added": [],
         "removed": []
       },
       "sourcesAdded": [],
@@ -1706,28 +1673,22 @@
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
       "currentConditionCount": 145,
-      "baselineConditionCount": 140,
-      "rawInputChanged": true,
-      "semanticChanged": true,
+      "baselineConditionCount": 145,
+      "rawInputChanged": false,
+      "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 145,
-          "baselineConditionCount": 140,
-          "added": 5,
+          "baselineConditionCount": 145,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,api.deepseek.com",
-              "DOMAIN-SUFFIX,huazhu.com",
-              "DOMAIN-SUFFIX,hworld.com",
-              "DOMAIN-SUFFIX,hypergryph.com",
-              "DOMAIN-SUFFIX,servicewechat.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -1735,19 +1696,13 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 144,
-          "baselineConditionCount": 139,
-          "added": 5,
+          "baselineConditionCount": 144,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,api.deepseek.com",
-              "DOMAIN-SUFFIX,huazhu.com",
-              "DOMAIN-SUFFIX,hworld.com",
-              "DOMAIN-SUFFIX,hypergryph.com",
-              "DOMAIN-SUFFIX,servicewechat.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -1755,19 +1710,13 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 145,
-          "baselineConditionCount": 140,
-          "added": 5,
+          "baselineConditionCount": 145,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "domain:api.deepseek.com",
-              "domain_suffix:huazhu.com",
-              "domain_suffix:hworld.com",
-              "domain_suffix:hypergryph.com",
-              "domain_suffix:servicewechat.com"
-            ],
+            "added": [],
             "removed": []
           }
         },
@@ -1775,39 +1724,24 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": true,
+          "semanticChanged": false,
           "currentConditionCount": 145,
-          "baselineConditionCount": 140,
-          "added": 5,
+          "baselineConditionCount": 145,
+          "added": 0,
           "removed": 0,
           "samples": {
-            "added": [
-              "DOMAIN,api.deepseek.com",
-              "DOMAIN-SUFFIX,huazhu.com",
-              "DOMAIN-SUFFIX,hworld.com",
-              "DOMAIN-SUFFIX,hypergryph.com",
-              "DOMAIN-SUFFIX,servicewechat.com"
-            ],
+            "added": [],
             "removed": []
           }
         }
       ],
-      "added": 5,
+      "added": 0,
       "removed": 0,
-      "changeRatio": 0.035714,
-      "addedByType": {
-        "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 4
-      },
+      "changeRatio": 0,
+      "addedByType": {},
       "removedByType": {},
       "samples": {
-        "added": [
-          "DOMAIN,api.deepseek.com",
-          "DOMAIN-SUFFIX,huazhu.com",
-          "DOMAIN-SUFFIX,hworld.com",
-          "DOMAIN-SUFFIX,hypergryph.com",
-          "DOMAIN-SUFFIX,servicewechat.com"
-        ],
+        "added": [],
         "removed": []
       },
       "sourcesAdded": [],
