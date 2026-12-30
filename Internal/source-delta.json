@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "converterVersion": "mirrrule-rule-output/3",
   "toolConverterVersion": "mirrrule-rule-output/3",
-  "generatedAt": "2026-12-30T02:42:34.867Z",
+  "generatedAt": "2026-12-30T11:38:22.171Z",
   "baseline": {
     "configured": true,
-    "receiptId": "8946928811"
+    "receiptId": "8948317336"
   },
   "policy": {
     "sampleLimit": 20,
@@ -108,23 +108,25 @@
       "rulesetId": "ai",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 1201,
+      "currentConditionCount": 1202,
       "baselineConditionCount": 1201,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1186,
+          "semanticChanged": true,
+          "currentConditionCount": 1187,
           "baselineConditionCount": 1186,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,google.ai"
+            ],
             "removed": []
           }
         },
@@ -132,13 +134,15 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1187,
+          "semanticChanged": true,
+          "currentConditionCount": 1188,
           "baselineConditionCount": 1187,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,google.ai"
+            ],
             "removed": []
           }
         },
@@ -146,13 +150,15 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1185,
+          "semanticChanged": true,
+          "currentConditionCount": 1186,
           "baselineConditionCount": 1185,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "domain_suffix:google.ai"
+            ],
             "removed": []
           }
         },
@@ -160,24 +166,30 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1187,
+          "semanticChanged": true,
+          "currentConditionCount": 1188,
           "baselineConditionCount": 1187,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,google.ai"
+            ],
             "removed": []
           }
         }
       ],
-      "added": 0,
+      "added": 1,
       "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
+      "changeRatio": 0.000833,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 1
+      },
       "removedByType": {},
       "samples": {
-        "added": [],
+        "added": [
+          "DOMAIN-SUFFIX,google.ai"
+        ],
         "removed": []
       },
       "sourcesAdded": [],
@@ -2401,23 +2413,25 @@
       "rulesetId": "google",
       "converterVersion": "mirrrule-rule-output/3",
       "status": "compared",
-      "currentConditionCount": 1263,
+      "currentConditionCount": 1264,
       "baselineConditionCount": 1263,
-      "rawInputChanged": false,
-      "semanticChanged": false,
+      "rawInputChanged": true,
+      "semanticChanged": true,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
         {
           "platform": "clash",
           "format": "clash-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1263,
+          "semanticChanged": true,
+          "currentConditionCount": 1264,
           "baselineConditionCount": 1263,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,google.ai"
+            ],
             "removed": []
           }
         },
@@ -2425,13 +2439,15 @@
           "platform": "loon",
           "format": "loon-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1263,
+          "semanticChanged": true,
+          "currentConditionCount": 1264,
           "baselineConditionCount": 1263,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,google.ai"
+            ],
             "removed": []
           }
         },
@@ -2439,13 +2455,15 @@
           "platform": "singbox",
           "format": "singbox-json-v2",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1263,
+          "semanticChanged": true,
+          "currentConditionCount": 1264,
           "baselineConditionCount": 1263,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "domain_suffix:google.ai"
+            ],
             "removed": []
           }
         },
@@ -2453,24 +2471,30 @@
           "platform": "surge",
           "format": "surge-classical",
           "status": "compared",
-          "semanticChanged": false,
-          "currentConditionCount": 1263,
+          "semanticChanged": true,
+          "currentConditionCount": 1264,
           "baselineConditionCount": 1263,
-          "added": 0,
+          "added": 1,
           "removed": 0,
           "samples": {
-            "added": [],
+            "added": [
+              "DOMAIN-SUFFIX,google.ai"
+            ],
             "removed": []
           }
         }
       ],
-      "added": 0,
+      "added": 1,
       "removed": 0,
-      "changeRatio": 0,
-      "addedByType": {},
+      "changeRatio": 0.000792,
+      "addedByType": {
+        "DOMAIN-SUFFIX": 1
+      },
       "removedByType": {},
       "samples": {
-        "added": [],
+        "added": [
+          "DOMAIN-SUFFIX,google.ai"
+        ],
         "removed": []
       },
       "sourcesAdded": [],
@@ -5196,7 +5220,7 @@
       "status": "compared",
       "currentConditionCount": 39,
       "baselineConditionCount": 39,
-      "rawInputChanged": false,
+      "rawInputChanged": true,
       "semanticChanged": false,
       "semanticScope": "normalized-source",
       "effectiveOutputs": [
